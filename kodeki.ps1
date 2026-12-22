@@ -290,7 +290,8 @@ function Repair-MediaCodecs {
         [string]$Preset = 'fast',
         [switch]$KeepOriginal,
         [int]$TimeoutMinutes = 60,
-        [string]$LogPath
+        [string]$LogPath,
+        [int]$MaxHeight = 0
     )
 
     if (-not (Test-Path -LiteralPath $Path)) { throw "Nie znaleziono: $Path" }
@@ -318,19 +319,26 @@ function Repair-MediaCodecs {
     foreach ($file in $files) {
         $info = Get-MediaInfo -Path $file.FullName
         if (-not $info) {
-            $results.Add([pscustomobject]@{ Name = $file.Name; Status = 'ERROR'; Reason = 'brak danych'; OldVideo = ''; OldAudio = ''; NewVideo = ''; NewAudio = ''; SizeMB = 0 })
+            $results.Add([pscustomobject]@{ Name = $file.Name; Status = 'ERROR'; Reason = 'brak danych'; OldVideo = ''; OldAudio = ''; NewVideo = ''; NewAudio = ''; SizeMB = 0; OldHeight = 0; NewHeight = 0 })
             continue
         }
-        if ($info.Compatible) { continue }
+        $tooHigh = ($MaxHeight -gt 0 -and $info.Height -gt $MaxHeight)
+        if ($info.Compatible -and -not $tooHigh) { continue }
+
+        $reason = $info.Reason
+        if ($tooHigh) {
+            $scaleReason = "wysokosc=$($info.Height)>$MaxHeight"
+            if ($reason) { $reason = "$reason, $scaleReason" } else { $reason = $scaleReason }
+        }
 
         if (-not $Apply) {
-            Write-Host ("  DO NAPRAWY  {0}  ({1})" -f $file.Name, $info.Reason) -ForegroundColor Yellow
-            $results.Add([pscustomobject]@{ Name = $file.Name; Status = 'DRYRUN'; Reason = $info.Reason; OldVideo = $info.VideoCodec; OldAudio = $info.AudioCodec; NewVideo = ''; NewAudio = ''; SizeMB = [math]::Round($file.Length / 1MB, 1) })
+            Write-Host ("  DO NAPRAWY  {0}  ({1})" -f $file.Name, $reason) -ForegroundColor Yellow
+            $results.Add([pscustomobject]@{ Name = $file.Name; Status = 'DRYRUN'; Reason = $reason; OldVideo = $info.VideoCodec; OldAudio = $info.AudioCodec; NewVideo = ''; NewAudio = ''; SizeMB = [math]::Round($file.Length / 1MB, 1); OldHeight = $info.Height; NewHeight = $info.Height })
             continue
         }
 
-        Write-Host ("  TRANSKOD  {0}  ({1})" -f $file.Name, $info.Reason) -ForegroundColor Cyan
-        $result = ConvertTo-CompatibleMedia -Path $file.FullName -Crf $Crf -Preset $Preset -KeepOriginal:$KeepOriginal -TimeoutMinutes $TimeoutMinutes
+        Write-Host ("  TRANSKOD  {0}  ({1})" -f $file.Name, $reason) -ForegroundColor Cyan
+        $result = ConvertTo-CompatibleMedia -Path $file.FullName -Crf $Crf -Preset $Preset -KeepOriginal:$KeepOriginal -TimeoutMinutes $TimeoutMinutes -MaxHeight $MaxHeight
         if ($result.Status -eq 'CONVERTED') {
             Write-Host ("  OK        {0}  ({1} MB, {2} s)" -f $result.Name, $result.SizeMB, $result.Seconds) -ForegroundColor Green
         }
@@ -345,7 +353,7 @@ function Repair-MediaCodecs {
         if ($logDir -and -not (Test-Path -LiteralPath $logDir)) {
             New-Item -ItemType Directory -Force -Path $logDir | Out-Null
         }
-        $results | Select-Object Name, Status, Reason, OldVideo, OldAudio, NewVideo, NewAudio, SizeMB, Seconds |
+        $results | Select-Object Name, Status, Reason, OldVideo, OldAudio, NewVideo, NewAudio, OldHeight, NewHeight, SizeMB, Seconds |
             Export-Csv -LiteralPath $LogPath -NoTypeInformation -Encoding UTF8
     }
 
