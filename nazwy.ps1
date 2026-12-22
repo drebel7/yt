@@ -170,7 +170,9 @@ function ConvertTo-SafeFileName {
             continue
         }
 
-        [void]$buffer.Append($ch)
+        # Wynik ma byc czystym ASCII: nieznane pismo (gruzinskie, CJK, arabskie
+        # itp.) zamieniamy na spacje, zeby nie przekroczyc limitu bajtow nazwy.
+        [void]$buffer.Append(' ')
     }
 
     $text = $buffer.ToString()

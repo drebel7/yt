@@ -244,7 +244,15 @@ function Convert-Staged {
                     $body = $raw
                 }
                 $content = "Title: $title`nURL: $url`nPublished: $date`nLanguage: $language`n" + ('-' * 60) + "`n`n" + $body
-                [System.IO.File]::WriteAllText($target, $content, $utf8)
+                try {
+                    [System.IO.File]::WriteAllText($target, $content, $utf8)
+                }
+                catch {
+                    Write-Host "  SKIP $id (zapis naglowka): $($_.Exception.Message)" -ForegroundColor Yellow
+                    Get-ChildItem -LiteralPath $stage -Filter "$id.*" -File -ErrorAction SilentlyContinue |
+                        Remove-Item -Force -ErrorAction SilentlyContinue
+                    continue
+                }
                 $script:existing++
                 Add-ArchiveId $id
                 Write-Host "  UPD $id  $base (uzupelniono naglowek)" -ForegroundColor DarkCyan
@@ -257,7 +265,15 @@ function Convert-Staged {
         }
 
         $content = "Title: $title`nURL: $url`nPublished: $date`nLanguage: $language`n" + ('-' * 60) + "`n`n" + $text
-        [System.IO.File]::WriteAllText($target, $content, $utf8)
+        try {
+            [System.IO.File]::WriteAllText($target, $content, $utf8)
+        }
+        catch {
+            Write-Host "  SKIP $id (zapis): $($_.Exception.Message)" -ForegroundColor Yellow
+            Get-ChildItem -LiteralPath $stage -Filter "$id.*" -File -ErrorAction SilentlyContinue |
+                Remove-Item -Force -ErrorAction SilentlyContinue
+            continue
+        }
         Add-ArchiveId $id
         $script:ok++
         Write-Host "  OK $id  $base" -ForegroundColor Green
