@@ -21,7 +21,7 @@
         Repair-MediaCodecs -Path 'downloads' -Recurse -Apply       # naprawa
 
     Uwaga: transkodowanie jest kosztowne (czas CPU), a nazwa wyniku dostaje
-    sufiks ustawien, np. _h264-crf20-medium-720p-aac.mp4. Oryginal jest
+    sufiks ustawien, np. _h264-l4.0-crf21-slow-720p-aac.mp4. Oryginal jest
     domyslnie zachowywany jako .orig (-KeepOriginal); usuniecie oryginalu
     po sukcesie: -KeepOriginal:$false.
 #>
@@ -118,6 +118,7 @@ function ConvertTo-CompatibleMedia {
 
         [int]$Crf = 21,
         [string]$Preset = 'slow',
+        [string]$Level = '4.0',
         [switch]$KeepOriginal = $true,
         [int]$TimeoutMinutes = 60,
         [int]$MaxHeight = 720
@@ -144,7 +145,8 @@ function ConvertTo-CompatibleMedia {
     $dir  = Split-Path -Parent $Path
     $base = [System.IO.Path]::GetFileNameWithoutExtension($Path)
     $safePreset = ($Preset -replace '[^A-Za-z0-9._-]', '')
-    $tagParts = @('h264', "crf$Crf", $safePreset)
+    $safeLevel = ($Level -replace '[^A-Za-z0-9._-]', '')
+    $tagParts = @('h264', "l$safeLevel", "crf$Crf", $safePreset)
     if ($MaxHeight -gt 0) { $tagParts += ("{0}p" -f ($MaxHeight - ($MaxHeight % 2))) }
     if ($info.AudioCodec) { $tagParts += 'aac' } else { $tagParts += 'noaudio' }
     $tag = ($tagParts -join '-')
@@ -171,6 +173,7 @@ function ConvertTo-CompatibleMedia {
         '-preset', $Preset
         '-crf', [string]$Crf
         '-profile:v', 'main'
+        '-level:v', $Level
         '-pix_fmt', 'yuv420p'
         '-vf', $vf
         '-movflags', '+faststart'
@@ -297,6 +300,7 @@ function Repair-MediaCodecs {
         [datetime]$Since,
         [int]$Crf = 21,
         [string]$Preset = 'slow',
+        [string]$Level = '4.0',
         [switch]$KeepOriginal = $true,
         [int]$TimeoutMinutes = 60,
         [string]$LogPath,
@@ -348,7 +352,7 @@ function Repair-MediaCodecs {
         }
 
         Write-Host ("  TRANSKOD  {0}  ({1})" -f $file.Name, $reason) -ForegroundColor Cyan
-        $result = ConvertTo-CompatibleMedia -Path $file.FullName -Crf $Crf -Preset $Preset -KeepOriginal:$KeepOriginal -TimeoutMinutes $TimeoutMinutes -MaxHeight $MaxHeight
+        $result = ConvertTo-CompatibleMedia -Path $file.FullName -Crf $Crf -Preset $Preset -Level $Level -KeepOriginal:$KeepOriginal -TimeoutMinutes $TimeoutMinutes -MaxHeight $MaxHeight
         if ($result.Status -eq 'CONVERTED') {
             Write-Host ("  OK        {0}  ({1} MB, {2} s)" -f $result.Name, $result.SizeMB, $result.Seconds) -ForegroundColor Green
         }
