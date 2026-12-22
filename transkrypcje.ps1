@@ -2,7 +2,8 @@
 <#
     transkrypcje.ps1 [plik-z-lista-URL] [opcje]
 
-    Pobiera transkrypcje (napisy) z YouTube za pomoca yt-dlp.exe.
+    Pobiera transkrypcje (napisy) z YouTube za pomoca yt-dlp
+    (yt-dlp.exe na Windows, yt-dlp na Linux/macOS).
 
     Obsluguje pojedyncze filmy, playlisty i kanaly (URL kanalu -> wszystkie
     filmy z listy uploads). Dla kazdego filmu:
@@ -53,7 +54,7 @@ if (-not (Test-Path -LiteralPath $nazwyFn)) { throw "Nie znaleziono: $nazwyFn" }
 . $nazwyFn
 
 # Cross-platform: Windows -> yt-dlp.exe, Linux/macOS -> yt-dlp
-if ($IsWindows) {
+if ($env:OS -eq 'Windows_NT') {
     $ytdlpLocal = Join-Path $root 'yt-dlp.exe'
 } else {
     $ytdlpLocal = Join-Path $root 'yt-dlp'
@@ -110,7 +111,7 @@ function Import-ExistingTranscripts {
     Set-Content -LiteralPath $archive -Value $null -Encoding ASCII
 
     $files = Get-ChildItem -LiteralPath $outRoot -Recurse -Filter '*.txt' -File -ErrorAction SilentlyContinue |
-        Where-Object { $_.FullName -notlike '*\.staging\*' -and $_.FullName -notlike '*\.archives\*' }
+        Where-Object { $_.FullName -notmatch '[\\/]\.(staging|archives)([\\/]|$)' }
     foreach ($file in $files) {
         $head = Get-Content -LiteralPath $file.FullName -TotalCount 4 -Encoding UTF8
         foreach ($line in $head) {

@@ -12,14 +12,14 @@ pozostaje lokalna i jest ignorowana przez git.
 
 | Element | Wersja / uwagi |
 | --- | --- |
-| Windows | PowerShell 5.1 (`#requires -Version 5.1`) lub nowszy |
-| [yt-dlp](https://github.com/yt-dlp/yt-dlp) | `yt-dlp.exe` w katalogu głównym repo |
-| [ffmpeg](https://ffmpeg.org/) | wymagany do scalania strumieni video+audio; musi być w `PATH` |
+| System | Windows (PowerShell 5.1+ lub 7) oraz Linux/macOS (`pwsh` 7) |
+| [yt-dlp](https://github.com/yt-dlp/yt-dlp) | `yt-dlp.exe` (Windows) lub `yt-dlp` (Linux/macOS) w katalogu głównym repo albo w `PATH` |
+| [ffmpeg](https://ffmpeg.org/) | wymagany do scalania strumieni video+audio; `ffmpeg` i `ffprobe` muszą być w `PATH` |
 | Node.js | wymagany przez yt-dlp do rozwiązywania wyzwań JS (`--js-runtimes node`) |
 
 ## Szybki start
 
-1. Wrzuć `yt-dlp.exe` do katalogu głównego projektu.
+1. Wrzuć `yt-dlp.exe` (Windows) lub `yt-dlp` (Linux/macOS) do katalogu głównego projektu.
 2. Uzupełnij `yt-list.txt` adresami (jeden URL na linię, `#` rozpoczyna komentarz).
 3. Uruchom:
 
@@ -92,8 +92,13 @@ Repair-MediaCodecs -Path downloads -Recurse -Apply          # transkoduje, orygi
 Repair-MediaCodecs -Path downloads -Recurse -Apply -KeepOriginal:$false  # usuwa oryginał po sukcesie
 ```
 
-Transkodowanie dotyczy plików, które nie są H.264/AAC/MP4 (np. VP9/AV1) albo
-przekraczają limit wysokości. Wynik dostaje w nazwie skrót ustawień, np.
+Transkodowanie dotyczy plików, które nie są H.264/AAC/MP4 (np. VP9/AV1),
+mają kilka ścieżek audio/napisów albo przekraczają limit wysokości. Jeśli
+w pliku jest kilka ścieżek dźwiękowych i tylko jedna jest polska,
+do wyniku trafia właśnie ona; w przeciwnym razie pierwsza ścieżka audio. Wynik
+zawsze ma jedną ścieżkę wideo, jedną audio i co najwyżej jedną tekstową ścieżkę
+napisów (najpierw polska, inaczej pierwsza; napisy bitmapowe są pomijane).
+Wynik dostaje w nazwie skrót ustawień, np.
 `film_h264-l4.0-crf21-slow-720p-aac.mp4` (kodek, poziom H.264, CRF, preset,
 limit wysokości i audio; przy `-MaxHeight 0` człon wysokości jest pomijany).
 Oryginał jest usuwany dopiero po pomyślnej weryfikacji wyniku.

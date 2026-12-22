@@ -5,7 +5,12 @@
     Po co: yt-dlp potrafi czasem sciagnac VP9/AV1 (mimo preferencji H.264),
     a stary odtwarzacz DVD/Blu-ray lub telewizor takich plikow nie odtworzy.
     Ten plik sprawdza strumienie (ffprobe) i w razie potrzeby transkoduje
-    do H.264 + AAC w MP4 (ffmpeg).
+    do H.264 + AAC w MP4 (ffmpeg). Dziala na Windows (PowerShell 5.1/7)
+    i Linux/macOS (pwsh 7).
+
+    Audio: jesli jest kilka sciezek i dokladnie jedna jest polska, wybierana
+    jest wlasnie ona; inaczej pierwsza sciezka. Do wyniku trafia tez co
+    najwyzej jedna tekstowa sciezka napisow (najpierw polska, inaczej pierwsza).
 
     Funkcje:
       Get-MediaInfo            - odczyt kodekow/rozdzielczosci/czasu (ffprobe).
@@ -51,14 +56,35 @@ function Get-MediaInfo {
 
     if (-not (Test-Path -LiteralPath $Path)) { return $null }
 
-    $raw = & ffprobe -v error -show_entries 'stream=codec_type,codec_name,profile,pix_fmt,width,height,channels,sample_rate' -show_entries 'format=duration,format_name' -of json -- $Path 2>$null
+    $raw = & ffprobe -v error -show_entries 'stream=index,codec_type,codec_name,profile,pix_fmt,width,height,channels,sample_rate' -show_entries 'stream_tags=language,title' -show_entries 'format=duration,format_name' -of json -- $Path 2>$null
     if ($LASTEXITCODE -ne 0 -or -not $raw) { return $null }
 
     try { $data = ($raw -join "`n") | ConvertFrom-Json }
     catch { return $null }
 
-    $video = @($data.streams | Where-Object { $_.codec_type -eq 'video' } | Select-Object -First 1)
-    $audio = @($data.streams | Where-Object { $_.codec_type -eq 'audio' } | Select-Object -First 1)
+    $videoAll = @($data.streams | Where-Object { $_.codec_type -eq 'video' })
+    $audioAll = @($data.streams | Where-Object { $_.codec_type -eq 'audio' })
+    $subAll   = @($data.streams | Where-Object { $_.codec_type -eq 'subtitle' })
+    $video = @($videoAll | Select-Object -First 1)
+    $audio = @($audioAll | Select-Object -First 1)
+
+    $audioStreams = @($audioAll | ForEach-Object {
+        [pscustomobject]@{
+            Index    = [int]$_.index
+            Codec    = [string]$_.codec_name
+            Channels = [int]$_.channels
+            Language = if ($_.tags -and $_.tags.language) { [string]$_.tags.language } else { '' }
+            Title    = if ($_.tags -and $_.tags.title) { [string]$_.tags.title } else { '' }
+        }
+    })
+    $subtitleStreams = @($subAll | ForEach-Object {
+        [pscustomobject]@{
+            Index    = [int]$_.index
+            Codec    = [string]$_.codec_name
+            Language = if ($_.tags -and $_.tags.language) { [string]$_.tags.language } else { '' }
+            Title    = if ($_.tags -and $_.tags.title) { [string]$_.tags.title } else { '' }
+        }
+    })
 
     $videoCodec = if ($video.Count -gt 0) { [string]$video[0].codec_name } else { '' }
     $audioCodec = if ($audio.Count -gt 0) { [string]$audio[0].codec_name } else { '' }
@@ -69,6 +95,8 @@ function Get-MediaInfo {
     if ($videoCodec -ne 'h264') { $reasons += "obraz=$videoCodec" }
     if ($pixFmt -and $pixFmt -ne 'yuv420p' -and $pixFmt -ne 'yuvj420p') { $reasons += "pix_fmt=$pixFmt" }
     if ($audioCodec -and $audioCodec -ne 'aac') { $reasons += "dzwiek=$audioCodec" }
+    if ($audioAll.Count -gt 1) { $reasons += "audio=$($audioAll.Count) sciezki" }
+    if ($subAll.Count -gt 1) { $reasons += "napisy=$($subAll.Count)" }
     if ($container -notmatch 'mp4') { $reasons += "kontener=$container" }
 
     [pscustomobject]@{
@@ -82,9 +110,41 @@ function Get-MediaInfo {
         Height       = if ($video.Count -gt 0) { [int]$video[0].height } else { 0 }
         AudioCodec   = $audioCodec
         AudioChannels = if ($audio.Count -gt 0) { [int]$audio[0].channels } else { 0 }
+        VideoStreamCount = $videoAll.Count
+        AudioStreamCount = $audioAll.Count
+        SubtitleStreamCount = $subAll.Count
+        AudioStreams = $audioStreams
+        SubtitleStreams = $subtitleStreams
         Compatible   = ($reasons.Count -eq 0)
         Reason       = ($reasons -join ', ')
     }
+}
+
+function Test-PolishTag {
+    param([string]$Language, [string]$Title)
+    $lang = ([string]$Language).Trim().ToLowerInvariant()
+    if ($lang -match '^(pol|pl)([-_]|$)') { return $true }
+    if ($Title -and $Title -match '(?i)\b(polish|polski|polska|polskie)\b') { return $true }
+    return $false
+}
+
+function Select-AudioStream {
+    param($AudioStreams)
+    $list = @($AudioStreams)
+    if ($list.Count -eq 0) { return $null }
+    $polish = @($list | Where-Object { Test-PolishTag -Language $_.Language -Title $_.Title })
+    if ($polish.Count -eq 1) { return $polish[0] }
+    return $list[0]
+}
+
+function Select-SubtitleStream {
+    param($SubtitleStreams)
+    $textCodecs = @('subrip', 'srt', 'ass', 'ssa', 'webvtt', 'mov_text', 'text')
+    $text = @($SubtitleStreams | Where-Object { $textCodecs -contains ([string]$_.Codec).ToLowerInvariant() })
+    if ($text.Count -eq 0) { return $null }
+    $polish = @($text | Where-Object { Test-PolishTag -Language $_.Language -Title $_.Title })
+    if ($polish.Count -gt 0) { return $polish[0] }
+    return $text[0]
 }
 
 function Test-MediaCompatible {
@@ -143,12 +203,15 @@ function ConvertTo-CompatibleMedia {
     }
 
     $dir  = Split-Path -Parent $Path
+    if (-not $dir) { $dir = '.' }
     $base = [System.IO.Path]::GetFileNameWithoutExtension($Path)
+    $selectedAudio = Select-AudioStream -AudioStreams $info.AudioStreams
+    $selectedSub = Select-SubtitleStream -SubtitleStreams $info.SubtitleStreams
     $safePreset = ($Preset -replace '[^A-Za-z0-9._-]', '')
     $safeLevel = ($Level -replace '[^A-Za-z0-9._-]', '')
     $tagParts = @('h264', "l$safeLevel", "crf$Crf", $safePreset)
     if ($MaxHeight -gt 0) { $tagParts += ("{0}p" -f ($MaxHeight - ($MaxHeight % 2))) }
-    if ($info.AudioCodec) { $tagParts += 'aac' } else { $tagParts += 'noaudio' }
+    if ($selectedAudio) { $tagParts += 'aac' } else { $tagParts += 'noaudio' }
     $tag = ($tagParts -join '-')
     $tmp  = Join-Path $dir ($base + '.compat.mp4')
     $target = Join-Path $dir ($base + '_' + $tag + '.mp4')
@@ -160,7 +223,8 @@ function ConvertTo-CompatibleMedia {
         '-i', $Path
         '-map', '0:v:0'
     )
-    if ($info.AudioCodec) { $ffArgs += @('-map', '0:a:0?') }
+    if ($selectedAudio) { $ffArgs += @('-map', "0:$($selectedAudio.Index)") }
+    if ($selectedSub) { $ffArgs += @('-map', "0:$($selectedSub.Index)") }
 
     $vf = 'scale=trunc(iw/2)*2:trunc(ih/2)*2'
     if ($needsScale) {
@@ -180,14 +244,18 @@ function ConvertTo-CompatibleMedia {
         '-map_metadata', '0'
     )
 
-    if ($info.AudioCodec -eq 'aac') {
+    if ($selectedAudio -and $selectedAudio.Codec -eq 'aac') {
         $ffArgs += @('-c:a', 'copy')
     }
-    elseif ($info.AudioCodec) {
+    elseif ($selectedAudio) {
         $ffArgs += @('-c:a', 'aac', '-b:a', '192k', '-ac', '2')
     }
     else {
         $ffArgs += @('-an')
+    }
+    if ($selectedSub) {
+        $ffArgs += @('-c:s', 'mov_text')
+        if ($selectedSub.Language) { $ffArgs += @('-metadata:s:s:0', "language=$($selectedSub.Language)") }
     }
 
     $ffArgs += @($tmp)
@@ -195,11 +263,6 @@ function ConvertTo-CompatibleMedia {
     # ffmpeg uruchamiamy przez System.Diagnostics.Process: wlasne cytowanie
     # argumentow (sciezki ze spacjami!), asynchroniczny odczyt strumieni
     # (brak blokady na potoku) i limit czasu na plik.
-    $argString = ($ffArgs | ForEach-Object {
-        $a = [string]$_
-        if ($a -match '\s') { '"' + $a + '"' } else { $a }
-    }) -join ' '
-
     $started = Get-Date
     $timedOut = $false
     $code = -1
@@ -207,7 +270,16 @@ function ConvertTo-CompatibleMedia {
 
     $psi = New-Object System.Diagnostics.ProcessStartInfo
     $psi.FileName = (Get-Command ffmpeg -ErrorAction Stop).Source
-    $psi.Arguments = $argString
+    if ($psi.PSObject.Properties['ArgumentList']) {
+        foreach ($a in $ffArgs) { [void]$psi.ArgumentList.Add([string]$a) }
+    }
+    else {
+        $argString = ($ffArgs | ForEach-Object {
+            $a = [string]$_
+            if ($a -match '\s') { '"' + $a + '"' } else { $a }
+        }) -join ' '
+        $psi.Arguments = $argString
+    }
     $psi.UseShellExecute = $false
     $psi.CreateNoWindow = $true
     $psi.RedirectStandardOutput = $true
@@ -247,7 +319,7 @@ function ConvertTo-CompatibleMedia {
     }
 
     $check = Get-MediaInfo -Path $tmp
-    if (-not $check -or -not $check.Compatible -or ($MaxHeight -gt 0 -and $check.Height -gt $MaxHeight)) {
+    if (-not $check -or -not $check.Compatible -or $check.VideoStreamCount -ne 1 -or $check.AudioStreamCount -gt 1 -or $check.SubtitleStreamCount -gt 1 -or ($MaxHeight -gt 0 -and $check.Height -gt $MaxHeight)) {
         Remove-Item -LiteralPath $tmp -Force -ErrorAction SilentlyContinue
         return [pscustomobject]@{ Name = (Split-Path -Leaf $Path); Status = 'ERROR'; Reason = 'weryfikacja wyniku nieudana'; OldVideo = $info.VideoCodec; OldAudio = $info.AudioCodec; NewVideo = ''; NewAudio = ''; SizeMB = 0; OldHeight = $info.Height; NewHeight = 0 }
     }

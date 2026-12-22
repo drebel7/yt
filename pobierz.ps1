@@ -2,7 +2,8 @@
 <#
     pobierz.ps1 [plik-z-lista-URL] [-MaxTotalGB N]
 
-    Pobiera filmy/playlisty z pliku z lista URL za pomoca yt-dlp.exe.
+    Pobiera filmy/playlisty z pliku z lista URL za pomoca yt-dlp
+    (yt-dlp.exe na Windows, yt-dlp na Linux/macOS).
     Domyslny plik listy: yt-list.txt. Mozna podac inny, np.:
         .\pobierz.ps1 yt-list2.txt
         .\pobierz.ps1 yt-list2.txt -MaxTotalGB 10
@@ -60,11 +61,25 @@ $ErrorActionPreference = 'Stop'
 $HlsFallbackForPlaylists = $false
 
 $root     = Split-Path -Parent $MyInvocation.MyCommand.Path
-$ytdlp    = Join-Path $root 'yt-dlp.exe'
 $nazwyFn  = Join-Path $root 'nazwy.ps1'
 $kodekiFn = Join-Path $root 'kodeki.ps1'
 if (Test-Path -LiteralPath $nazwyFn)  { . $nazwyFn }
 if (Test-Path -LiteralPath $kodekiFn) { . $kodekiFn }
+
+# Cross-platform: Windows -> yt-dlp.exe, Linux/macOS -> yt-dlp
+if ($env:OS -eq 'Windows_NT') {
+    $ytdlpLocal = Join-Path $root 'yt-dlp.exe'
+} else {
+    $ytdlpLocal = Join-Path $root 'yt-dlp'
+}
+if (Test-Path -LiteralPath $ytdlpLocal) {
+    $ytdlp = $ytdlpLocal
+}
+else {
+    $ytdlpCmd = Get-Command 'yt-dlp' -CommandType Application -ErrorAction SilentlyContinue | Select-Object -First 1
+    if ($ytdlpCmd) { $ytdlp = $ytdlpCmd.Source }
+    else { throw "Nie znaleziono yt-dlp (lokalnie ani w PATH)" }
+}
 if ([System.IO.Path]::IsPathRooted($ListFile)) {
     $listFile = $ListFile
 } else {
@@ -73,7 +88,6 @@ if ([System.IO.Path]::IsPathRooted($ListFile)) {
 $baseOut  = Join-Path $root 'downloads'
 $archDir  = Join-Path $baseOut '.archives'
 
-if (-not (Test-Path -LiteralPath $ytdlp))    { throw "Nie znaleziono: $ytdlp" }
 if (-not (Test-Path -LiteralPath $listFile)) { throw "Nie znaleziono: $listFile" }
 
 New-Item -ItemType Directory -Force -Path $baseOut | Out-Null
@@ -147,7 +161,7 @@ for ($i = 0; $i -lt $urls.Count; $i++) {
     if ($isPlaylist) {
         $plId = if ($matches.Count -gt 1 -and $matches[1]) { $matches[1] } else { 'playlist' }
         $archive = Join-Path $archDir "$plId.txt"
-        $outTpl  = Join-Path $baseOut '%(playlist_title)s\%(playlist_index)03d - %(title)s.%(ext)s'
+        $outTpl  = Join-Path $baseOut '%(playlist_title)s/%(playlist_index)03d - %(title)s.%(ext)s'
         $prefix  = @('--download-archive', $archive, '-o', $outTpl)
         Write-Host "Tryb: PLAYLISTA  (archiwum: $archive)"
     }

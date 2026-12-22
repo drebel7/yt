@@ -276,7 +276,7 @@ function Rename-ToSafeNames {
                 $_.Name -ne '.archives' -and
                 $_.Name -ne '.staging'
             } |
-            Sort-Object { ($_.FullName.ToCharArray() | Where-Object { $_ -eq '\' }).Count } -Descending)
+            Sort-Object { ($_.FullName -split '[\\/]').Count } -Descending)
 
         foreach ($dir in $dirs) {
             $parent = Split-Path -Parent $dir.FullName
