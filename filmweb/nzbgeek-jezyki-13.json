@@ -1,0 +1,184 @@
+[
+ {
+  "id": 875819,
+  "type": "film",
+  "titlePl": "Teściowie",
+  "titleOrig": "Teściowie",
+  "year": 2021,
+  "rating": 6.93271,
+  "ratingCount": 115332,
+  "query": "Tesciowie",
+  "releases": []
+ },
+ {
+  "id": 10021076,
+  "type": "film",
+  "titlePl": "Teściowie 2",
+  "titleOrig": "Teściowie 2",
+  "year": 2023,
+  "rating": 6.17247,
+  "ratingCount": 61325,
+  "query": "Tesciowie 2",
+  "releases": []
+ },
+ {
+  "id": 10058715,
+  "type": "film",
+  "titlePl": "Teściowie 3",
+  "titleOrig": "Teściowie 3",
+  "year": 2025,
+  "rating": 6.93529,
+  "ratingCount": 52169,
+  "query": "Tesciowie 3",
+  "releases": []
+ },
+ {
+  "id": 10059550,
+  "type": "film",
+  "titlePl": "Vinci 2",
+  "titleOrig": "Vinci 2",
+  "year": 2025,
+  "rating": 5.76565,
+  "ratingCount": 41737,
+  "query": "Vinci 2",
+  "releases": []
+ },
+ {
+  "id": 875782,
+  "type": "film",
+  "titlePl": "Rurouni Kenshin: The Beginning",
+  "titleOrig": "Rurōni Kenshin: Sai Shūshō - The Beginning",
+  "year": 2021,
+  "rating": 6.91755,
+  "ratingCount": 1504,
+  "query": "Rurouni Kenshin: The Beginning",
+  "releases": []
+ },
+ {
+  "id": 839100,
+  "type": "film",
+  "titlePl": "Rurouni Kenshin: The Final",
+  "titleOrig": "Rurōni Kenshin: Saishūshō The Final",
+  "year": 2021,
+  "rating": 6.87376,
+  "ratingCount": 1513,
+  "query": "Rurouni Kenshin: The Final",
+  "releases": []
+ },
+ {
+  "id": 757778,
+  "type": "film",
+  "titlePl": "Nie czas umierać",
+  "titleOrig": "No Time to Die",
+  "year": 2021,
+  "rating": 7.02591,
+  "ratingCount": 109741,
+  "query": "No Time to Die",
+  "releases": [
+   {
+    "name": "No.Time.to.Die.2021.Eng.Fre.Ger.Ita.Spa.Cze.Hun.Pol.2160p.BluRay.Remux.DV.HDR.HEVC.Atmos-SGF",
+    "guid": "4854ed2cfe0984f4ad757d93980dd2fa",
+    "langs": ["English", "Czech", "French", "German", "Hungarian", "Italian", "Polish", "Spanish"]
+   }
+  ]
+ },
+ {
+  "id": 10050241,
+  "type": "film",
+  "titlePl": "Peaky Blinders: Nieśmiertelny",
+  "titleOrig": "Peaky Blinders: The Immortal Man",
+  "year": 2026,
+  "rating": 5.81557,
+  "ratingCount": 21542,
+  "query": "Peaky Blinders: The Immortal Man",
+  "releases": [
+   {
+    "name": "Peaky.Blinders.The.Immortal.Man.2026.2160p.MULTI.WEB-DL.SDR.H265-AOC",
+    "guid": "36043960b587a3f04ea99e0e8493b603",
+    "langs": ["English", "Arabic", "French", "Hindi", "Polish"]
+   },
+   {
+    "name": "Peaky.Blinders.The.Immortal.Man.2026.2160p.Hybrid.MULTI.WEB-DL.DV.HDR.H265-AOC",
+    "guid": "0da9419fe1c3861b1d281f739a4de09a",
+    "langs": ["English", "Arabic", "French", "Hindi", "Polish"]
+   }
+  ]
+ },
+ {
+  "id": 690006,
+  "type": "film",
+  "titlePl": "Gliniarz z Beverly Hills: Axel F",
+  "titleOrig": "Beverly Hills Cop: Axel F",
+  "year": 2024,
+  "rating": 6.25168,
+  "ratingCount": 21921,
+  "query": "Beverly Hills Cop: Axel F",
+  "releases": [
+   {
+    "name": "Beverly.Hills.Cop.Axel.F.2024.Hybrid.2160p.MULTI.WEB-DL.DV.HDR.H265-AOC",
+    "guid": "79b72e27f02e1310482ff31b633e4d46",
+    "langs": ["English", "French", "Hindi", "Polish", "Portuguese"]
+   }
+  ]
+ },
+ {
+  "id": 10022351,
+  "type": "film",
+  "titlePl": "Obecność 4: Ostatnie namaszczenie",
+  "titleOrig": "The Conjuring: Last Rites",
+  "year": 2025,
+  "rating": 5.83409,
+  "ratingCount": 31155,
+  "query": "The Conjuring: Last Rites",
+  "releases": [
+   {
+    "name": "The.Conjuring.Last.Rites.2025.German.720p.HMAX.WEB-DL.MULTi.DDP5.1.Atmos.H.264-FUZEER",
+    "guid": "a2647dd7756f2eefd0f3ef12249711d0",
+    "langs": ["English", "Czech", "French", "German", "Hungarian", "Italian", "Malay", "Polish", "Portuguese", "Russian"]
+   },
+   {
+    "name": "The.Conjuring.Last.Rites.2025.German.1080p.HMAX.WEB-DL.MULTi.DDP5.1.Atmos.H.265-FUZEER",
+    "guid": "b18f9cf56b9d868a5d728f6043b1a6f0",
+    "langs": ["English", "Czech", "French", "German", "Hungarian", "Italian", "Malay", "Polish", "Portuguese", "Russian"]
+   },
+   {
+    "name": "The.Conjuring.Last.Rites.2025.German.2160p.HMAX.WEB-DL.MULTi.DDP5.1.Atmos.H.265-FUZEER",
+    "guid": "4e8e7acc32aeef7e612036834cb098a5",
+    "langs": ["English", "Czech", "French", "German", "Hungarian", "Italian", "Malay", "Polish", "Portuguese", "Russian"]
+   }
+  ]
+ },
+ {
+  "id": 10046254,
+  "type": "film",
+  "titlePl": "Abigail",
+  "titleOrig": "Abigail",
+  "year": 2024,
+  "rating": 5.7532,
+  "ratingCount": 13039,
+  "query": "Abigail",
+  "releases": []
+ },
+ {
+  "id": 10037296,
+  "type": "film",
+  "titlePl": "Heretic",
+  "titleOrig": "Heretic",
+  "year": 2024,
+  "rating": 6.25421,
+  "ratingCount": 35314,
+  "query": "Heretic",
+  "releases": []
+ },
+ {
+  "id": 10067589,
+  "type": "film",
+  "titlePl": "Rytuał",
+  "titleOrig": "The Ritual",
+  "year": 2025,
+  "rating": 4.34558,
+  "ratingCount": 2885,
+  "query": "The Ritual",
+  "releases": []
+ }
+]

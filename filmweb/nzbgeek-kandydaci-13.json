@@ -1,0 +1,3150 @@
+[
+ {
+  "id": 875819,
+  "type": "film",
+  "titlePl": "Teściowie",
+  "titleOrig": "Teściowie",
+  "year": 2021,
+  "rating": 6.93271,
+  "ratingCount": 115332,
+  "query": "Tesciowie",
+  "error": "",
+  "results": []
+ },
+ {
+  "id": 10021076,
+  "type": "film",
+  "titlePl": "Teściowie 2",
+  "titleOrig": "Teściowie 2",
+  "year": 2023,
+  "rating": 6.17247,
+  "ratingCount": 61325,
+  "query": "Tesciowie 2",
+  "error": "",
+  "results": []
+ },
+ {
+  "id": 10058715,
+  "type": "film",
+  "titlePl": "Teściowie 3",
+  "titleOrig": "Teściowie 3",
+  "year": 2025,
+  "rating": 6.93529,
+  "ratingCount": 52169,
+  "query": "Tesciowie 3",
+  "error": "",
+  "results": []
+ },
+ {
+  "id": 10059550,
+  "type": "film",
+  "titlePl": "Vinci 2",
+  "titleOrig": "Vinci 2",
+  "year": 2025,
+  "rating": 5.76565,
+  "ratingCount": 41737,
+  "query": "Vinci 2",
+  "error": "",
+  "results": [
+   {
+    "name": "The.Da.Vinci.Code.2006.10th.Anniversary.Edition.BluRay.1080p.DDP.5.1.x264-hallowed",
+    "page": "https://nzbgeek.info/geekseek.php?guid=4ac98a8fb06fa3d1f33b546d0d59b564",
+    "date": "Fri, 11 Dec 2026 13:49:46 +0000",
+    "size": 15001243000,
+    "category": "Movies > BluRay"
+   },
+   {
+    "name": "Invincible [2021]",
+    "page": "https://nzbgeek.info/geekseek.php?guid=97bf1fd98f2074f51aa3bc3c0348fb7b",
+    "date": "Thu, 29 Oct 2026 02:47:21 +0000",
+    "size": 2026787000,
+    "category": "Movies > HD"
+   },
+   {
+    "name": "Invincible.Swordsman.2025.1080p.Chinese.BluRay.HEVC.x265.5.1-BONE",
+    "page": "https://nzbgeek.info/geekseek.php?guid=b8f22b94e2fe742f6fd0a9e09be50cf7",
+    "date": "Sun, 13 Sep 2026 13:54:00 +0000",
+    "size": 2659309000,
+    "category": "Movies > Foreign"
+   },
+   {
+    "name": "Invincible.2006.WIDESCREEN.NTSC.USA.DVD9-AndreMor",
+    "page": "https://nzbgeek.info/geekseek.php?guid=25b53e646bdbdd350dcae44334132e80",
+    "date": "Sat, 12 Sep 2026 01:52:31 +0000",
+    "size": 9957546000,
+    "category": "Movies > SD"
+   },
+   {
+    "name": "A.Criada.2016.REPACK.HDR.2160p.WEB-DL.DDP5.1.H265-WATCHER.DUAL-Vinci",
+    "page": "https://nzbgeek.info/geekseek.php?guid=98c355ac7984843f8e9a374b50699c9e",
+    "date": "Mon, 31 Aug 2026 00:36:51 +0000",
+    "size": 458000,
+    "category": "Movies > Foreign"
+   },
+   {
+    "name": "The.Da.Vinci.Code.2006.Extended.Cut.UHD.BluRay.2160p.TrueHD.Atmos.7.1.DV.HEVC.REMUX-FraMeSToR",
+    "page": "https://nzbgeek.info/geekseek.php?guid=d2a970a1a7a77d746875503d75295f1b",
+    "date": "Sun, 23 Aug 2026 20:43:45 +0000",
+    "size": 81240105000,
+    "category": "Movies > UHD"
+   },
+   {
+    "name": "The.Da.Vinci.Code.2006.2160p.UHD.br.dv.hdr.hevc-d3g",
+    "page": "https://nzbgeek.info/geekseek.php?guid=c905fb42be4b6f1164491e958a33f99b",
+    "date": "Sun, 16 Aug 2026 23:55:02 +0000",
+    "size": 91123080000,
+    "category": "Movies > UHD"
+   },
+   {
+    "name": "The.Da.Vinci.Code.2006.2160p.UHD.br.dv.hdr.hevc-d3g",
+    "page": "https://nzbgeek.info/geekseek.php?guid=425bac3e0ba23712008a2d903a974467",
+    "date": "Sun, 16 Aug 2026 23:33:50 +0000",
+    "size": 91122355000,
+    "category": "Movies > UHD"
+   },
+   {
+    "name": "The Da Vinci Code 2006 2160p UHD BluRay REMUX DV HDR HEVC TrueHD 7.1 Atmos-d3g",
+    "page": "https://nzbgeek.info/geekseek.php?guid=6ffc81a8cf5ea26646a97dfeec41be7b",
+    "date": "Sun, 16 Aug 2026 21:38:15 +0000",
+    "size": 107259790000,
+    "category": "Movies > UHD"
+   },
+   {
+    "name": "Dog.Soldiers.2002.1080p.BluRay.DTS.5.1.x264-AMIABLE.DUAL-Vinci",
+    "page": "https://nzbgeek.info/geekseek.php?guid=af4f266e4a139b83a10679b019a735fd",
+    "date": "Sun, 09 Aug 2026 18:01:08 +0000",
+    "size": 13523407000,
+    "category": "Movies > BluRay"
+   },
+   {
+    "name": "The.Da.Vinci.Code.2006.Theatrical.Cut.2160p.MA.WEB-DL.TrueHD.Atmos.7.1.SDR.H.265-TheFarm",
+    "page": "https://nzbgeek.info/geekseek.php?guid=4e04a1d5249845e2cf7fc014bcb551e3",
+    "date": "Mon, 03 Aug 2026 07:01:17 +0000",
+    "size": 40650196000,
+    "category": "Movies > UHD"
+   },
+   {
+    "name": "The.Da.Vinci.Code.2006.Theatrical.Cut.2160p.MA.WEB-DL.TrueHD.Atmos.7.1.DV.HDR.H.265-TheFarm",
+    "page": "https://nzbgeek.info/geekseek.php?guid=d6aa500116e9ed365e2558e6357ac40b",
+    "date": "Mon, 03 Aug 2026 07:01:17 +0000",
+    "size": 40806008000,
+    "category": "Movies > UHD"
+   },
+   {
+    "name": "La.rivincita.delle.bionde.2001.WEBRip.1080p.x264.EAC3.ITA.ENG.SUB.ITA.ENG-Lullozzo",
+    "page": "https://nzbgeek.info/geekseek.php?guid=8af8bd43efe6f6fa36d11f0e852f7c7c",
+    "date": "Wed, 15 Jul 2026 18:54:18 +0000",
+    "size": 8981950000,
+    "category": "Movies > Foreign"
+   },
+   {
+    "name": "The.Da.Vinci.Code.2006.2160p.MA.WEB-DL.H.265.DDP5.1-HHWEB",
+    "page": "https://nzbgeek.info/geekseek.php?guid=ed470d8bf101adeeec937ac8a60457d3",
+    "date": "Wed, 08 Jul 2026 15:43:15 +0000",
+    "size": 29016880000,
+    "category": "Movies > UHD"
+   },
+   {
+    "name": "The.Da.Vinci.Code.2006.Extended.Cut.BluRay.1080p.TrueHD.Atmos.7.1.AVC.HYBRID.REMUX-FraMeSToR",
+    "page": "https://nzbgeek.info/geekseek.php?guid=98029b6a9181171c52de8ee824bacb74",
+    "date": "Wed, 01 Jul 2026 10:19:26 +0000",
+    "size": 42036786000,
+    "category": "Movies > BluRay"
+   },
+   {
+    "name": "The.Da.Vinci.Code.2006.Extended.Cut.BluRay.1080p.TrueHD.Atmos.7.1.AVC.HYBRID.REMUX-FraMeSToR",
+    "page": "https://nzbgeek.info/geekseek.php?guid=c2c272be302e9b1ed9f892504e68d626",
+    "date": "Tue, 30 Jun 2026 21:29:27 +0000",
+    "size": 45361571000,
+    "category": "Movies > BluRay"
+   },
+   {
+    "name": "The.Da.Vinci.Code.[2006].Extended.Cut.[2160p.UHD.BluRay.x265.HDR.DDP.Atmos.7.1.English-DiscoD.HONE]",
+    "page": "https://nzbgeek.info/geekseek.php?guid=5087ee126cb98bec8885f92ef6b33358",
+    "date": "Tue, 09 Jun 2026 03:51:48 +0000",
+    "size": 30957638000,
+    "category": "Movies > UHD"
+   },
+   {
+    "name": "The.Da.Vinci.Code.2006.Extended.Cut.UHD.BluRay.2160p.DDP.Atmos.5.1.DV.HDR.x265-hallowed",
+    "page": "https://nzbgeek.info/geekseek.php?guid=42d3305a1268cbdd2111f15dd6147d2f",
+    "date": "Tue, 02 Jun 2026 12:24:55 +0000",
+    "size": 31005125000,
+    "category": "Movies > UHD"
+   },
+   {
+    "name": "The.Da.Vinci.Code.2006.Extended.Cut.UHD.BluRay.2160p.DDP.Atmos.5.1.DV.HDR.x265-hallowed",
+    "page": "https://nzbgeek.info/geekseek.php?guid=0d854c7869de9846578248fe53df6440",
+    "date": "Mon, 01 Jun 2026 16:46:12 +0000",
+    "size": 26361631000,
+    "category": "Movies > UHD"
+   },
+   {
+    "name": "The.Da.Vinci.Code.2006.Extended.Cut.UHD.BluRay.1080p.DD+Atmos.5.1.DoVi.HDR10.x265-SM737",
+    "page": "https://nzbgeek.info/geekseek.php?guid=4a0f7a16d060b307881caa9b8f62402b",
+    "date": "Thu, 28 May 2026 12:58:47 +0000",
+    "size": 18868600000,
+    "category": "Movies > HD"
+   },
+   {
+    "name": "The.Da.Vinci.Code.2006.Extended.Cut.2160p.UHD.BluRay.HDR.DoVi.TrueHD.7.1.Atmos.x265-SPHD",
+    "page": "https://nzbgeek.info/geekseek.php?guid=d1d09cf9280365768e540626714a65e6",
+    "date": "Wed, 27 May 2026 18:46:19 +0000",
+    "size": 77336332000,
+    "category": "Movies > UHD"
+   },
+   {
+    "name": "The.Da.Vinci.Code.2006.Extended.Cut.2160p.UHD.Blu-ray.Remux.DV.HDR.HEVC.TrueHD.Atmos.7.1-CiNEPHiLES",
+    "page": "https://nzbgeek.info/geekseek.php?guid=c2f37ad440639f02b3187df977c4e5a3",
+    "date": "Mon, 25 May 2026 03:33:54 +0000",
+    "size": 83802497000,
+    "category": "Movies > UHD"
+   },
+   {
+    "name": "The.Invincible.2008.1080p.CHN.Blu-ray.AVC.DTS-HD.MA.5.1-lullabyevil",
+    "page": "https://nzbgeek.info/geekseek.php?guid=0b9dfe9a9ffbe2c79a1e6db238a08cd5",
+    "date": "Fri, 06 Mar 2026 16:41:22 +0000",
+    "size": 29816063000,
+    "category": "Movies > Foreign"
+   },
+   {
+    "name": "Invincible.2006.1080p.PCOK.WEB-DL.DDP.5.1.H.264-OnlyWeb",
+    "page": "https://nzbgeek.info/geekseek.php?guid=acdb886a7df0b688adee96cdcb4f9249",
+    "date": "Sat, 21 Feb 2026 22:23:28 +0000",
+    "size": 6737913000,
+    "category": "Movies > HD"
+   },
+   {
+    "name": "Invincible.Swordsman.2025.1080p.Blu-ray.DTS-HD.MA5.1.x265-HDH",
+    "page": "https://nzbgeek.info/geekseek.php?guid=a4d9abe7a9f3f6d6618e6e374ffddb35",
+    "date": "Wed, 04 Feb 2026 05:57:52 +0000",
+    "size": 11154789000,
+    "category": "Movies > HD"
+   },
+   {
+    "name": "Invincible.Swordsman.2025.1080p.Blu-ray.DTS-HD.MA5.1.x264-HDH",
+    "page": "https://nzbgeek.info/geekseek.php?guid=347405cf6218ca333a8944884bd07c08",
+    "date": "Wed, 04 Feb 2026 04:49:09 +0000",
+    "size": 14207276000,
+    "category": "Movies > HD"
+   },
+   {
+    "name": "Invincible.Swordsman.2025.1080p.Blu-ray.AVC.DTS-HD.MA5.1-DiYHDHome",
+    "page": "https://nzbgeek.info/geekseek.php?guid=915ec51ac28ccd14cb0c80e366c1a4a4",
+    "date": "Sun, 01 Feb 2026 12:26:38 +0000",
+    "size": 49032856000,
+    "category": "Movies > Foreign"
+   },
+   {
+    "name": "The.Da.Vinci.Code.2006.2160p.PCOK.WEB-DL.DDP.5.1.H.265-PiRaTeS",
+    "page": "https://nzbgeek.info/geekseek.php?guid=2effaa5a6724a2da2db1238963429d88",
+    "date": "Sun, 01 Feb 2026 10:37:58 +0000",
+    "size": 21235981000,
+    "category": "Movies > UHD"
+   },
+   {
+    "name": "The.Da.Vinci.Code.2006.2160p.PMTP.WEB-DL.DDP.5.1.H.265-PiRaTeS",
+    "page": "https://nzbgeek.info/geekseek.php?guid=4ec792aab8d244ee8cb2b59d92810b44",
+    "date": "Fri, 09 Jan 2026 08:06:05 +0000",
+    "size": 15012158000,
+    "category": "Movies > UHD"
+   },
+   {
+    "name": "The.Da.Vinci.Code.2006.1080p.PCOK.WEB-DL.AAC.2.0.H.264-PiRaTeS",
+    "page": "https://nzbgeek.info/geekseek.php?guid=0d6e8f8393ea1edff32b0a1e406273d6",
+    "date": "Fri, 09 Jan 2026 08:05:10 +0000",
+    "size": 1047922000,
+    "category": "Movies > SD"
+   },
+   {
+    "name": "The.Da.Vinci.Code.2006.1080p.PMTP.WEB-DL.DDP.5.1.H.264-PiRaTeS",
+    "page": "https://nzbgeek.info/geekseek.php?guid=d831faa5de854abb0ec021d954fdc423",
+    "date": "Fri, 09 Jan 2026 07:45:26 +0000",
+    "size": 5814581000,
+    "category": "Movies > HD"
+   },
+   {
+    "name": "The.Da.Vinci.Code.2006.1080p.AMZN.WEB-DL.DDP5.1.H.264-BLOOM",
+    "page": "https://nzbgeek.info/geekseek.php?guid=e7135144365dcc7c8821dc70d9fc02c3",
+    "date": "Sun, 04 Jan 2026 12:12:45 +0000",
+    "size": 13350798000,
+    "category": "Movies > HD"
+   },
+   {
+    "name": "The.Da.Vinci.Code.2006.Extended.1080p.ATVP.WEB-DL.DD.5.1.H.264-PiRaTeS",
+    "page": "https://nzbgeek.info/geekseek.php?guid=ce72809f23a6c252f39318496eaff70c",
+    "date": "Sun, 14 Dec 2025 20:03:53 +0000",
+    "size": 11751605000,
+    "category": "Movies > HD"
+   },
+   {
+    "name": "The.Da.Vinci.Code.2006.1080p.ATVP.WEB-DL.DDPA.5.1.H.264-PiRaTeS",
+    "page": "https://nzbgeek.info/geekseek.php?guid=31759a82656e53d4a57a428a5b4bb0c2",
+    "date": "Sun, 14 Dec 2025 19:57:05 +0000",
+    "size": 15025847000,
+    "category": "Movies > HD"
+   },
+   {
+    "name": "The.Da.Vinci.Code.2006.1080p.ATVP.MGMP.WEB-DL.DD.5.1.H.264-PiRaTeS",
+    "page": "https://nzbgeek.info/geekseek.php?guid=778713c21000815bfbbfe06efc1da82c",
+    "date": "Sun, 14 Dec 2025 19:52:40 +0000",
+    "size": 14642975000,
+    "category": "Movies > HD"
+   },
+   {
+    "name": "The.Da.Vinci.Code.2006.1080p.ITV.WEB-DL.AAC.2.0.H.264-PiRaTeS",
+    "page": "https://nzbgeek.info/geekseek.php?guid=1e1d8d1df3e979461e95a85a2652f2fd",
+    "date": "Sun, 14 Dec 2025 02:24:08 +0000",
+    "size": 5292842000,
+    "category": "Movies > HD"
+   },
+   {
+    "name": "The.Da.Vinci.Code.2006.1080p.ATVP.MGMP.WEB-DL.DD.5.1.H.264-PiRaTeS",
+    "page": "https://nzbgeek.info/geekseek.php?guid=4e1d9704c2480b2150e5bfdcadebdc57",
+    "date": "Sun, 14 Dec 2025 01:07:04 +0000",
+    "size": 5810656000,
+    "category": "Movies > HD"
+   },
+   {
+    "name": "The.Da.Vinci.Code.2006.2160p.ATVP.WEB-DL.DDPA.5.1.DV.HDR.H.265-PiRaTeS",
+    "page": "https://nzbgeek.info/geekseek.php?guid=1e49368af3d3ca76099c54f5785d66d0",
+    "date": "Sat, 13 Dec 2025 23:57:45 +0000",
+    "size": 29563764000,
+    "category": "Movies > UHD"
+   },
+   {
+    "name": "The.Da.Vinci.Code.2006.2160p.ATVP.WEB-DL.DDPA.5.1.DV.H.265-PiRaTeS",
+    "page": "https://nzbgeek.info/geekseek.php?guid=510930ececf8c0b1a0f0e50ca0544f86",
+    "date": "Sat, 13 Dec 2025 23:45:57 +0000",
+    "size": 29737753000,
+    "category": "Movies > UHD"
+   },
+   {
+    "name": "The.Da.Vinci.Code.2006.2160p.ATVP.WEB-DL.DDPA.5.1.H.265-PiRaTeS",
+    "page": "https://nzbgeek.info/geekseek.php?guid=d7109c93fe7abe49853f856fc8652e64",
+    "date": "Sat, 13 Dec 2025 23:34:20 +0000",
+    "size": 24876041000,
+    "category": "Movies > UHD"
+   },
+   {
+    "name": "The.Da.Vinci.Code.2006.1080p.ATVP.STZ.WEB-DL.DD.5.1.H.264-PiRaTeS",
+    "page": "https://nzbgeek.info/geekseek.php?guid=02c3d63fce325869daea4f20c72b4c09",
+    "date": "Mon, 13 Oct 2025 07:50:25 +0000",
+    "size": 12257354000,
+    "category": "Movies > HD"
+   },
+   {
+    "name": "The.Da.Vinci.Code.2006.1080p.STZ.WEB-DL.DD.5.1.H.264-PiRaTeS",
+    "page": "https://nzbgeek.info/geekseek.php?guid=4a92951ea575be8f92fc6290fabed833",
+    "date": "Mon, 13 Oct 2025 07:43:58 +0000",
+    "size": 4481452000,
+    "category": "Movies > HD"
+   },
+   {
+    "name": "The.Da.Vinci.Code.2006.1080p.STZ.WEB-DL.DD.5.1.H.264-PiRaTeS",
+    "page": "https://nzbgeek.info/geekseek.php?guid=80d51493341cd8581fda345f53348d1c",
+    "date": "Mon, 13 Oct 2025 06:22:59 +0000",
+    "size": 4481489000,
+    "category": "Movies > HD"
+   },
+   {
+    "name": "The.Da.Vinci.Code.2006.1080p.ATVP.STZ.WEB-DL.DD.5.1.H.264-PiRaTeS",
+    "page": "https://nzbgeek.info/geekseek.php?guid=29e12770a20c6b55637c96f81f74152f",
+    "date": "Mon, 13 Oct 2025 06:18:16 +0000",
+    "size": 12257548000,
+    "category": "Movies > HD"
+   },
+   {
+    "name": "Invincible.2006.1080p.DSNP.WEB-DL.H264-PiRaTeS",
+    "page": "https://nzbgeek.info/geekseek.php?guid=b54c6df409fcf5a5437f839e58b9ae4a",
+    "date": "Sat, 27 Sep 2025 03:34:21 +0000",
+    "size": 5140601000,
+    "category": "Movies > HD"
+   },
+   {
+    "name": "Invincible.2006.1080p.DSNP.WEB-DL.DDP.5.1.H.264-PiRaTeS",
+    "page": "https://nzbgeek.info/geekseek.php?guid=54f0eaddd55342bfa1b8e93b72114771",
+    "date": "Sat, 27 Sep 2025 03:31:34 +0000",
+    "size": 5140462000,
+    "category": "Movies > HD"
+   },
+   {
+    "name": "Invincible.2006.1080p.PCOK.WEB-DL.DDP.5.1.H.264-PiRaTeS",
+    "page": "https://nzbgeek.info/geekseek.php?guid=4f78f918d69d305f97ce06bf8216169e",
+    "date": "Fri, 26 Sep 2025 18:20:48 +0000",
+    "size": 6737784000,
+    "category": "Movies > HD"
+   },
+   {
+    "name": "Invincible.2006.1080p.DSNP.WEB-DL.H264-PiRaTeS",
+    "page": "https://nzbgeek.info/geekseek.php?guid=9b825e5862bb8ae914562b9f76c4238b",
+    "date": "Fri, 26 Sep 2025 11:46:19 +0000",
+    "size": 5140599000,
+    "category": "Movies > HD"
+   },
+   {
+    "name": "Invincible.2006.1080p.PCOK.WEB-DL.DDP.5.1.H.264-PiRaTeS",
+    "page": "https://nzbgeek.info/geekseek.php?guid=a50615d9586169556e439e8b58f2e990",
+    "date": "Fri, 26 Sep 2025 09:58:34 +0000",
+    "size": 6737926000,
+    "category": "Movies > HD"
+   },
+   {
+    "name": "Invincible.2006.1080p.DSNP.WEB-DL.DDP.5.1.H.264-PiRaTeS",
+    "page": "https://nzbgeek.info/geekseek.php?guid=39cb227aab2ed76e018a3a8eacfadd6d",
+    "date": "Fri, 26 Sep 2025 09:52:03 +0000",
+    "size": 5140503000,
+    "category": "Movies > HD"
+   }
+  ]
+ },
+ {
+  "id": 875782,
+  "type": "film",
+  "titlePl": "Rurouni Kenshin: The Beginning",
+  "titleOrig": "Rurōni Kenshin: Sai Shūshō - The Beginning",
+  "year": 2021,
+  "rating": 6.91755,
+  "ratingCount": 1504,
+  "query": "Rurouni Kenshin: The Beginning",
+  "error": "",
+  "results": [
+   {
+    "name": "Rurouni.Kenshin.The.Beginning.2021.MULTi.1080p.NF.WEB.x264-BYOR",
+    "page": "https://nzbgeek.info/geekseek.php?guid=44a0839da11407b7f3971b277fc261dc",
+    "date": "Mon, 30 Nov 2026 19:49:55 +0000",
+    "size": 7575687000,
+    "category": "Movies > Foreign"
+   },
+   {
+    "name": "Rurouni.Kenshin.The.Beginning.2021.MULTi.1080p.NF.WEB.H265-BYOR",
+    "page": "https://nzbgeek.info/geekseek.php?guid=39b8a621d32030f0e57332355ad08ecb",
+    "date": "Mon, 30 Nov 2026 19:48:59 +0000",
+    "size": 6762298000,
+    "category": "Movies > Foreign"
+   },
+   {
+    "name": "Rurouni.Kenshin.The.Beginning.2021.MULTi.1080p.NF.WEB.AV1-BYOR",
+    "page": "https://nzbgeek.info/geekseek.php?guid=fef7c40222776c40183e5f4120c58a24",
+    "date": "Mon, 30 Nov 2026 19:48:10 +0000",
+    "size": 3190746000,
+    "category": "Movies > Foreign"
+   },
+   {
+    "name": "Rurouni.Kenshin-The.Beginning.2021.1080p.BDRip.x265.10bit.TrueHD.7.1.DUAL-Goki-TAoE",
+    "page": "https://nzbgeek.info/geekseek.php?guid=1b3fa38d79abd15af2a5e144713013ce",
+    "date": "Fri, 28 Aug 2026 22:46:50 +0000",
+    "size": 11604711000,
+    "category": "Movies > Foreign"
+   },
+   {
+    "name": "Rurouni.Kenshin.The.Beginning.2021.REPACK.1080p.BluRay.REMUX.AVC.TrueHD.7.1-TayTO",
+    "page": "https://nzbgeek.info/geekseek.php?guid=1e9a07bee17cd141d5b64f8c73039a1e",
+    "date": "Sun, 30 Nov 2025 02:59:26 +0000",
+    "size": 53508474000,
+    "category": "Movies > Foreign"
+   },
+   {
+    "name": "Rurouni.Kenshin.Final.Chapter.Part.II-The.Beginning.2021.1080p.BluRay.DD.5.1.x264-TayTO",
+    "page": "https://nzbgeek.info/geekseek.php?guid=371682eb2d8c84631926cc7bd5d1564d",
+    "date": "Sat, 29 Nov 2025 06:56:49 +0000",
+    "size": 20998662000,
+    "category": "Movies > Foreign"
+   },
+   {
+    "name": "Rurouni.Kenshin.The.Beginning.2021.FLAC.DVD9",
+    "page": "https://nzbgeek.info/geekseek.php?guid=75ff54a345093b3afa3afb6fa78545c6",
+    "date": "Tue, 04 Jul 2023 02:49:00 +0000",
+    "size": 8962885000,
+    "category": "Movies > Foreign"
+   },
+   {
+    "name": "Rurouni.Kenshin.The.Beginning.Part.2.2021.DUBBED.1080p.WEBRip.x264",
+    "page": "https://nzbgeek.info/geekseek.php?guid=c401d280bc13ec22881eae13dac78e81",
+    "date": "Fri, 30 Jun 2023 00:04:30 +0000",
+    "size": 3114051000,
+    "category": "Movies > Foreign"
+   },
+   {
+    "name": "Rurouni.Kenshin.The.Beginning.2021.576p.BRRip.x265-SSN",
+    "page": "https://nzbgeek.info/geekseek.php?guid=92b530f1e6313f2809df791128de832a",
+    "date": "Sun, 13 Feb 2022 14:05:39 +0000",
+    "size": 1975007000,
+    "category": "Movies > Foreign"
+   },
+   {
+    "name": "Rurouni.Kenshin.Final.Chapter.Part.II.The.Beginning.2021.DUAL-AUDIO.JPN-ENG.1080p.10bit.WEBRip.6CH.x265.HEVC-PSA",
+    "page": "https://nzbgeek.info/geekseek.php?guid=63b080e7476f024711539cddf8cac34b",
+    "date": "Mon, 08 Nov 2021 03:19:10 +0000",
+    "size": 2544951000,
+    "category": "Movies > Foreign"
+   },
+   {
+    "name": "Rurouni.Kenshin.The.Beginning.2021.1080p.NF.WEB-DL.DDP5.1.x264-KRP",
+    "page": "https://nzbgeek.info/geekseek.php?guid=7244260ae65eb2c8cb964f35baa60ee7",
+    "date": "Sat, 31 Jul 2021 04:28:31 +0000",
+    "size": 10313827000,
+    "category": "Movies > Foreign"
+   },
+   {
+    "name": "Rurouni.Kenshin.The.Beginning.2021.1080p.NF.WEB-DL.DDP5.1.x264-KRP",
+    "page": "https://nzbgeek.info/geekseek.php?guid=7cfa38a6f75d350fe3637eafde02a710",
+    "date": "Fri, 30 Jul 2021 08:13:00 +0000",
+    "size": 5560123000,
+    "category": "Movies > Foreign"
+   }
+  ]
+ },
+ {
+  "id": 839100,
+  "type": "film",
+  "titlePl": "Rurouni Kenshin: The Final",
+  "titleOrig": "Rurōni Kenshin: Saishūshō The Final",
+  "year": 2021,
+  "rating": 6.87376,
+  "ratingCount": 1513,
+  "query": "Rurouni Kenshin: The Final",
+  "error": "",
+  "results": [
+   {
+    "name": "Rurouni.Kenshin.The.Final.2021.1080p.NF.WEB-DL.DDP5.1.x264.DUAL-alfaHD",
+    "page": "https://nzbgeek.info/geekseek.php?guid=bb27e7cb5c3a786d1e943f9e3f9fb81c",
+    "date": "Thu, 17 Dec 2026 20:02:19 +0000",
+    "size": 5150174000,
+    "category": "Movies > Foreign"
+   },
+   {
+    "name": "Rurouni.Kenshin.The.Final.2021.1080p.NF.WEB.DL.DDP5.1.x264-SPWEB",
+    "page": "https://nzbgeek.info/geekseek.php?guid=d8fab53baa4f268f273b56acc8c44ffd",
+    "date": "Sat, 01 Aug 2026 19:50:04 +0000",
+    "size": 10589518000,
+    "category": "Movies > Foreign"
+   },
+   {
+    "name": "Rurouni.Kenshin.The.Final.2021.1080p.Blu-ray.AVC.TrueHD.7.1-PTer",
+    "page": "https://nzbgeek.info/geekseek.php?guid=2093f4449dfe717da1813986ea340aa9",
+    "date": "Thu, 19 Feb 2026 17:02:31 +0000",
+    "size": 80212520000,
+    "category": "Movies > Foreign"
+   },
+   {
+    "name": "Rurouni.Kenshin.The.Final.2021.1080p.BluRay.REMUX.AVC.TrueHD.7.1-TayTO",
+    "page": "https://nzbgeek.info/geekseek.php?guid=d643d29551896029ae1cbc312543a71a",
+    "date": "Sat, 29 Nov 2025 07:11:08 +0000",
+    "size": 54851931000,
+    "category": "Movies > Foreign"
+   },
+   {
+    "name": "Rurouni.Kenshin.Final.Chapter.Part.II-The.Beginning.2021.1080p.BluRay.DD.5.1.x264-TayTO",
+    "page": "https://nzbgeek.info/geekseek.php?guid=371682eb2d8c84631926cc7bd5d1564d",
+    "date": "Sat, 29 Nov 2025 06:56:49 +0000",
+    "size": 20998662000,
+    "category": "Movies > Foreign"
+   },
+   {
+    "name": "Rurouni.Kenshin.Final.Chapter.Part.I.The.Final.2021.DUAL-AUDIO.JPN-ENG.1080p.10bit.WEBRip.6CH.x265.HEVC-PSA",
+    "page": "https://nzbgeek.info/geekseek.php?guid=85d6b5f60c827d14710df5b5e6ffd1f3",
+    "date": "Wed, 09 Jul 2025 12:29:37 +0000",
+    "size": 2084408000,
+    "category": "Movies > Foreign"
+   },
+   {
+    "name": "Rurouni.Kenshin.the.Final.2021.iTALiAN.BDRiP.x264-Dr4gon",
+    "page": "https://nzbgeek.info/geekseek.php?guid=d7ebbe3c60e4e7e0a58dcf2ca751d5fa",
+    "date": "Thu, 22 Aug 2024 12:51:11 +0000",
+    "size": 2338863000,
+    "category": "Movies > Foreign"
+   },
+   {
+    "name": "Rurouni.Kenshin.the.Final.2021.iTA-JAP.Bluray.1080p.x264-Dr4gon.",
+    "page": "https://nzbgeek.info/geekseek.php?guid=1c7f8405fb9b05eca30d733be76c63cd",
+    "date": "Thu, 22 Aug 2024 12:48:10 +0000",
+    "size": 3873534000,
+    "category": "Movies > Foreign"
+   },
+   {
+    "name": "Rurouni.Kenshin.The.Final.Part.1.2021.DUBBED.1080p.BluRay.H264.AAC",
+    "page": "https://nzbgeek.info/geekseek.php?guid=6cfad7af6ad2b04f70bc820257f86d6d",
+    "date": "Fri, 09 Jun 2023 10:52:35 +0000",
+    "size": 3106168000,
+    "category": "Movies > Foreign"
+   },
+   {
+    "name": "Rurouni.Kenshin.Final.Chapter.Part.II.The.Beginning.2021.DUAL-AUDIO.JPN-ENG.1080p.10bit.WEBRip.6CH.x265.HEVC-PSA",
+    "page": "https://nzbgeek.info/geekseek.php?guid=63b080e7476f024711539cddf8cac34b",
+    "date": "Mon, 08 Nov 2021 03:19:10 +0000",
+    "size": 2544951000,
+    "category": "Movies > Foreign"
+   },
+   {
+    "name": "Rurouni.Kenshin.The.Final.2021.1080p.NF.WEB-DL.DDP5.1.x264-EVO[TGx]",
+    "page": "https://nzbgeek.info/geekseek.php?guid=163ca4817537f639a8bfb1250822d340",
+    "date": "Sun, 07 Nov 2021 15:39:17 +0000",
+    "size": 4044586000,
+    "category": "Movies > Foreign"
+   },
+   {
+    "name": "Rurouni.Kenshin.Final.Chapter.Part.I.The.Final.2021.DUAL-AUDIO.JPN-ENG.1080p.10bit.WEBRip.6CH.x265.HEVC-PSA",
+    "page": "https://nzbgeek.info/geekseek.php?guid=fbee09c36e06821b3bb411bd23fbc7d3",
+    "date": "Sun, 07 Nov 2021 10:11:10 +0000",
+    "size": 2180432000,
+    "category": "Movies > Foreign"
+   },
+   {
+    "name": "Rurouni.Kenshin.The.Final.2021.576p.BRRip.x265.AAC-SSN",
+    "page": "https://nzbgeek.info/geekseek.php?guid=7cd8605d80dd378e402bf152bd4b5e02",
+    "date": "Tue, 02 Nov 2021 11:07:35 +0000",
+    "size": 1997941000,
+    "category": "Movies > Foreign"
+   },
+   {
+    "name": "Rurouni.Kenshin.The.Final.2021.1080p.BluRay.DDP.5.1.x264-NoFap",
+    "page": "https://nzbgeek.info/geekseek.php?guid=a67e265ccb7b846ec11d1891518a53cb",
+    "date": "Mon, 01 Nov 2021 23:45:10 +0000",
+    "size": 11843487000,
+    "category": "Movies > Foreign"
+   }
+  ]
+ },
+ {
+  "id": 757778,
+  "type": "film",
+  "titlePl": "Nie czas umierać",
+  "titleOrig": "No Time to Die",
+  "year": 2021,
+  "rating": 7.02591,
+  "ratingCount": 109741,
+  "query": "No Time to Die",
+  "error": "",
+  "results": [
+   {
+    "name": "No.Time.to.Die.2021.1080p.PCOK.WEB-DL.DDP.5.1.H.264-PiRaTeS",
+    "page": "https://nzbgeek.info/geekseek.php?guid=e1b7db7a21b4a105a8e6e35d79d0acc3",
+    "date": "Thu, 17 Dec 2026 01:06:57 +0000",
+    "size": 8670457000,
+    "category": "Movies > HD"
+   },
+   {
+    "name": "No.Time.to.Die.2021.REPACK.UHD.BluRay.2160p.DDP.7.1.DV.HDR.x265-BHDStudio",
+    "page": "https://nzbgeek.info/geekseek.php?guid=7399b143c67c0218f736ae24585dd003",
+    "date": "Mon, 14 Dec 2026 07:29:28 +0000",
+    "size": 21670257000,
+    "category": "Movies > UHD"
+   },
+   {
+    "name": "No Time to Die [2021]",
+    "page": "https://nzbgeek.info/geekseek.php?guid=9e2087f820ea9855f7c52b4e5a39cff5",
+    "date": "Fri, 16 Oct 2026 18:51:52 +0000",
+    "size": 4053985000,
+    "category": "Movies > HD"
+   },
+   {
+    "name": "No Time to Die [2021]",
+    "page": "https://nzbgeek.info/geekseek.php?guid=4fad0d4ae42858da5251d4921585bf61",
+    "date": "Thu, 15 Oct 2026 09:06:28 +0000",
+    "size": 2626958000,
+    "category": "Movies > HD"
+   },
+   {
+    "name": "No.Time.to.Die.2021.MULTi.COMPLETE.BLURAY-GLiMMER",
+    "page": "https://nzbgeek.info/geekseek.php?guid=18fb949494e57e68258d4fb37c593378",
+    "date": "Mon, 05 Oct 2026 14:40:16 +0000",
+    "size": 58386873000,
+    "category": "Movies > BluRay"
+   },
+   {
+    "name": "No.Time.to.Die.2021.2160p.AMZN.WEB-DL.DDP.5.1.H.265-PiRaTeS",
+    "page": "https://nzbgeek.info/geekseek.php?guid=c40d7083726612cff7fd8d9a8dfa19c3",
+    "date": "Sun, 04 Oct 2026 09:37:41 +0000",
+    "size": 31231264000,
+    "category": "Movies > UHD"
+   },
+   {
+    "name": "No.Time.to.Die.2021.2160p.AMZN.WEB-DL.DDP.5.1.H.265-PiRaTeS",
+    "page": "https://nzbgeek.info/geekseek.php?guid=9ba91e75bd3a99ae63ed69167a9cd5cb",
+    "date": "Sun, 04 Oct 2026 09:35:33 +0000",
+    "size": 26540283000,
+    "category": "Movies > UHD"
+   },
+   {
+    "name": "No.Time.to.Die.2021.2160p.AMZN.WEB-DL.DDP.5.1.HDR.H.265-PiRaTeS",
+    "page": "https://nzbgeek.info/geekseek.php?guid=606c4046ebc2acf3de7760b288185b31",
+    "date": "Sun, 04 Oct 2026 09:21:14 +0000",
+    "size": 26495102000,
+    "category": "Movies > UHD"
+   },
+   {
+    "name": "No.Time.to.Die.2021.2160p.UHD.br.remux.dv.hdr.hevc-d3g",
+    "page": "https://nzbgeek.info/geekseek.php?guid=5bc9f726937e42d1475514ba06a3ad5a",
+    "date": "Thu, 20 Aug 2026 22:20:50 +0000",
+    "size": 81687163000,
+    "category": "Movies > UHD"
+   },
+   {
+    "name": "No Time to Die 2021 2160p UHD BluRay REMUX DV HDR HEVC TrieHD 7.1 Atmos-d3g",
+    "page": "https://nzbgeek.info/geekseek.php?guid=3e6604a4eb44da8ab92371f6b213bc45",
+    "date": "Thu, 20 Aug 2026 20:56:29 +0000",
+    "size": 96134132000,
+    "category": "Movies > UHD"
+   },
+   {
+    "name": "No.Time.to.Die.2021.2160p.UHD.br.remux.dv.hdr.hevc-d3g",
+    "page": "https://nzbgeek.info/geekseek.php?guid=e641f759b3b4e87e0dbd633438a83bf8",
+    "date": "Thu, 20 Aug 2026 20:16:38 +0000",
+    "size": 81688454000,
+    "category": "Movies > UHD"
+   },
+   {
+    "name": "No.Time.to.Die.2021.2160p.10bit.HDR.DV.BluRay.8CH.x265.HEVC-PSA",
+    "page": "https://nzbgeek.info/geekseek.php?guid=2f87b0e31f46c2b6f52fb9aa1c67313d",
+    "date": "Thu, 06 Aug 2026 20:46:44 +0000",
+    "size": 6661140000,
+    "category": "Movies > UHD"
+   },
+   {
+    "name": "No.Time.to.Die.2021.2160p.10bit.HDR.DV.BluRay.8CH.x265.HEVC-PSA",
+    "page": "https://nzbgeek.info/geekseek.php?guid=848316e1990fe8dc9b86e93299273a8c",
+    "date": "Thu, 06 Aug 2026 14:46:36 +0000",
+    "size": 6660875000,
+    "category": "Movies > UHD"
+   },
+   {
+    "name": "No.Time.to.Die.2021.2160p.10bit.HDR.WEBRip.6CH.x265.HEVC-PSA",
+    "page": "https://nzbgeek.info/geekseek.php?guid=96545ee6729bd3b6cacc4b5716da83ac",
+    "date": "Thu, 06 Aug 2026 14:17:09 +0000",
+    "size": 3885115000,
+    "category": "Movies > UHD"
+   },
+   {
+    "name": "No.Time.to.Die.2021.1080p.10bit.WEBRip.6CH.x265.HEVC-PSA",
+    "page": "https://nzbgeek.info/geekseek.php?guid=4b40f7e257a5c72cc2660b94c9056414",
+    "date": "Thu, 06 Aug 2026 14:15:18 +0000",
+    "size": 3223685000,
+    "category": "Movies > HD"
+   },
+   {
+    "name": "No.Time.to.Die.2021.1080p.10bit.BluRay.8CH.x265.HEVC-PSA",
+    "page": "https://nzbgeek.info/geekseek.php?guid=a37621cc06e50d207893953a357cd2c8",
+    "date": "Thu, 06 Aug 2026 12:49:45 +0000",
+    "size": 3630090000,
+    "category": "Movies > BluRay"
+   },
+   {
+    "name": "No.Time.to.Die.2021.1080p.NF.WEB-DL.TR-EN.DDP5.1.H.264-TURG",
+    "page": "https://nzbgeek.info/geekseek.php?guid=e23bf9062ea706b3c9d9e1c573521681",
+    "date": "Tue, 16 Jun 2026 13:54:30 +0000",
+    "size": 10035281000,
+    "category": "Movies > HD"
+   },
+   {
+    "name": "No.Time.To.Die.2021.1080p.BluRay.DDP.7.1.x264-SPHD",
+    "page": "https://nzbgeek.info/geekseek.php?guid=6f994f91a9bb8f5f034f1cdcbeb76e2e",
+    "date": "Tue, 12 May 2026 18:50:06 +0000",
+    "size": 28733742000,
+    "category": "Movies > BluRay"
+   },
+   {
+    "name": "No.Time.to.Die.2021.UHD.1080p.BluRay.DV.HDR.DDP.7.1.x265-SPHD",
+    "page": "https://nzbgeek.info/geekseek.php?guid=75c30ae3e6e9a97fa0329a3ac62af9b2",
+    "date": "Mon, 11 May 2026 02:54:49 +0000",
+    "size": 31381033000,
+    "category": "Movies > BluRay"
+   },
+   {
+    "name": "No.Time.to.Die.2021.WEBRip.1080p.HEVC.AAC.ITA.ENG.SUB.ENG.ITA-Lullozzo",
+    "page": "https://nzbgeek.info/geekseek.php?guid=ac1f8c2ac58d262284112a0340c05b9c",
+    "date": "Mon, 04 May 2026 17:53:38 +0000",
+    "size": 6578065000,
+    "category": "Movies > Foreign"
+   },
+   {
+    "name": "No.Time.to.Die.2021.4K.HDR.DV.2160p.BDRemux.Ita.Eng.x265-NAHOM",
+    "page": "https://nzbgeek.info/geekseek.php?guid=d9bed402d5d54b7cf51daa73feb67a58",
+    "date": "Sun, 19 Apr 2026 09:49:45 +0000",
+    "size": 87841107000,
+    "category": "Movies > UHD"
+   },
+   {
+    "name": "No.Time.To.Die.2021.4K.HDR.2160p.WEB-DL.Ita.Eng.x265-NAHOM",
+    "page": "https://nzbgeek.info/geekseek.php?guid=d8b7f288590ce82c34176b6fa70f488b",
+    "date": "Sat, 18 Apr 2026 14:09:26 +0000",
+    "size": 23515189000,
+    "category": "Movies > UHD"
+   },
+   {
+    "name": "No.Time.to.Die.2021.2160p.NF.WEB-DL.DDP5.1.HDR.H.265-HHWEB",
+    "page": "https://nzbgeek.info/geekseek.php?guid=19c30236387047f537c1c7a802f0dd35",
+    "date": "Sun, 12 Apr 2026 20:24:58 +0000",
+    "size": 25476317000,
+    "category": "Movies > UHD"
+   },
+   {
+    "name": "No.Time.to.Die.2021.2160p.NF.WEB-DL.DDP5.1.HDR.H.265-HHWEB",
+    "page": "https://nzbgeek.info/geekseek.php?guid=206d994a3a5d72409a55ea14f0eb6358",
+    "date": "Sun, 12 Apr 2026 19:11:06 +0000",
+    "size": 29981541000,
+    "category": "Movies > UHD"
+   },
+   {
+    "name": "No.Time.to.Die.2021.2160p.NF.WEB-DL.DDP.5.1.DV.H.265-CHDWEB",
+    "page": "https://nzbgeek.info/geekseek.php?guid=fa1bd454d69fca5e311a02d6009c0948",
+    "date": "Wed, 25 Mar 2026 12:23:25 +0000",
+    "size": 24987934000,
+    "category": "Movies > UHD"
+   },
+   {
+    "name": "No.Time.to.Die.2021.2160p.NF.WEB-DL.DDP.5.1.DV.H.265-CHDWEB",
+    "page": "https://nzbgeek.info/geekseek.php?guid=d79068de564b6e089ba55a919aa5eaa0",
+    "date": "Wed, 25 Mar 2026 10:31:00 +0000",
+    "size": 29399476000,
+    "category": "Movies > UHD"
+   },
+   {
+    "name": "No.Time.to.Die.2021.2160p.BluRay.TrueHD.Atmos.7.1.DV.HDR10.x265-MainFrame",
+    "page": "https://nzbgeek.info/geekseek.php?guid=b80ae79faaa205e58c2791b41c2db874",
+    "date": "Sat, 07 Mar 2026 12:00:58 +0000",
+    "size": 40809010000,
+    "category": "Movies > UHD"
+   },
+   {
+    "name": "No.Time.to.Die.2021.BluRay.1080p.TrueHD.Atmos.7.1.AVC.REMUX-FraMeSToR",
+    "page": "https://nzbgeek.info/geekseek.php?guid=3f315aca7be53243f73d357874b5ddbc",
+    "date": "Sun, 01 Feb 2026 20:25:44 +0000",
+    "size": 40719564000,
+    "category": "Movies > BluRay"
+   },
+   {
+    "name": "No.Time.to.Die.2021.mHD.ITA.BluRay.DD.5.1.x264-TayTO",
+    "page": "https://nzbgeek.info/geekseek.php?guid=81b9e3c78b1e433f7d08614c84e475f7",
+    "date": "Sun, 30 Nov 2025 17:10:24 +0000",
+    "size": 5486644000,
+    "category": "Movies > BluRay"
+   },
+   {
+    "name": "No.Time.to.Die.2021.1080p.10bit.WEBRip.6CH.x265.HEVC-PSA",
+    "page": "https://nzbgeek.info/geekseek.php?guid=885ea2e33b9c72c702083331684a732f",
+    "date": "Sat, 01 Nov 2025 06:50:23 +0000",
+    "size": 3371604000,
+    "category": "Movies > HD"
+   },
+   {
+    "name": "No.Time.to.Die.2021.1080p.ITV.WEB-DL.AAC.2.0.H.264-PiRaTeS",
+    "page": "https://nzbgeek.info/geekseek.php?guid=2d2895d2334f5f5abf9eab2fdcbefb74",
+    "date": "Sat, 23 Aug 2025 01:25:54 +0000",
+    "size": 7586971000,
+    "category": "Movies > HD"
+   },
+   {
+    "name": "No.Time.to.Die.2021.1080p.BluRay.DTS-HD.MA.5.1.10bit.H.265-iVy",
+    "page": "https://nzbgeek.info/geekseek.php?guid=55106970e03023d1fe27d36e9e269d79",
+    "date": "Tue, 19 Aug 2025 08:03:43 +0000",
+    "size": 9216851000,
+    "category": "Movies > BluRay"
+   },
+   {
+    "name": "No.Time.to.Die.2021.1080p.BluRay.DTS-HD.MA.5.1.10bit.H.265-iVy",
+    "page": "https://nzbgeek.info/geekseek.php?guid=fc0a1bdba5e8937432f2ff134a547e7f",
+    "date": "Tue, 19 Aug 2025 05:47:46 +0000",
+    "size": 8526790000,
+    "category": "Movies > BluRay"
+   },
+   {
+    "name": "No.Time.to.Die.2021.Eng.Fre.Ger.Ita.Spa.Cze.Hun.Pol.2160p.BluRay.Remux.DV.HDR.HEVC.Atmos-SGF",
+    "page": "https://nzbgeek.info/geekseek.php?guid=4854ed2cfe0984f4ad757d93980dd2fa",
+    "date": "Wed, 29 Jan 2025 18:19:03 +0000",
+    "size": 81937902000,
+    "category": "Movies > UHD"
+   },
+   {
+    "name": "No.Time.to.Die.2021.1080p.BluRay.DDP.5.1.10bit.H.265-iVy",
+    "page": "https://nzbgeek.info/geekseek.php?guid=cd55beb67f171dec8acadb14dc041001",
+    "date": "Tue, 31 Dec 2024 03:25:11 +0000",
+    "size": 3547376000,
+    "category": "Movies > BluRay"
+   },
+   {
+    "name": "No.Time.to.Die.2021.NORDiC.2160p.SDR.BluRay.DTS-HD.MA.TrueHD.7.1.Atmos.x265-NorTekst",
+    "page": "https://nzbgeek.info/geekseek.php?guid=ae8bb00b49703cf78f43b6ae71762a59",
+    "date": "Sun, 22 Dec 2024 14:56:18 +0000",
+    "size": 72053267000,
+    "category": "Movies > UHD"
+   },
+   {
+    "name": "No.Time.To.Die.2021.BluRay.720p.DD5.1.X264-MTeam",
+    "page": "https://nzbgeek.info/geekseek.php?guid=3ab35c8a27e588a13fbfb4f61cdc7e91",
+    "date": "Thu, 21 Nov 2024 22:01:59 +0000",
+    "size": 7791835000,
+    "category": "Movies > BluRay"
+   },
+   {
+    "name": "No.Time.to.Die.2021.2160p.AMZN.WEB-DL.TrueHD.Atmos.7.1.H.265-XEBEC",
+    "page": "https://nzbgeek.info/geekseek.php?guid=28e4fd7cc1e7a9fd96d79541a4f124ba",
+    "date": "Sun, 13 Oct 2024 19:01:47 +0000",
+    "size": 23272957000,
+    "category": "Movies > UHD"
+   },
+   {
+    "name": "No.Time.to.Die.2021.1080p.AV1.DDP.Atmos.[UnAV1Chain]",
+    "page": "https://nzbgeek.info/geekseek.php?guid=1aa3a298e1b2911167a443b058baf262",
+    "date": "Sat, 12 Oct 2024 05:35:57 +0000",
+    "size": 2814168000,
+    "category": "Movies > HD"
+   },
+   {
+    "name": "No.Time.to.Die.2021.2160p.BluRay.REMUX.HEVC.DTS-HD.MA.TrueHD.7.1.Atmos-FGT",
+    "page": "https://nzbgeek.info/geekseek.php?guid=4fbb43634ad7333753564147027f35da",
+    "date": "Sat, 21 Sep 2024 07:19:39 +0000",
+    "size": 85343068000,
+    "category": "Movies > UHD"
+   },
+   {
+    "name": "No.Time.to.Die.2021.HYBRiD.1080p.BluRay.DDP.7.1.x264-c0kE",
+    "page": "https://nzbgeek.info/geekseek.php?guid=2e959b4f8c3b800621f53cf691f97ee7",
+    "date": "Wed, 04 Sep 2024 22:52:31 +0000",
+    "size": 22564407000,
+    "category": "Movies > BluRay"
+   },
+   {
+    "name": "No.Time.to.Die.2021.1080p.BluRay.DDP.5.1.H.265-iVy",
+    "page": "https://nzbgeek.info/geekseek.php?guid=e441b65805d1f6d7bdbcb6f143f70d2a",
+    "date": "Wed, 17 Jul 2024 20:15:13 +0000",
+    "size": 3401121000,
+    "category": "Movies > BluRay"
+   },
+   {
+    "name": "No.Time.to.Die.2021.2160p.H265.10.bit.DV.HDR10+.ita.eng.AC3.5.1.sub.ita.Licdom",
+    "page": "https://nzbgeek.info/geekseek.php?guid=f819b010248be12f374a9353b6f8063a",
+    "date": "Mon, 15 Jul 2024 08:11:28 +0000",
+    "size": 7484848000,
+    "category": "Movies > UHD"
+   },
+   {
+    "name": "No.Time.to.Die.2021.1080p.H265.ita.eng.AC3.5.1.sub.ita.Licdom",
+    "page": "https://nzbgeek.info/geekseek.php?guid=17609a18e688af6ebbbd569d7ef6c10f",
+    "date": "Mon, 15 Jul 2024 08:06:55 +0000",
+    "size": 3889033000,
+    "category": "Movies > Foreign"
+   },
+   {
+    "name": "No.Time.to.Die.2021.1080p.BluRay.DDP.7.1.x265-EDGE2020",
+    "page": "https://nzbgeek.info/geekseek.php?guid=e2c1064b8a4650558707e29465ed2ed7",
+    "date": "Sat, 08 Jun 2024 17:27:49 +0000",
+    "size": 5657736000,
+    "category": "Movies > BluRay"
+   },
+   {
+    "name": "No.Time.to.Die.2021.IMAX.Edition.x265.2160p.Snoopy",
+    "page": "https://nzbgeek.info/geekseek.php?guid=b7931bad3e32f0b0b24c86ff469db638",
+    "date": "Fri, 12 Apr 2024 21:21:10 +0000",
+    "size": 20019852000,
+    "category": "Movies > UHD"
+   },
+   {
+    "name": "No.Time.to.Die.2021.1080p.BluRay.H264.AAC",
+    "page": "https://nzbgeek.info/geekseek.php?guid=14360ab0beabe0f4c898712afd9127fa",
+    "date": "Sun, 15 Oct 2023 22:21:59 +0000",
+    "size": 3683924000,
+    "category": "Movies > BluRay"
+   },
+   {
+    "name": "No.Time.to.Die.2021.1080p.BluRay.H264.AAC",
+    "page": "https://nzbgeek.info/geekseek.php?guid=b3fbe8ac11688f23df36e2612a9e93c1",
+    "date": "Sun, 15 Oct 2023 21:35:50 +0000",
+    "size": 3683924000,
+    "category": "Movies > BluRay"
+   },
+   {
+    "name": "No.Time.to.Die.2021.1080p.BluRay.H264.DolbyD.5.1nickarad",
+    "page": "https://nzbgeek.info/geekseek.php?guid=f2ef471c3ee0a2e4581d092a7c20cc9e",
+    "date": "Sun, 10 Sep 2023 02:54:23 +0000",
+    "size": 4128004000,
+    "category": "Movies > BluRay"
+   },
+   {
+    "name": "No.Time.To.Die.2021.1080p.WEBRip.x265",
+    "page": "https://nzbgeek.info/geekseek.php?guid=dd404a6d564ea9d4976fa65912dfe368",
+    "date": "Tue, 29 Aug 2023 12:24:37 +0000",
+    "size": 3009343000,
+    "category": "Movies > HD"
+   }
+  ]
+ },
+ {
+  "id": 10050241,
+  "type": "film",
+  "titlePl": "Peaky Blinders: Nieśmiertelny",
+  "titleOrig": "Peaky Blinders: The Immortal Man",
+  "year": 2026,
+  "rating": 5.81557,
+  "ratingCount": 21542,
+  "query": "Peaky Blinders: The Immortal Man",
+  "error": "",
+  "results": [
+   {
+    "name": "Peaky.Blinders.the.Immortal.Man.2026.MULTi.1080p.WEB.H265-GL0P",
+    "page": "https://nzbgeek.info/geekseek.php?guid=bcb32086c1e5e71ecaf4fed11268a2f5",
+    "date": "Sat, 31 Oct 2026 06:10:49 +0000",
+    "size": 2201289000,
+    "category": "Movies > HD"
+   },
+   {
+    "name": "Peaky.Blinders.The.Immortal.Man.2026.2160p.NF.WEB-DL.DDP.5.1.Atmos.DV.H.265-CHDWEB",
+    "page": "https://nzbgeek.info/geekseek.php?guid=80fc95d765be82afc31f239c22221f18",
+    "date": "Fri, 09 Oct 2026 23:50:21 +0000",
+    "size": 17913288000,
+    "category": "Movies > UHD"
+   },
+   {
+    "name": "peaky.blinders.the.immortal.man.2026.1080p.bluray.ddp.5.1.10bit.h.265-ivy",
+    "page": "https://nzbgeek.info/geekseek.php?guid=2a82abc34e028d8cfdeb23f92eb04081",
+    "date": "Tue, 06 Oct 2026 16:14:31 +0000",
+    "size": 2482306000,
+    "category": "Movies > BluRay"
+   },
+   {
+    "name": "Peaky.Blinders.The.Immortal.Man.2026.1080p.BluRay.DDP.5.1.10bit.H.265-iVy",
+    "page": "https://nzbgeek.info/geekseek.php?guid=e8d6b01f09749b47c20eabc871897ddd",
+    "date": "Tue, 06 Oct 2026 15:02:06 +0000",
+    "size": 2677734000,
+    "category": "Movies > BluRay"
+   },
+   {
+    "name": "Peaky.Blinders.The.Immortal.Man.2026.NORDiC.1080p.NF.WEB-DL.H.265-NORViNE",
+    "page": "https://nzbgeek.info/geekseek.php?guid=1297237054f770a29b6801c3586e6b97",
+    "date": "Mon, 17 Aug 2026 22:06:42 +0000",
+    "size": 5008450000,
+    "category": "Movies > HD"
+   },
+   {
+    "name": "Peaky.Blinders.The.Immortal.Man.2026.iNTERNAL.1080p.NF.WEBRip.HEVC.10bit.AAC5.1-LuCY",
+    "page": "https://nzbgeek.info/geekseek.php?guid=4742547d26401d17082d3e9370549e6f",
+    "date": "Thu, 16 Jul 2026 11:48:48 +0000",
+    "size": 2546142000,
+    "category": "Movies > HD"
+   },
+   {
+    "name": "Peaky.Blinders.The.Immortal.Man.2026.1080p.NF.WEB-DL.DDP5.1.Atmos.H.264-Kitsune",
+    "page": "https://nzbgeek.info/geekseek.php?guid=a711cd80ff1c48a36ed6b21d7cb77f48",
+    "date": "Thu, 16 Jul 2026 02:43:32 +0000",
+    "size": 5073609000,
+    "category": "Movies > HD"
+   },
+   {
+    "name": "Peaky.Blinders.The.Immortal.Man.2026.1080p.NF.WEB-DL.DDP5.1.Atmos.H.264-Kitsune",
+    "page": "https://nzbgeek.info/geekseek.php?guid=b6b1be022cd659ff4f7e0d5d3c03c3f9",
+    "date": "Wed, 15 Jul 2026 22:33:20 +0000",
+    "size": 5073528000,
+    "category": "Movies > HD"
+   },
+   {
+    "name": "Peaky.Blinders.The.Immortal.Man.2026.1080p.Remux.BluRay.DDP5.1.Atmos.H264.MULTI-andrehsa",
+    "page": "https://nzbgeek.info/geekseek.php?guid=3298bf0bab874a06afdf71f07120e212",
+    "date": "Tue, 30 Jun 2026 17:10:46 +0000",
+    "size": 28331600000,
+    "category": "Movies > BluRay"
+   },
+   {
+    "name": "Peaky.Blinders.The.Immortal.Man.2026.2160p.NF.WEB-DL.DV.HDR.MULTi-Ben.The.Men",
+    "page": "https://nzbgeek.info/geekseek.php?guid=1410f27615ab63f93a2a0cba2882e85c",
+    "date": "Thu, 11 Jun 2026 13:29:53 +0000",
+    "size": 29372741000,
+    "category": "Movies > UHD"
+   },
+   {
+    "name": "Peaky.Blinders.The.Immortal.Man.2026.1080p.ITA-ENG.MULTI.WEBRip.x265.AAC-V3SP4EV3R",
+    "page": "https://nzbgeek.info/geekseek.php?guid=e9da0db29f95b486a7026b92e91ec9a6",
+    "date": "Sun, 07 Jun 2026 01:07:34 +0000",
+    "size": 2275572000,
+    "category": "Movies > Foreign"
+   },
+   {
+    "name": "Peaky.Blinders.The.Immortal.Man.2026.1080p.NF.WEBRip.AAC5.1.10bits.x265-Rapta",
+    "page": "https://nzbgeek.info/geekseek.php?guid=c91ab9fecf5fca7acfe07306ab30e974",
+    "date": "Sun, 03 May 2026 22:04:56 +0000",
+    "size": 1436145000,
+    "category": "Movies > HD"
+   },
+   {
+    "name": "Peaky.Blinders.The.Immortal.Man.2026.1080p.H.264.iTA.EnG.AC3.Sub.iTA.EnG-MIRCrew",
+    "page": "https://nzbgeek.info/geekseek.php?guid=3f727f2d93d4808470150229058a019e",
+    "date": "Sun, 03 May 2026 07:58:26 +0000",
+    "size": 5959671000,
+    "category": "Movies > Foreign"
+   },
+   {
+    "name": "Peaky.Blinders.the.Immortal.Man.2026.720p.H.264.Ac3.5.1Ita.Eng.Sub.Ita.NUita.Eng-MIRCrew",
+    "page": "https://nzbgeek.info/geekseek.php?guid=6407156dd1fe40812d8de80625fae404",
+    "date": "Sun, 03 May 2026 07:57:25 +0000",
+    "size": 2882267000,
+    "category": "Movies > Foreign"
+   },
+   {
+    "name": "Peaky.Blinders.The.Immortal.Man.2026.iTA-ENG.WEB-DL.2160p.HEVC.HDR.x265-CYBER",
+    "page": "https://nzbgeek.info/geekseek.php?guid=7e53b8e510eb3eb777e09973e4eb3dff",
+    "date": "Fri, 01 May 2026 03:47:40 +0000",
+    "size": 22701401000,
+    "category": "Movies > UHD"
+   },
+   {
+    "name": "Peaky.Blinders.The.Immortal.Man.2026.iTA-ENG.WEB-DL.1080p.x264-CYBER",
+    "page": "https://nzbgeek.info/geekseek.php?guid=bad487c7911fb5fe5aa4084b9abcda30",
+    "date": "Fri, 01 May 2026 03:37:36 +0000",
+    "size": 7997684000,
+    "category": "Movies > Foreign"
+   },
+   {
+    "name": "Peaky.Blinders.The.Immortal.Man.[2026].2160p.4K.WEB.5.1-LAMA",
+    "page": "https://nzbgeek.info/geekseek.php?guid=0d5a4693b02a2aa44524fd63b8a8f77f",
+    "date": "Tue, 07 Apr 2026 22:38:13 +0000",
+    "size": 5764545000,
+    "category": "Movies > UHD"
+   },
+   {
+    "name": "Peaky.Blinders.The.Immortal.Man.2026.2160p.NF.WEB-DL.DoVi.H.265.10bit.DDP5.1.Atmos-UBWEB",
+    "page": "https://nzbgeek.info/geekseek.php?guid=80c6bf887fcce12e5c053aef8701734a",
+    "date": "Sun, 05 Apr 2026 03:07:18 +0000",
+    "size": 20990134000,
+    "category": "Movies > UHD"
+   },
+   {
+    "name": "Peaky.Blinders.The.Immortal.Man.2026.REPACK.720p.WEBRip.DD.5.1.Atmos.x264-playHD",
+    "page": "https://nzbgeek.info/geekseek.php?guid=fb83a1fec672e987d93ec33a2e2636c6",
+    "date": "Mon, 30 Mar 2026 21:23:37 +0000",
+    "size": 7765849000,
+    "category": "Movies > SD"
+   },
+   {
+    "name": "Peaky.Blinders-The.Immortal.Man.[2026].[2160p.NF.WEB-DL.Hybrid.H265.DV.HDR.DDP.Atmos.5.1.English-HONE]",
+    "page": "https://nzbgeek.info/geekseek.php?guid=ebd6db40d4f674e0022057312c3835f6",
+    "date": "Thu, 26 Mar 2026 01:55:06 +0000",
+    "size": 17560667000,
+    "category": "Movies > UHD"
+   },
+   {
+    "name": "Peaky.Blinders-The.Immortal.Man.[2026].[2160p.NF.WEB-DL.H265.SDR.DDP.Atmos.5.1.English-HONE]",
+    "page": "https://nzbgeek.info/geekseek.php?guid=df07b39498c6c8704bf3f3a2e91b301f",
+    "date": "Thu, 26 Mar 2026 01:45:54 +0000",
+    "size": 13715138000,
+    "category": "Movies > UHD"
+   },
+   {
+    "name": "Peaky.Blinders.The.Immortal.Man.2026.2160p.NF.WEB-DL.DDP5.1.Atmos.HDR.H.265-HHWEB",
+    "page": "https://nzbgeek.info/geekseek.php?guid=1f4d20f88fab09842c11b552a3f50575",
+    "date": "Wed, 25 Mar 2026 04:08:59 +0000",
+    "size": 14647124000,
+    "category": "Movies > UHD"
+   },
+   {
+    "name": "Peaky.Blinders.The.Immortal.Man.2026.2160p.NF.WEB-DL.DDP5.1.Atmos.HDR.H.265-HHWEB",
+    "page": "https://nzbgeek.info/geekseek.php?guid=79d344c41790ac22feaedf18b7b9f6fb",
+    "date": "Wed, 25 Mar 2026 03:13:46 +0000",
+    "size": 17223146000,
+    "category": "Movies > UHD"
+   },
+   {
+    "name": "Peaky.Blinders.The.Immortal.Man.2026.2160p.NF.WEB-DL.DDP5.1.Atmos.H.265-HHWEB",
+    "page": "https://nzbgeek.info/geekseek.php?guid=2cd025d052b3d8196e94587a4215a931",
+    "date": "Wed, 25 Mar 2026 03:01:21 +0000",
+    "size": 14926812000,
+    "category": "Movies > UHD"
+   },
+   {
+    "name": "Peaky.Blinders.The.Immortal.Man.2026.2160p.NF.WEB-DL.DDP5.1.Atmos.H.265-HHWEB",
+    "page": "https://nzbgeek.info/geekseek.php?guid=7c6a85e8b9e014bbf1e327025270fe65",
+    "date": "Wed, 25 Mar 2026 01:37:30 +0000",
+    "size": 17574784000,
+    "category": "Movies > UHD"
+   },
+   {
+    "name": "Peaky.Blinders.The.Immortal.Man.2026.2160p.10bit.HDR.DV.WEBRip.6CH.x265.HEVC-PSA",
+    "page": "https://nzbgeek.info/geekseek.php?guid=d367e9e8d4a789c1f6c33f1390063b76",
+    "date": "Mon, 23 Mar 2026 03:24:11 +0000",
+    "size": 3546836000,
+    "category": "Movies > UHD"
+   },
+   {
+    "name": "Peaky.Blinders.The.Immortal.Man.2026.720p.WEBRip.DD.5.1.Atmos.x264-playHD",
+    "page": "https://nzbgeek.info/geekseek.php?guid=7cc526f9c99d12b5c4978cba519c9839",
+    "date": "Mon, 23 Mar 2026 01:53:37 +0000",
+    "size": 7765831000,
+    "category": "Movies > SD"
+   },
+   {
+    "name": "Peaky.Blinders.The.Immortal.Man.2026.2160p.NF.WEB-DL.DUAL.DDP5.1.Atmos.DoVi.HDR.H.265-TURG",
+    "page": "https://nzbgeek.info/geekseek.php?guid=0bf658a31da0aeef224f271d41fc12b6",
+    "date": "Mon, 23 Mar 2026 01:08:52 +0000",
+    "size": 21342759000,
+    "category": "Movies > UHD"
+   },
+   {
+    "name": "Peaky.Blinders.The.Immortal.Man.2026.1080p.NF.WEB-DL.DUAL.DDP5.1.Atmos.H.264-TURG",
+    "page": "https://nzbgeek.info/geekseek.php?guid=672413c45fe9a79613c1cc02c8a4327f",
+    "date": "Mon, 23 Mar 2026 00:16:45 +0000",
+    "size": 6652856000,
+    "category": "Movies > HD"
+   },
+   {
+    "name": "Peaky.Blinders.The.Immortal.Man.2026.2160p.NF.WEB-DL.DDP5.1.Atmos.DV.H.265-FLUX",
+    "page": "https://nzbgeek.info/geekseek.php?guid=5b5529ed97db248a32942e021c226683",
+    "date": "Sun, 22 Mar 2026 15:39:44 +0000",
+    "size": 17914108000,
+    "category": "Movies > UHD"
+   },
+   {
+    "name": "Peaky.Blinders.The.Immortal.Man.2026.1080p.WEBRip.DD+5.1.Atmos.x264-playHD",
+    "page": "https://nzbgeek.info/geekseek.php?guid=deaed98755637496d89fab0053cb51ec",
+    "date": "Sun, 22 Mar 2026 15:08:48 +0000",
+    "size": 13688807000,
+    "category": "Movies > HD"
+   },
+   {
+    "name": "Peaky.Blinders.The.Immortal.Man.2026.1080p.NF.WEB-DL.DDP5.1.Atmos.H.264-FLUX",
+    "page": "https://nzbgeek.info/geekseek.php?guid=16383b0e5ad2ff490a4aae077ef8961f",
+    "date": "Sun, 22 Mar 2026 15:03:54 +0000",
+    "size": 5073610000,
+    "category": "Movies > HD"
+   },
+   {
+    "name": "Peaky.Blinders.The.Immortal.Man.2026.1080p.WEBRip.DD+5.1.Atmos.x264-playHD",
+    "page": "https://nzbgeek.info/geekseek.php?guid=0421ac128bba35308fa3d705765867b4",
+    "date": "Sun, 22 Mar 2026 11:35:18 +0000",
+    "size": 16102997000,
+    "category": "Movies > HD"
+   },
+   {
+    "name": "Peaky.Blinders.The.Immortal.Man.2026.720p.WEBRip.DD+5.1.Atmos.x264-playHD",
+    "page": "https://nzbgeek.info/geekseek.php?guid=cfbb7ae78c980a415163c3556f19ca6b",
+    "date": "Sun, 22 Mar 2026 11:33:59 +0000",
+    "size": 9130158000,
+    "category": "Movies > SD"
+   },
+   {
+    "name": "Peaky.Blinders.the.Immortal.Man.2026.2160p.WEB-DL.AAC2.0.AV1-LuCY",
+    "page": "https://nzbgeek.info/geekseek.php?guid=f2c43b28375cd5ffe2906f949df623d9",
+    "date": "Sun, 22 Mar 2026 04:29:02 +0000",
+    "size": 26219255000,
+    "category": "Movies > UHD"
+   },
+   {
+    "name": "Peaky.Blinders.The.Immortal.Man.2026.2160p.MULTI.WEB-DL.SDR.H265-AOC",
+    "page": "https://nzbgeek.info/geekseek.php?guid=36043960b587a3f04ea99e0e8493b603",
+    "date": "Sat, 21 Mar 2026 14:21:58 +0000",
+    "size": 19705564000,
+    "category": "Movies > UHD"
+   },
+   {
+    "name": "Peaky.Blinders.The.Immortal.Man.2026.2160p.Hybrid.MULTI.WEB-DL.DV.HDR.H265-AOC",
+    "page": "https://nzbgeek.info/geekseek.php?guid=0da9419fe1c3861b1d281f739a4de09a",
+    "date": "Sat, 21 Mar 2026 14:13:11 +0000",
+    "size": 23551248000,
+    "category": "Movies > UHD"
+   },
+   {
+    "name": "Peaky.Blinders.The.Immortal.Man.2026.1080p.Netflix.WEB-DL.AVC.DDP.5.1.Atmos-DBTV",
+    "page": "https://nzbgeek.info/geekseek.php?guid=0c425470e183866e4cc6b4bf8a434159",
+    "date": "Sat, 21 Mar 2026 08:34:23 +0000",
+    "size": 5964010000,
+    "category": "Movies > HD"
+   },
+   {
+    "name": "Peaky.Blinders.The.Immortal.Man.2026.2160p.NF.WEB-DL.DDP5.1.Atmos.DV.HDR10.H.265-WDYM",
+    "page": "https://nzbgeek.info/geekseek.php?guid=1f8148454597ee8f878d3be87ff488c1",
+    "date": "Sat, 21 Mar 2026 00:34:57 +0000",
+    "size": 20673008000,
+    "category": "Movies > UHD"
+   },
+   {
+    "name": "Peaky.Blinders.The.Immortal.Man.2026.2160p.NF.WEB-DL.DDP5.1.Atmos.H.265-BYNDR",
+    "page": "https://nzbgeek.info/geekseek.php?guid=fe0bec119976c3aa3fb513c5dea3dd0c",
+    "date": "Sat, 21 Mar 2026 00:34:28 +0000",
+    "size": 17538485000,
+    "category": "Movies > UHD"
+   },
+   {
+    "name": "peaky.blinders.the.immortal.man.2026.1080p.10bit.webrip.6ch.x265.hevc-psa",
+    "page": "https://nzbgeek.info/geekseek.php?guid=dac833a7e887c77287f4ff3a7ae78699",
+    "date": "Fri, 20 Mar 2026 22:46:33 +0000",
+    "size": 2063109000,
+    "category": "Movies > HD"
+   },
+   {
+    "name": "Peaky.Blinders.The.Immortal.Man.2026.HDR.2160p.WEB.h265-ETHEL",
+    "page": "https://nzbgeek.info/geekseek.php?guid=80f9084eb0264f9a3be98fb35c9e2f77",
+    "date": "Fri, 20 Mar 2026 18:47:15 +0000",
+    "size": 17522502000,
+    "category": "Movies > UHD"
+   },
+   {
+    "name": "Peaky.Blinders.The.Immortal.Man.2026.DV.2160p.WEB.h265-ETHEL",
+    "page": "https://nzbgeek.info/geekseek.php?guid=f9b8224f7b8c5a91e9dff1de8af8b710",
+    "date": "Fri, 20 Mar 2026 18:02:48 +0000",
+    "size": 17912950000,
+    "category": "Movies > UHD"
+   },
+   {
+    "name": "Peaky.Blinders.The.Immortal.Man.2026.2160p.NF.WEB-DL.DDP5.1.Atmos.DV.HDR.H.265-FLUX",
+    "page": "https://nzbgeek.info/geekseek.php?guid=f98034428252a4e6969fb54deb4fd2f2",
+    "date": "Fri, 20 Mar 2026 17:43:30 +0000",
+    "size": 17561874000,
+    "category": "Movies > UHD"
+   },
+   {
+    "name": "Peaky.Blinders.The.Immortal.Man.2026.2160p.WEB.h265-ETHEL",
+    "page": "https://nzbgeek.info/geekseek.php?guid=5bd2b1215c6e2da55ded643e73c10e54",
+    "date": "Fri, 20 Mar 2026 17:07:09 +0000",
+    "size": 13715576000,
+    "category": "Movies > UHD"
+   },
+   {
+    "name": "Peaky.Blinders.The.Immortal.Man.2026.2160p.NF.WEB-DL.DV.HDR.x265.DDP5.1.Atmos-BiVerseADWeb",
+    "page": "https://nzbgeek.info/geekseek.php?guid=9a0969a21739da36bbce8cf8a87031e0",
+    "date": "Fri, 20 Mar 2026 16:08:59 +0000",
+    "size": 20701486000,
+    "category": "Movies > UHD"
+   },
+   {
+    "name": "Peaky.Blinders.The.Immortal.Man.2026.1080p.NF.WEB-DL.x264.DDP5.1.Atmos-BiVerseADWeb",
+    "page": "https://nzbgeek.info/geekseek.php?guid=569267ff16a7e1872d1aeaeccc13d349",
+    "date": "Fri, 20 Mar 2026 15:21:23 +0000",
+    "size": 6009764000,
+    "category": "Movies > HD"
+   },
+   {
+    "name": "peaky.blinders.the.immortal.man.2026.720p.10bit.webrip.6ch.x265.hevc-psa",
+    "page": "https://nzbgeek.info/geekseek.php?guid=e891d7f3656f6d49a7ff71167e1b7688",
+    "date": "Fri, 20 Mar 2026 13:40:33 +0000",
+    "size": 914885000,
+    "category": "Movies > SD"
+   },
+   {
+    "name": "peaky.blinders.the.immortal.man.2026.1080p.webrip.x264.aac5.1-yts.bz",
+    "page": "https://nzbgeek.info/geekseek.php?guid=e2836934174b96190fe8f54173e9c055",
+    "date": "Fri, 20 Mar 2026 11:07:11 +0000",
+    "size": 2376241000,
+    "category": "Movies > HD"
+   },
+   {
+    "name": "Peaky.Blinders.The.Immortal.Man.2026.2160p.NF.WEB-DL.DDP.5.1.Atmos.H.265-CHDWEB",
+    "page": "https://nzbgeek.info/geekseek.php?guid=cabe0ce5b086c1ce14ea9358c8237bc3",
+    "date": "Fri, 20 Mar 2026 09:50:07 +0000",
+    "size": 13715505000,
+    "category": "Movies > UHD"
+   }
+  ]
+ },
+ {
+  "id": 690006,
+  "type": "film",
+  "titlePl": "Gliniarz z Beverly Hills: Axel F",
+  "titleOrig": "Beverly Hills Cop: Axel F",
+  "year": 2024,
+  "rating": 6.25168,
+  "ratingCount": 21921,
+  "query": "Beverly Hills Cop: Axel F",
+  "error": "",
+  "results": [
+   {
+    "name": "Beverly.Hills.Cop.Axel.F.2024.1080p.WEBRip.AAC5.1.10bits.x265-Rapta",
+    "page": "https://nzbgeek.info/geekseek.php?guid=8820337fa4ae624c0029c3149759c4a0",
+    "date": "Sun, 03 May 2026 23:18:55 +0000",
+    "size": 1753019000,
+    "category": "Movies > HD"
+   },
+   {
+    "name": "Beverly.Hills.Cop.Axel.F.2024.1080p.WEBRip.DDP.Atmos.5.1.8bit.H.265-iVy",
+    "page": "https://nzbgeek.info/geekseek.php?guid=d5781e746b274ba91ff1b22f0c52131f",
+    "date": "Mon, 04 Aug 2025 09:37:02 +0000",
+    "size": 2840746000,
+    "category": "Movies > HD"
+   },
+   {
+    "name": "Beverly.Hills.Cop.Axel.F.2024.1080p.WEBRip.DD.5.1.Atmos.x264-playHD",
+    "page": "https://nzbgeek.info/geekseek.php?guid=9a58ca8e625f9abb88432a7fbd3080be",
+    "date": "Mon, 21 Oct 2024 16:32:27 +0000",
+    "size": 13108439000,
+    "category": "Movies > HD"
+   },
+   {
+    "name": "Beverly.Hills.Cop.Axel.F.2024.720p.WEBRip.DD.5.1.Atmos.x264-playHD",
+    "page": "https://nzbgeek.info/geekseek.php?guid=45b4e9a6b510bb0d4b08e31fa70c2afd",
+    "date": "Mon, 21 Oct 2024 16:00:57 +0000",
+    "size": 7455907000,
+    "category": "Movies > HD"
+   },
+   {
+    "name": "Beverly.Hills.Cop.Axel.F.2024.1080p.NF.WEB-DL.DDP5.1.x264-EniaHD",
+    "page": "https://nzbgeek.info/geekseek.php?guid=2a83cd1c307f61bef80a992a04d55044",
+    "date": "Sun, 13 Oct 2024 01:54:15 +0000",
+    "size": 6371177000,
+    "category": "Movies > HD"
+   },
+   {
+    "name": "Beverly.Hills.Cop.Axel.F.2024.2160p.NF.WEB-DL.DDP5.1.Atmos.H.265-HHWEB",
+    "page": "https://nzbgeek.info/geekseek.php?guid=cf987115a04cb96591d67ed9cb870ca5",
+    "date": "Sat, 07 Sep 2024 00:09:21 +0000",
+    "size": 15439920000,
+    "category": "Movies > UHD"
+   },
+   {
+    "name": "Beverly.Hills.Cop.Axel.F.2024.1080p.WEBRip.DDP.Atmos.5.1.8bit.H.265-iVy",
+    "page": "https://nzbgeek.info/geekseek.php?guid=1273a829fb5060e435cd3de46ab21554",
+    "date": "Thu, 29 Aug 2024 16:26:41 +0000",
+    "size": 2551573000,
+    "category": "Movies > HD"
+   },
+   {
+    "name": "Beverly.Hills.Cop.Axel.F.2024.1080p.WEBRip.DDP.Atmos.5.1.8bit.H.265-iVy",
+    "page": "https://nzbgeek.info/geekseek.php?guid=be0b5b1a94ba56fc09befeef3088b3e9",
+    "date": "Thu, 29 Aug 2024 10:39:14 +0000",
+    "size": 2840724000,
+    "category": "Movies > HD"
+   },
+   {
+    "name": "Beverly.Hills.Cop.Axel.F.2024.2160p.4K.WEB.5.1-LAMA",
+    "page": "https://nzbgeek.info/geekseek.php?guid=0d1d3d30cc58823c918ef4d2c8c026b0",
+    "date": "Mon, 15 Jul 2024 00:20:18 +0000",
+    "size": 5940509000,
+    "category": "Movies > UHD"
+   },
+   {
+    "name": "Un.piedipiatti.a.Beverly.Hills.Axel.F-Beverly.Hills.Cop.Axel.F.2024.720p.h264.Ac3.5.1.Ita.Eng.Sub.Ita.Eng-MIRCrew",
+    "page": "https://nzbgeek.info/geekseek.php?guid=87b1c4201deb6561895905a8664999cc",
+    "date": "Sun, 14 Jul 2024 10:38:46 +0000",
+    "size": 2433160000,
+    "category": "Movies > Foreign"
+   },
+   {
+    "name": "Beverly.Hills.Cop.Axel.F.2024.1080p.WEBRip.x265.10bit.5.1-LAMA",
+    "page": "https://nzbgeek.info/geekseek.php?guid=fc999b3ed4751c92f6d163b5f5269bc2",
+    "date": "Sat, 13 Jul 2024 18:23:22 +0000",
+    "size": 2223328000,
+    "category": "Movies > HD"
+   },
+   {
+    "name": "Beverly.Hills.Cop.Axel.F.2024.1080p.WEBRip.x264.Dual.YG",
+    "page": "https://nzbgeek.info/geekseek.php?guid=445a19490ce30396588f60f836bf26f7",
+    "date": "Thu, 11 Jul 2024 01:22:05 +0000",
+    "size": 5844671000,
+    "category": "Movies > HD"
+   },
+   {
+    "name": "Beverly.Hills.Cop.Axel.F.2024.Hybrid.2160p.MULTI.WEB-DL.DV.HDR.H265-AOC",
+    "page": "https://nzbgeek.info/geekseek.php?guid=79b72e27f02e1310482ff31b633e4d46",
+    "date": "Wed, 10 Jul 2024 10:59:08 +0000",
+    "size": 15903746000,
+    "category": "Movies > UHD"
+   },
+   {
+    "name": "Beverly.Hills.Cop.Axel.F.2024.2160p.NF.WEB-DL.DDP5.1.Atmos.DV.HDR.H.265-FLUX",
+    "page": "https://nzbgeek.info/geekseek.php?guid=69506864755cb5915586f669f096c859",
+    "date": "Wed, 10 Jul 2024 03:41:20 +0000",
+    "size": 11622330000,
+    "category": "Movies > UHD"
+   },
+   {
+    "name": "Beverly.Hills.Cop.Axel.F.2024.HDR.2160p.WEB.H265-DazzlingCockyAvocetOfPurring",
+    "page": "https://nzbgeek.info/geekseek.php?guid=f4fc4e91a7e806d97d2fac583e6f36eb",
+    "date": "Wed, 10 Jul 2024 00:10:12 +0000",
+    "size": 11579220000,
+    "category": "Movies > UHD"
+   },
+   {
+    "name": "Beverly.Hills.Cop.Axel.F.2024.NORDiC.1080p.WEB-DL.H264-Oldstyle",
+    "page": "https://nzbgeek.info/geekseek.php?guid=920cff3a2626a73d76299733ba085305",
+    "date": "Tue, 09 Jul 2024 00:22:56 +0000",
+    "size": 7773003000,
+    "category": "Movies > HD"
+   },
+   {
+    "name": "Beverly.Hills.Cop.Axel.F.2024.NORDiC.1080p.WEB-DL.H264-Oldstyle",
+    "page": "https://nzbgeek.info/geekseek.php?guid=a86dea930f7a313ad6f3b044f3219850",
+    "date": "Mon, 08 Jul 2024 04:44:38 +0000",
+    "size": 7773003000,
+    "category": "Movies > HD"
+   },
+   {
+    "name": "Beverly.Hills.Cop.Axel.F.2024.NORDiC.1080p.HDRip.H265-Oldstyle",
+    "page": "https://nzbgeek.info/geekseek.php?guid=d695a61d3bf53c8842f9a807612779fb",
+    "date": "Mon, 08 Jul 2024 04:39:43 +0000",
+    "size": 5925571000,
+    "category": "Movies > HD"
+   },
+   {
+    "name": "Un.Piedipiatti.a.Beverly.Hills-Beverly.Hills.Cop-Axel.F.2024.WebDl.UpScaled.2160p.H265.10.bit.DV.HDR10+.ita.eng.AC3.5.1.sub.ita.eng.Licdom",
+    "page": "https://nzbgeek.info/geekseek.php?guid=ae9a5b614aec0deb49cbbf081a8436ac",
+    "date": "Sat, 06 Jul 2024 16:31:49 +0000",
+    "size": 5115609000,
+    "category": "Movies > UHD"
+   },
+   {
+    "name": "Beverly.Hills.Cop.Axel.F.2024.Multi.1080p.WebDl.HEVC-X265.POOTLED",
+    "page": "https://nzbgeek.info/geekseek.php?guid=f3e289cbc0528a97ae25d55a7e5ef3c6",
+    "date": "Thu, 04 Jul 2024 22:54:19 +0000",
+    "size": 3638589000,
+    "category": "Movies > HD"
+   },
+   {
+    "name": "Beverly.Hills.Cop.Axel.F.2024.1080p.WebRip.EAC3.5.1.X265-DTR",
+    "page": "https://nzbgeek.info/geekseek.php?guid=69e382dcf0bfb8a7d7ed222c27fb62ae",
+    "date": "Thu, 04 Jul 2024 22:47:49 +0000",
+    "size": 2574586000,
+    "category": "Movies > HD"
+   },
+   {
+    "name": "Beverly.Hills.Cop.Axel.F.2024.1080p.NF.WEB-DL.X264.6CH-Pahe",
+    "page": "https://nzbgeek.info/geekseek.php?guid=180095f2bfa2d6579fa6401495010dfa",
+    "date": "Thu, 04 Jul 2024 22:30:22 +0000",
+    "size": 2531885000,
+    "category": "Movies > HD"
+   },
+   {
+    "name": "Beverly.Hills.Cop.Axel.F.2024.1080p.WEB-DLRip.ViruseProject",
+    "page": "https://nzbgeek.info/geekseek.php?guid=6ed9e8b21b49408c4b143615b8fd71a4",
+    "date": "Thu, 04 Jul 2024 22:21:03 +0000",
+    "size": 4578993000,
+    "category": "Movies > HD"
+   },
+   {
+    "name": "Beverly.Hills.Cop.Axel.F.2024.720p.NF.WEB-DL.X264-Pahe",
+    "page": "https://nzbgeek.info/geekseek.php?guid=b6b788e5a86b44f24c1036103fb022b9",
+    "date": "Thu, 04 Jul 2024 22:18:17 +0000",
+    "size": 1233530000,
+    "category": "Movies > HD"
+   },
+   {
+    "name": "Beverly.Hills.Cop-Axel.F-2024.1080p.H264.ITA.ENG.AC3.5.1.WEBRip.Subs-LoZio.",
+    "page": "https://nzbgeek.info/geekseek.php?guid=fdeb68404b36add4e5aa07426511e032",
+    "date": "Thu, 04 Jul 2024 22:17:31 +0000",
+    "size": 3152764000,
+    "category": "Movies > Foreign"
+   },
+   {
+    "name": "Beverly.Hills.Cop.Axel.F.2024.1080p.WebRip.X264.Will1869",
+    "page": "https://nzbgeek.info/geekseek.php?guid=e22e5fa652fc65f36a28edaca3eb9355",
+    "date": "Thu, 04 Jul 2024 19:38:49 +0000",
+    "size": 3334641000,
+    "category": "Movies > HD"
+   },
+   {
+    "name": "Beverly.Hills.Cop-Axel.F.2024.720p.10bit.NF.WebRip.[Hindi.AAC.5.1-English.AAC.5.1].x265.HEVC-DaddyCooL",
+    "page": "https://nzbgeek.info/geekseek.php?guid=d4c5d20d4b91455b1dd23fa844e27906",
+    "date": "Thu, 04 Jul 2024 15:18:40 +0000",
+    "size": 1366577000,
+    "category": "Movies > HD"
+   },
+   {
+    "name": "Beverly.Hills.Cop.Axel.F.2024.1080p.WEB-DL.DDP5.1.Atmos.H264-AOC",
+    "page": "https://nzbgeek.info/geekseek.php?guid=88eb3094d202ec8750767df47f10b6fd",
+    "date": "Thu, 04 Jul 2024 13:25:40 +0000",
+    "size": 5249893000,
+    "category": "Movies > HD"
+   },
+   {
+    "name": "Beverly.Hills.Cop.Axel.F.2024.1080p.WEBRip.x265-KONTRAST",
+    "page": "https://nzbgeek.info/geekseek.php?guid=0dc33237e446e98644d5be88c7f2b801",
+    "date": "Thu, 04 Jul 2024 10:41:39 +0000",
+    "size": 2518436000,
+    "category": "Movies > HD"
+   },
+   {
+    "name": "Beverly.Hills.Cop.Axel.F.2024.720p.WEBRip.x265-PROTON",
+    "page": "https://nzbgeek.info/geekseek.php?guid=7488c5100fddae5139a41c91ab1b21b9",
+    "date": "Thu, 04 Jul 2024 10:37:28 +0000",
+    "size": 1319917000,
+    "category": "Movies > HD"
+   },
+   {
+    "name": "Beverly.Hills.Cop.Axel.F.2024.WEB-DLRip.ViruseProject",
+    "page": "https://nzbgeek.info/geekseek.php?guid=239bd67ad057cac359a050d8865da7de",
+    "date": "Thu, 04 Jul 2024 09:39:59 +0000",
+    "size": 2201390000,
+    "category": "Movies > HD"
+   },
+   {
+    "name": "Beverly.Hills.Cop.Axel.F.2024.1080p.WEB-DLRip.ViruseProject",
+    "page": "https://nzbgeek.info/geekseek.php?guid=f712f8144952bed4cefc20babfb4575d",
+    "date": "Thu, 04 Jul 2024 09:35:57 +0000",
+    "size": 4578994000,
+    "category": "Movies > HD"
+   },
+   {
+    "name": "Beverly.Hills.Cop.Axel.F.2024.Multi.1080p.WebDl.HEVC-X265.POOTLED",
+    "page": "https://nzbgeek.info/geekseek.php?guid=597e17824f08d59049f13f7e50357c49",
+    "date": "Thu, 04 Jul 2024 07:03:39 +0000",
+    "size": 3638590000,
+    "category": "Movies > HD"
+   },
+   {
+    "name": "Beverly.Hills.Cop.Axel.F.2024.1080p.WebRip.X264.Will1869",
+    "page": "https://nzbgeek.info/geekseek.php?guid=19f0e55ab8cd2d16e3355af5ef62bdb7",
+    "date": "Thu, 04 Jul 2024 00:58:44 +0000",
+    "size": 3334641000,
+    "category": "Movies > HD"
+   },
+   {
+    "name": "Beverly.Hills.Cop.Axel.F.2024.SPANiSH.LATiNO.1080p.NF.WEB-DL.DDP5.1.H.264-dem3nt3",
+    "page": "https://nzbgeek.info/geekseek.php?guid=d2e30f40e1b17335f8e89ba642569f3b",
+    "date": "Thu, 04 Jul 2024 00:09:55 +0000",
+    "size": 5844933000,
+    "category": "Movies > HD"
+   },
+   {
+    "name": "Beverly.Hills.Cop.Axel.F.2024.1080p.WEBRip.x265-DH",
+    "page": "https://nzbgeek.info/geekseek.php?guid=301d85444f599c80ad66323f8ddcddfc",
+    "date": "Wed, 03 Jul 2024 23:34:45 +0000",
+    "size": 3599900000,
+    "category": "Movies > HD"
+   },
+   {
+    "name": "Beverly.Hills.Cop.Axel.F.2024.1080p.10bit.WEBRip.6CH.X265.HEVC-PSA",
+    "page": "https://nzbgeek.info/geekseek.php?guid=906a9c708c6c8671f45883641bd2a0bf",
+    "date": "Wed, 03 Jul 2024 20:29:49 +0000",
+    "size": 2161638000,
+    "category": "Movies > HD"
+   },
+   {
+    "name": "Beverly.Hills.Cop.Axel.F.2024.720p.10bit.WEBRip.6CH.X265.HEVC-PSA",
+    "page": "https://nzbgeek.info/geekseek.php?guid=da9480ed442d492fbd63955f9cdcde96",
+    "date": "Wed, 03 Jul 2024 19:54:30 +0000",
+    "size": 1035707000,
+    "category": "Movies > HD"
+   },
+   {
+    "name": "Beverly.Hills.Cop.Axel.F.2024.FullHD.1080p.H264.Ita.Eng.AC3.5.1.Multisub.realDMDJ",
+    "page": "https://nzbgeek.info/geekseek.php?guid=88544d1f7d66e7852be01d36ce6afc35",
+    "date": "Wed, 03 Jul 2024 19:26:18 +0000",
+    "size": 3174755000,
+    "category": "Movies > Foreign"
+   },
+   {
+    "name": "Beverly.Hills.Cop.Axel.F.2024.1080p.NF.WEB-DL.ENG.LATINO.HINDI.TAMIL.TELUGU.DDP5.1.Atmos.H264-BEN.THE.MEN",
+    "page": "https://nzbgeek.info/geekseek.php?guid=df12b886c68e172053e959e9eec025d2",
+    "date": "Wed, 03 Jul 2024 18:18:56 +0000",
+    "size": 7757961000,
+    "category": "Movies > HD"
+   },
+   {
+    "name": "Beverly.Hills.Cop-Axel.F.2024.1080p.H264.iTA.EnG.AC3.Sub.iTA.EnG.AsPiDe-MIRCrew",
+    "page": "https://nzbgeek.info/geekseek.php?guid=e3c7a95a989b91734aeab4f3bfb55129",
+    "date": "Wed, 03 Jul 2024 16:00:15 +0000",
+    "size": 2807004000,
+    "category": "Movies > Foreign"
+   },
+   {
+    "name": "Beverly.Hills.Cop.Axel.F.2024.1080p.NF.WEBRip.DDP5.1.x265.10bit-LAMA",
+    "page": "https://nzbgeek.info/geekseek.php?guid=0126cbfbf701284c98702e4d73b337ca",
+    "date": "Wed, 03 Jul 2024 11:53:51 +0000",
+    "size": 3361238000,
+    "category": "Movies > HD"
+   },
+   {
+    "name": "Beverly.Hills.Cop.Axel.F.2024.1080p.NF.WEBRip.DDP5.1.x265.10bit-GalaxyRG265",
+    "page": "https://nzbgeek.info/geekseek.php?guid=f5bd0d662db22aee21af69ff48e05ed0",
+    "date": "Wed, 03 Jul 2024 11:41:46 +0000",
+    "size": 3361239000,
+    "category": "Movies > HD"
+   },
+   {
+    "name": "Beverly.Hills.Cop.Axel.F.2024.1080p.WEBRip.5.1-LAMA",
+    "page": "https://nzbgeek.info/geekseek.php?guid=cc25079badfaf44fcdcc2747806780a2",
+    "date": "Wed, 03 Jul 2024 10:56:11 +0000",
+    "size": 2452478000,
+    "category": "Movies > HD"
+   },
+   {
+    "name": "Beverly.Hills.Cop.Axel.F.2024.1080p.NF.WEB-DL.DDP5.1.Atmos.H.264-FLUX",
+    "page": "https://nzbgeek.info/geekseek.php?guid=c316212870e220a822ac5a7fea44814c",
+    "date": "Wed, 03 Jul 2024 10:34:09 +0000",
+    "size": 5254780000,
+    "category": "Movies > HD"
+   },
+   {
+    "name": "Beverly.Hills.Cop.Axel.F.2024.720p.WEBRip-LAMA",
+    "page": "https://nzbgeek.info/geekseek.php?guid=3aa4f0336b7b5d6ab14d150e1b1a7a22",
+    "date": "Wed, 03 Jul 2024 09:50:00 +0000",
+    "size": 1193048000,
+    "category": "Movies > HD"
+   },
+   {
+    "name": "Beverly.Hills.Cop.Axel.F.2024.720p.NF.WEB-DL.DDP5.1.Atmos.H.264-FLUX",
+    "page": "https://nzbgeek.info/geekseek.php?guid=fdb6ae7eb0e86f95c72b1b322bea5003",
+    "date": "Wed, 03 Jul 2024 09:17:14 +0000",
+    "size": 2552883000,
+    "category": "Movies > HD"
+   },
+   {
+    "name": "Beverly.Hills.Cop.Axel.F.2024.1080p.NF.WEBRip.DD5.1.x264-LAMA",
+    "page": "https://nzbgeek.info/geekseek.php?guid=f6d5f0184532209d209e7ec88757dd9c",
+    "date": "Wed, 03 Jul 2024 08:29:47 +0000",
+    "size": 1588858000,
+    "category": "Movies > HD"
+   },
+   {
+    "name": "Beverly.Hills.Cop.Axel.F.2024.1080p.NF.WEBRip.1400MB.DD5.1.x264-GalaxyRG",
+    "page": "https://nzbgeek.info/geekseek.php?guid=0f8abc5e21b429ed24a3603a21bf7d98",
+    "date": "Wed, 03 Jul 2024 08:22:38 +0000",
+    "size": 1588859000,
+    "category": "Movies > HD"
+   },
+   {
+    "name": "Beverly.Hills.Cop.Axel.F.2024.MULTI.1080p.WEB.X264-HiggsBoson",
+    "page": "https://nzbgeek.info/geekseek.php?guid=1ef3a053c5ace52282a4472679aa94c7",
+    "date": "Wed, 03 Jul 2024 08:21:46 +0000",
+    "size": 5966135000,
+    "category": "Movies > HD"
+   }
+  ]
+ },
+ {
+  "id": 10022351,
+  "type": "film",
+  "titlePl": "Obecność 4: Ostatnie namaszczenie",
+  "titleOrig": "The Conjuring: Last Rites",
+  "year": 2025,
+  "rating": 5.83409,
+  "ratingCount": 31155,
+  "query": "The Conjuring: Last Rites",
+  "error": "",
+  "results": [
+   {
+    "name": "The.Conjuring.Last.Rites.2025.IMAX.PROPER.UHD.BluRay.1080p.DD+Atmos.5.1.DoVi.HDR10+.x265-SM737",
+    "page": "https://nzbgeek.info/geekseek.php?guid=432ddc0b81da4882b99ac4781f65acc8",
+    "date": "Fri, 04 Dec 2026 08:03:56 +0000",
+    "size": 9780886000,
+    "category": "Movies > HD"
+   },
+   {
+    "name": "The.Conjuring.Last.Rites.2025.2160p.UHD.BluRay.HEVC.10bit.TrueHD7.1-LuCY",
+    "page": "https://nzbgeek.info/geekseek.php?guid=039d8dc5b22b2eb68271397201457bcb",
+    "date": "Sat, 21 Nov 2026 11:19:37 +0000",
+    "size": 2468761000,
+    "category": "Movies > UHD"
+   },
+   {
+    "name": "The.Conjuring.Last.Rites.2025.2160p.UHD.BluRay.TrueHD.Atmos.7.1.DV.HDR10P.x265-TRUNKS",
+    "page": "https://nzbgeek.info/geekseek.php?guid=38a8d666f07b7e2825e613906c5beb3d",
+    "date": "Fri, 20 Nov 2026 17:54:28 +0000",
+    "size": 35851723000,
+    "category": "Movies > UHD"
+   },
+   {
+    "name": "The.Conjuring.Last.Rites.2025.1080p.BluRay.REMUX.AVC.Atmos-TRiToN",
+    "page": "https://nzbgeek.info/geekseek.php?guid=e9224254507f52d7d7c98d4cc8980634",
+    "date": "Thu, 12 Nov 2026 06:03:37 +0000",
+    "size": 32395293000,
+    "category": "Movies > BluRay"
+   },
+   {
+    "name": "The.Conjuring.Last.Rites.2025.German.720p.HMAX.WEB-DL.MULTi.DDP5.1.Atmos.H.264-FUZEER",
+    "page": "https://nzbgeek.info/geekseek.php?guid=a2647dd7756f2eefd0f3ef12249711d0",
+    "date": "Sat, 26 Sep 2026 07:47:02 +0000",
+    "size": 8999758000,
+    "category": "Movies > Foreign"
+   },
+   {
+    "name": "The.Conjuring.Last.Rites.2025.German.2160p.HMAX.WEB-DL.MULTi.DDP5.1.Atmos.H.265-FUZEER",
+    "page": "https://nzbgeek.info/geekseek.php?guid=4e8e7acc32aeef7e612036834cb098a5",
+    "date": "Sat, 26 Sep 2026 07:45:44 +0000",
+    "size": 18502742000,
+    "category": "Movies > UHD"
+   },
+   {
+    "name": "The.Conjuring.Last.Rites.2025.German.1080p.HMAX.WEB-DL.MULTi.DDP5.1.Atmos.H.265-FUZEER",
+    "page": "https://nzbgeek.info/geekseek.php?guid=b18f9cf56b9d868a5d728f6043b1a6f0",
+    "date": "Sat, 26 Sep 2026 07:43:44 +0000",
+    "size": 9642783000,
+    "category": "Movies > Foreign"
+   },
+   {
+    "name": "The.Conjuring.Last.Rites.2025.2160p.AMZN.WEB-DL.DDP5.1.x265-TBMovies",
+    "page": "https://nzbgeek.info/geekseek.php?guid=099b09c0e082cd9033edd697600e4999",
+    "date": "Tue, 01 Sep 2026 10:33:15 +0000",
+    "size": 17801550000,
+    "category": "Movies > UHD"
+   },
+   {
+    "name": "The.Conjuring.Last.Rites.2025.1080p.AMZN.WEB-DL.DDP5.1.x265-TBMovies",
+    "page": "https://nzbgeek.info/geekseek.php?guid=7bb2c2905982a0de29475fd9e9e9d82d",
+    "date": "Tue, 01 Sep 2026 10:32:46 +0000",
+    "size": 7365651000,
+    "category": "Movies > HD"
+   },
+   {
+    "name": "The.Conjuring.Last.Rites.2025.1080p.OSN.WEB-DL.AVC.8bit.DDP.5.1.MultiAudios.ArSub.MultiSubs-Normal1406",
+    "page": "https://nzbgeek.info/geekseek.php?guid=80fba58d4c860ce14c81283e5c75b142",
+    "date": "Wed, 26 Aug 2026 09:05:40 +0000",
+    "size": 5699658000,
+    "category": "Movies > HD"
+   },
+   {
+    "name": "The.Conjuring.Last.Rites.2025.REPACK.IMAX.1080p.BDRip.HEVC.10bit.TrueHD.7.1.Atmos-MUSHR00M",
+    "page": "https://nzbgeek.info/geekseek.php?guid=8933294c13ca504f0af0abcfba809ec1",
+    "date": "Wed, 05 Aug 2026 18:59:36 +0000",
+    "size": 14347336000,
+    "category": "Movies > HD"
+   },
+   {
+    "name": "The.Conjuring.Last.Rites.2025.iNTERNAL.1080p.WEB-DL.AAC.x264-LuCY",
+    "page": "https://nzbgeek.info/geekseek.php?guid=5c0957622b6c6eef4a0cccd81fa1b900",
+    "date": "Sat, 18 Jul 2026 06:09:17 +0000",
+    "size": 3794609000,
+    "category": "Movies > HD"
+   },
+   {
+    "name": "The.Conjuring.Last.Rites.2025.2160p.HMAX.WEB-DL.DDPA.5.1.DV.H.265",
+    "page": "https://nzbgeek.info/geekseek.php?guid=0a0f86c1d3fd4f32b675a5885a2d19f1",
+    "date": "Thu, 28 May 2026 18:12:21 +0000",
+    "size": 4668353000,
+    "category": "Movies > UHD"
+   },
+   {
+    "name": "The.Conjuring.Last.Rites.2025.1080p.AMZN.WEB-DL.DDP.5.1.H.264",
+    "page": "https://nzbgeek.info/geekseek.php?guid=1010478407ac5fcceb07c24d5e8154ff",
+    "date": "Thu, 28 May 2026 17:33:14 +0000",
+    "size": 1645826000,
+    "category": "Movies > HD"
+   },
+   {
+    "name": "The.Conjuring.Last.Rites.2025.1080p.AMZN.WEB-DL.DDP.5.1.H.264-PiRaTeS",
+    "page": "https://nzbgeek.info/geekseek.php?guid=f10d901d60d81c8a90bd122a85153268",
+    "date": "Thu, 28 May 2026 10:10:00 +0000",
+    "size": 10095621000,
+    "category": "Movies > HD"
+   },
+   {
+    "name": "The.Conjuring.Last.Rites.2025.1080p.HMAX.WEB-DL.DDPA.5.1.H.265-PiRaTeS",
+    "page": "https://nzbgeek.info/geekseek.php?guid=4a76f296ae9e3fc61e5b94a9f27cf992",
+    "date": "Thu, 28 May 2026 09:58:37 +0000",
+    "size": 4471567000,
+    "category": "Movies > HD"
+   },
+   {
+    "name": "The.Conjuring.Last.Rites.2025.1080p.AMZN.WEB-DL.DDP.5.1.H.264-PiRaTeS",
+    "page": "https://nzbgeek.info/geekseek.php?guid=f61d5e8dfa2a7ba3d11d7830454fab6b",
+    "date": "Thu, 28 May 2026 09:47:12 +0000",
+    "size": 8577029000,
+    "category": "Movies > HD"
+   },
+   {
+    "name": "The.Conjuring.Last.Rites.2025.1080p.HMAX.WEB-DL.DDPA.5.1.H.265-PiRaTeS",
+    "page": "https://nzbgeek.info/geekseek.php?guid=6482467c3edee8345ec888ee37c33b82",
+    "date": "Thu, 28 May 2026 09:17:32 +0000",
+    "size": 3803847000,
+    "category": "Movies > HD"
+   },
+   {
+    "name": "The.Conjuring.Last.Rites.2025.2160p.HMAX.WEB-DL.DDPA.5.1.DV.HDR.H.265-PiRaTeS",
+    "page": "https://nzbgeek.info/geekseek.php?guid=9f92df758f653c277dc6dd22b1d15d01",
+    "date": "Thu, 28 May 2026 08:43:46 +0000",
+    "size": 15799329000,
+    "category": "Movies > UHD"
+   },
+   {
+    "name": "The.Conjuring.Last.Rites.2025.2160p.HMAX.WEB-DL.DDPA.5.1.DV.H.265-PiRaTeS",
+    "page": "https://nzbgeek.info/geekseek.php?guid=cc6d4c692090c6f8c2439171bc8a0fe5",
+    "date": "Thu, 28 May 2026 08:10:43 +0000",
+    "size": 18848051000,
+    "category": "Movies > UHD"
+   },
+   {
+    "name": "The.Conjuring.Last.Rites.2025.2160p.HMAX.WEB-DL.DDPA.5.1.DV.H.265-PiRaTeS",
+    "page": "https://nzbgeek.info/geekseek.php?guid=0ebf5c18f2f23e0f914f82146d04a8c1",
+    "date": "Thu, 28 May 2026 07:53:21 +0000",
+    "size": 16015156000,
+    "category": "Movies > UHD"
+   },
+   {
+    "name": "The.Conjuring.Last.Rites.2025.MULTi.FRENCH.HDR.2160p.WEB.H265",
+    "page": "https://nzbgeek.info/geekseek.php?guid=4a5c783dd32b38ee3cd08279be25f83e",
+    "date": "Mon, 25 May 2026 10:47:32 +0000",
+    "size": 18338247000,
+    "category": "Movies > Foreign"
+   },
+   {
+    "name": "The.Conjuring.Last.Rites-Korku.Seansi.4.Son.Ayin.2025.1080p.HBO.Max.WEB-DL.H.265.DUAL.EAC3-TSRG",
+    "page": "https://nzbgeek.info/geekseek.php?guid=4ad4b83c0a0cfb1ab0da0da0235b473d",
+    "date": "Tue, 28 Apr 2026 03:33:33 +0000",
+    "size": 4341840000,
+    "category": "Movies > Foreign"
+   },
+   {
+    "name": "The.Conjuring.Last.Rites.2025.2160p.HBO.Max.WEB-DL.H.265.DUAL.EAC3-TSRG",
+    "page": "https://nzbgeek.info/geekseek.php?guid=06a31068a8c44eb84105cdbabe4e3d92",
+    "date": "Sun, 26 Apr 2026 21:52:13 +0000",
+    "size": 5295198000,
+    "category": "Movies > UHD"
+   },
+   {
+    "name": "The.Conjuring.Last.Rites.2025.4K.HDR.DV.2160p.WEB-DL.Ita.Eng.x265-NAHOM",
+    "page": "https://nzbgeek.info/geekseek.php?guid=5dec9399f036a58cb6ce1544a95210e5",
+    "date": "Sat, 25 Apr 2026 15:37:31 +0000",
+    "size": 32753645000,
+    "category": "Movies > UHD"
+   },
+   {
+    "name": "The.Conjuring.Last.Rites.2025.2160p.HKG.UHD.Blu-ray.REMUX.HEVC.Atmos.TrueHD7.1-HDH",
+    "page": "https://nzbgeek.info/geekseek.php?guid=787c4b2d9c6310602d8dc89acc665f31",
+    "date": "Mon, 16 Mar 2026 18:18:33 +0000",
+    "size": 86734010000,
+    "category": "Movies > UHD"
+   },
+   {
+    "name": "The.Conjuring.Last.Rites.2025.2160p.HKG.UHD.Blu-ray.HEVC.Atmos.TrueHD7.1-DiYHDHome",
+    "page": "https://nzbgeek.info/geekseek.php?guid=71036c6bc88272824c4de98d7cb4c0a6",
+    "date": "Tue, 10 Mar 2026 23:16:05 +0000",
+    "size": 116155416000,
+    "category": "Movies > UHD"
+   },
+   {
+    "name": "The.Conjuring.Last.Rites.2025.COMPLETE.UHD.BLURAY-FR0MH3LL",
+    "page": "https://nzbgeek.info/geekseek.php?guid=5ad0d6a85601aad3b2cd5dbf4bda4392",
+    "date": "Mon, 09 Mar 2026 15:09:06 +0000",
+    "size": 115952081000,
+    "category": "Movies > BluRay"
+   },
+   {
+    "name": "The.Conjuring.Last.Rites.2025.COMPLETE.UHD.BLURAY-FR0MH3LL",
+    "page": "https://nzbgeek.info/geekseek.php?guid=3e65e498a01540d531b63fec6dfe2112",
+    "date": "Mon, 09 Mar 2026 07:04:50 +0000",
+    "size": 115952081000,
+    "category": "Movies > BluRay"
+   },
+   {
+    "name": "The.Conjuring.Last.Rites.2025.BluRay.1080p.TrueHD.Atmos.7.1.AVC.REMUX-FraMeSToR",
+    "page": "https://nzbgeek.info/geekseek.php?guid=f2b2de1a7c3b121eff0c2ff474cd965c",
+    "date": "Mon, 02 Feb 2026 09:00:49 +0000",
+    "size": 32048210000,
+    "category": "Movies > BluRay"
+   },
+   {
+    "name": "The.Conjuring.Last.Rites.2025.TRUEFRENCH.VF2.720p.WEB.H264-SUPPLY",
+    "page": "https://nzbgeek.info/geekseek.php?guid=c336c258e4d98badea13d827118246cc",
+    "date": "Thu, 22 Jan 2026 14:31:20 +0000",
+    "size": 4747419000,
+    "category": "Movies > Foreign"
+   },
+   {
+    "name": "The.Conjuring.Last.Rites.2025.MULTi.TRUEFRENCH.VF2.HDR.2160p.WEB.H265-SUPPLY",
+    "page": "https://nzbgeek.info/geekseek.php?guid=fb380ea7ede7ecd40bea677fd317fb26",
+    "date": "Thu, 22 Jan 2026 14:28:46 +0000",
+    "size": 18338302000,
+    "category": "Movies > Foreign"
+   },
+   {
+    "name": "The.Conjuring.Last.Rites.2025.MULTi.TRUEFRENCH.VF2.1080p.WEB.H264-SUPPLY",
+    "page": "https://nzbgeek.info/geekseek.php?guid=2325d52a94a93ab29651cd2799fed093",
+    "date": "Thu, 22 Jan 2026 14:20:02 +0000",
+    "size": 10119578000,
+    "category": "Movies > Foreign"
+   },
+   {
+    "name": "The.Conjuring.Last.Rites.2025.2160p.MAX.WEB-DL.DDP5.1.Atmos.H.265.HDR.DV.2Audio-HDSWEB",
+    "page": "https://nzbgeek.info/geekseek.php?guid=89f8ab623db2fdbd43e60423bd150642",
+    "date": "Fri, 09 Jan 2026 20:24:25 +0000",
+    "size": 18750301000,
+    "category": "Movies > UHD"
+   },
+   {
+    "name": "The.Conjuring.Last.Rites.2025.2160p.MAX.WEB-DL.DDP5.1.Atmos.H.265.DV.2Audio-HDSWEB",
+    "page": "https://nzbgeek.info/geekseek.php?guid=71ea4c259e341c9feba2990b56ef6d4a",
+    "date": "Fri, 09 Jan 2026 17:49:48 +0000",
+    "size": 19013269000,
+    "category": "Movies > UHD"
+   },
+   {
+    "name": "The.Conjuring.Last.Rites.2025.1080p.MAX.WEB-DL.DDP5.1.Atmos.H.265.2Audio-HDSWEB",
+    "page": "https://nzbgeek.info/geekseek.php?guid=b49574340a7847b29d9152462d9cefa6",
+    "date": "Fri, 09 Jan 2026 15:10:59 +0000",
+    "size": 4641863000,
+    "category": "Movies > HD"
+   },
+   {
+    "name": "The.Conjuring.Last.Rites.2025.COMPLETE.UHD.BLURAY-AKENATON-AsRequested",
+    "page": "https://nzbgeek.info/geekseek.php?guid=37499f5933907dc866787d6ebef929e8",
+    "date": "Wed, 07 Jan 2026 20:17:46 +0000",
+    "size": 102785380000,
+    "category": "Movies > BluRay"
+   },
+   {
+    "name": "The.Conjuring.Last.Rites.2025.COMPLETE.UHD.BLURAY-AKENATON-AsRequested",
+    "page": "https://nzbgeek.info/geekseek.php?guid=510101bf4e5868153d2aacdd3013c900",
+    "date": "Wed, 24 Dec 2025 22:08:12 +0000",
+    "size": 102785379000,
+    "category": "Movies > BluRay"
+   },
+   {
+    "name": "The.Conjuring.Last.Rites.2025.1080p.AMZN.WEB-DL.DUAL.DDP5.1.H.264-TURG",
+    "page": "https://nzbgeek.info/geekseek.php?guid=cffcd1d6ee9cc056f38a8822f0c0e7fc",
+    "date": "Tue, 23 Dec 2025 23:27:14 +0000",
+    "size": 10883306000,
+    "category": "Movies > HD"
+   },
+   {
+    "name": "The.Conjuring-Last.Rites.[2025].br.avc-d3g",
+    "page": "https://nzbgeek.info/geekseek.php?guid=39a262124f5cefa279b6d32ec89006da",
+    "date": "Wed, 26 Nov 2025 21:15:40 +0000",
+    "size": 38968437000,
+    "category": "Movies > BluRay"
+   },
+   {
+    "name": "The.Conjuring-Last.Rites.[2025].br.avc-d3g",
+    "page": "https://nzbgeek.info/geekseek.php?guid=8696c0c0867c0c440ca7c8b26f61a2eb",
+    "date": "Wed, 26 Nov 2025 18:18:46 +0000",
+    "size": 38968124000,
+    "category": "Movies > BluRay"
+   },
+   {
+    "name": "The.Conjuring.Last.Rites.2025.UHD.BluRay.2160p.DDP.Atmos.5.1.DV.HDR10Plus.x265-hallowed",
+    "page": "https://nzbgeek.info/geekseek.php?guid=a56477e81bde57aede71835e3b3682f1",
+    "date": "Wed, 26 Nov 2025 08:53:15 +0000",
+    "size": 20419790000,
+    "category": "Movies > UHD"
+   },
+   {
+    "name": "The.Conjuring-Last.Rites.[2025].[2160p.WEB-DL.H265.SDR.DDP.Atmos.5.1.English-HONE]",
+    "page": "https://nzbgeek.info/geekseek.php?guid=ef760df23547c4e1dfd938f59eac347c",
+    "date": "Wed, 26 Nov 2025 08:44:22 +0000",
+    "size": 26944237000,
+    "category": "Movies > UHD"
+   },
+   {
+    "name": "The.Conjuring-Last.Rites.[2025].[2160p.WEB-DL.H265.DV.DDP.Atmos.5.1.English-HONE]",
+    "page": "https://nzbgeek.info/geekseek.php?guid=4749b35b0d1d6606d05f458889823031",
+    "date": "Wed, 26 Nov 2025 08:32:23 +0000",
+    "size": 26965436000,
+    "category": "Movies > UHD"
+   },
+   {
+    "name": "The.Conjuring.Last.Rites.2025.BluRay.1080p.DDP.Atmos.5.1.x264-hallowed",
+    "page": "https://nzbgeek.info/geekseek.php?guid=fdf9a3cfbeac03cbf48cfea2bfbf9f5e",
+    "date": "Wed, 26 Nov 2025 08:22:06 +0000",
+    "size": 11817754000,
+    "category": "Movies > BluRay"
+   },
+   {
+    "name": "The.Conjuring-Last.Rites.2025.UHD.br.dv-hdr.multi.hevc-d3g",
+    "page": "https://nzbgeek.info/geekseek.php?guid=2ea5a0ecd6951a9caf22a6ece656432f",
+    "date": "Tue, 25 Nov 2025 00:01:55 +0000",
+    "size": 86874579000,
+    "category": "Movies > UHD"
+   },
+   {
+    "name": "The.Conjuring-Last.Rites.2025.UHD.br.dv-hdr.multi.hevc-d3g",
+    "page": "https://nzbgeek.info/geekseek.php?guid=56d2b4789f0a989af78d530057ff5dd0",
+    "date": "Mon, 24 Nov 2025 22:12:05 +0000",
+    "size": 86874802000,
+    "category": "Movies > UHD"
+   },
+   {
+    "name": "The.Conjuring.Last.Rites.2025.2160p.UHD.BluRay.DV.REMUX.HDR10.HEVC.TrueHD.7.1.Atmos-UnKn0wn",
+    "page": "https://nzbgeek.info/geekseek.php?guid=a672e5317dfd97100671efd69ba1013e",
+    "date": "Wed, 19 Nov 2025 19:06:01 +0000",
+    "size": 86855317000,
+    "category": "Movies > UHD"
+   },
+   {
+    "name": "The.Conjuring.Last.Rites.2025.RERIP.BDRip.x264-KNiVES",
+    "page": "https://nzbgeek.info/geekseek.php?guid=04c289846bf360952fe8d54986b4a879",
+    "date": "Mon, 17 Nov 2025 01:26:58 +0000",
+    "size": 703163000,
+    "category": "Movies > SD"
+   },
+   {
+    "name": "The.Conjuring.Last.Rites.2025.IMAX.2160p.UHD.Remux.HEVC.DoVi.TrueHD.Atmos.7.1-playBD",
+    "page": "https://nzbgeek.info/geekseek.php?guid=d5f3dc9c65ed17304cb17b5f0dae44e0",
+    "date": "Mon, 17 Nov 2025 00:23:10 +0000",
+    "size": 86860772000,
+    "category": "Movies > UHD"
+   }
+  ]
+ },
+ {
+  "id": 10046254,
+  "type": "film",
+  "titlePl": "Abigail",
+  "titleOrig": "Abigail",
+  "year": 2024,
+  "rating": 5.7532,
+  "ratingCount": 13039,
+  "query": "Abigail",
+  "error": "",
+  "results": [
+   {
+    "name": "Abigail.2024.2160p.UHD.BluRay.REMUX.DV.HDR.HEVC.Atmos-TRiToN",
+    "page": "https://nzbgeek.info/geekseek.php?guid=2a0a9386a1b79789bd0921471994b17f",
+    "date": "Sun, 20 Dec 2026 13:37:17 +0000",
+    "size": 56437073000,
+    "category": "Movies > UHD"
+   },
+   {
+    "name": "Abigail.2023.1080p.WEBRip.DDP.2.0.10bit.H.265-iVy",
+    "page": "https://nzbgeek.info/geekseek.php?guid=60c8f69ee30ecf52265a8cfd9beaf4a0",
+    "date": "Sat, 12 Dec 2026 02:44:28 +0000",
+    "size": 1594071000,
+    "category": "Movies > HD"
+   },
+   {
+    "name": "Abigail.2023.1080p.WEBRip.DDP.2.0.10bit.H.265-iVy",
+    "page": "https://nzbgeek.info/geekseek.php?guid=5b9481c6c55c0ed311862ea7f712297f",
+    "date": "Tue, 08 Dec 2026 03:01:34 +0000",
+    "size": 1478163000,
+    "category": "Movies > HD"
+   },
+   {
+    "name": "Abigail.2024.MULTI.VFF.2160p.BluRay.4KLight.DV.HDR10.EAC3.Atmos.7.1.x265-QTZ",
+    "page": "https://nzbgeek.info/geekseek.php?guid=8838d8e7b59424c676f9bcf678d619e7",
+    "date": "Mon, 30 Nov 2026 12:21:54 +0000",
+    "size": 7402255000,
+    "category": "Movies > UHD"
+   },
+   {
+    "name": "abigail.harm.2012.720p.bluray.x264-miserable",
+    "page": "https://nzbgeek.info/geekseek.php?guid=416586b9b4df3e9605a9c40a3bd46e1b",
+    "date": "Thu, 12 Nov 2026 03:28:45 +0000",
+    "size": 5102074000,
+    "category": "Movies > BluRay"
+   },
+   {
+    "name": "Abigail.2023.1080p.WEBRip.HEVC.10bit.AAC-LuCY",
+    "page": "https://nzbgeek.info/geekseek.php?guid=db1ede8da6d39a4acab2105055dd3dae",
+    "date": "Fri, 23 Oct 2026 05:44:26 +0000",
+    "size": 1995188000,
+    "category": "Movies > HD"
+   },
+   {
+    "name": "Abigail.2023.1080p.WEB-DL.H264-BobDobbs",
+    "page": "https://nzbgeek.info/geekseek.php?guid=2d50a4797e3459d2668133096235d15f",
+    "date": "Thu, 22 Oct 2026 18:16:06 +0000",
+    "size": 4601808000,
+    "category": "Movies > HD"
+   },
+   {
+    "name": "Abigail [2024]",
+    "page": "https://nzbgeek.info/geekseek.php?guid=3d4001a5284af0c7e75bc58078c0ee46",
+    "date": "Sat, 17 Oct 2026 00:07:41 +0000",
+    "size": 1983365000,
+    "category": "Movies > HD"
+   },
+   {
+    "name": "Abigail.2024.1080p.NF.WEB-DL.DUAL.DDP5.1.Atmos.H.264-TURG",
+    "page": "https://nzbgeek.info/geekseek.php?guid=31e40a3d79305b66dd3f6a5b907af877",
+    "date": "Sun, 21 Jun 2026 13:38:52 +0000",
+    "size": 6502130000,
+    "category": "Movies > HD"
+   },
+   {
+    "name": "Abigail.2024.720p.H.264.Ac3.5.1.Ita.Eng.Sub.Ita.Eng-MIRCrew",
+    "page": "https://nzbgeek.info/geekseek.php?guid=98b72d63c6cfd6574eab19c304851d81",
+    "date": "Fri, 22 May 2026 21:24:50 +0000",
+    "size": 2717422000,
+    "category": "Movies > Foreign"
+   },
+   {
+    "name": "Abigail.2019.WEBRip.1080p.x264.EAC3.ITA.ENG.SUB.ITA-Lullozzo",
+    "page": "https://nzbgeek.info/geekseek.php?guid=96bcef633cf738e83325d9a1198a207d",
+    "date": "Mon, 04 May 2026 21:56:39 +0000",
+    "size": 10268886000,
+    "category": "Movies > Foreign"
+   },
+   {
+    "name": "Abigail.2024.iTA-ENG.Bluray.1080p.x264-CYBER",
+    "page": "https://nzbgeek.info/geekseek.php?guid=4ef9adb530967c82b4859c5c581fb485",
+    "date": "Fri, 01 May 2026 22:21:19 +0000",
+    "size": 12496178000,
+    "category": "Movies > BluRay"
+   },
+   {
+    "name": "Abigail.2024.iTA-ENG.Bluray.1080p.x264-CYBER",
+    "page": "https://nzbgeek.info/geekseek.php?guid=17ab8673e1f0b9ed97f9284236f94c54",
+    "date": "Tue, 28 Apr 2026 14:02:06 +0000",
+    "size": 10552722000,
+    "category": "Movies > BluRay"
+   },
+   {
+    "name": "Abigail.2024.iTA-ENG.WEB-DL.2160p.HEVC.HDR.x265-CYBER",
+    "page": "https://nzbgeek.info/geekseek.php?guid=7690530e395092230da06d12cf36aae2",
+    "date": "Tue, 28 Apr 2026 13:48:40 +0000",
+    "size": 27958271000,
+    "category": "Movies > UHD"
+   },
+   {
+    "name": "Abigail.2024.4K.HDR.DV.2160p.BDRemux.Ita.Eng.x265-NAHOM",
+    "page": "https://nzbgeek.info/geekseek.php?guid=23611c4b89a37824c78e200016d5b904",
+    "date": "Sun, 26 Apr 2026 21:13:45 +0000",
+    "size": 66948694000,
+    "category": "Movies > UHD"
+   },
+   {
+    "name": "Abigail.2024.4K.HDR.DV.2160p.WEB-DL.Ita.Eng.x265-NAHOM",
+    "page": "https://nzbgeek.info/geekseek.php?guid=5d3973e9bc2f4870f7db0f8c11055562",
+    "date": "Wed, 22 Apr 2026 20:38:04 +0000",
+    "size": 26339335000,
+    "category": "Movies > UHD"
+   },
+   {
+    "name": "Abigail.2024.1080p.AMZN.WEB-DL.DDP5.1.SDR.H.264-GRiMM",
+    "page": "https://nzbgeek.info/geekseek.php?guid=bff1ac3ac630ca85a72acb2fde788332",
+    "date": "Wed, 18 Mar 2026 02:58:59 +0000",
+    "size": 7233047000,
+    "category": "Movies > HD"
+   },
+   {
+    "name": "Abigail.2024.1080p.AMZN.WEB-DL.DDP5.1.SDR.H.265-GRiMM",
+    "page": "https://nzbgeek.info/geekseek.php?guid=ef347755c8a703a27b497875ce3c75e3",
+    "date": "Tue, 10 Mar 2026 03:03:48 +0000",
+    "size": 2410690000,
+    "category": "Movies > HD"
+   },
+   {
+    "name": "Abigail.2024.1080p.BluRay.DD5.1.DUAL.x264-TORK",
+    "page": "https://nzbgeek.info/geekseek.php?guid=879f516e63b5d4ad2fcd87649ac82e38",
+    "date": "Fri, 13 Feb 2026 22:40:36 +0000",
+    "size": 3272253000,
+    "category": "Movies > BluRay"
+   },
+   {
+    "name": "Abigail.Lesley.Is.Back.In.Town.[1975].720p.WEBRip-LAMA",
+    "page": "https://nzbgeek.info/geekseek.php?guid=f1e43d607fedbd35babf2f9e4c7fd1c2",
+    "date": "Thu, 22 Jan 2026 09:35:37 +0000",
+    "size": 1015054000,
+    "category": "Movies > HD"
+   },
+   {
+    "name": "Abigail.Lesley.Is.Back.In.Town.[1975].1080p.WEBRip-LAMA",
+    "page": "https://nzbgeek.info/geekseek.php?guid=0b883ccd4725c7e7dc2840e06032767b",
+    "date": "Thu, 22 Jan 2026 01:51:13 +0000",
+    "size": 1884488000,
+    "category": "Movies > HD"
+   },
+   {
+    "name": "Abigail.2024.1080p.NF.WEB-DL.DUAL.DDP5.1.Atmos.H.264-TURG",
+    "page": "https://nzbgeek.info/geekseek.php?guid=93957770a5cc6f51766bdbd7797f9214",
+    "date": "Fri, 09 Jan 2026 21:16:26 +0000",
+    "size": 6502910000,
+    "category": "Movies > HD"
+   },
+   {
+    "name": "Abigail.Before.Beatrice.[2025].720p.WEBRip-LAMA",
+    "page": "https://nzbgeek.info/geekseek.php?guid=82f79a6cdce35ec8181ac262dca9d42a",
+    "date": "Fri, 12 Dec 2025 23:51:00 +0000",
+    "size": 1115257000,
+    "category": "Movies > HD"
+   },
+   {
+    "name": "Abigail.Before.Beatrice.[2025].1080p.WEBRip-LAMA",
+    "page": "https://nzbgeek.info/geekseek.php?guid=98871bb63d5ea22a9f4e67534f2829d6",
+    "date": "Fri, 12 Dec 2025 18:44:10 +0000",
+    "size": 2067934000,
+    "category": "Movies > HD"
+   },
+   {
+    "name": "abigail.before.beatrice.2025.web.h264-rbb",
+    "page": "https://nzbgeek.info/geekseek.php?guid=8946ffedce31c0f544338a3271ad45db",
+    "date": "Thu, 11 Dec 2025 07:00:12 +0000",
+    "size": 1001798000,
+    "category": "Movies > SD"
+   },
+   {
+    "name": "abigail.before.beatrice.2025.720p.web.h264-jff",
+    "page": "https://nzbgeek.info/geekseek.php?guid=28ceffdb405a63259449baff549050e2",
+    "date": "Thu, 11 Dec 2025 06:59:42 +0000",
+    "size": 1713032000,
+    "category": "Movies > HD"
+   },
+   {
+    "name": "Abigail.2024.COMPLETE.UHD.BLURAY-SURCODE-AsRequested",
+    "page": "https://nzbgeek.info/geekseek.php?guid=0cfbca585ce15d00af6d1ea09f1af46f",
+    "date": "Sat, 06 Sep 2025 14:27:01 +0000",
+    "size": 71425708000,
+    "category": "Movies > UHD"
+   },
+   {
+    "name": "Abigail.2024.1080p.BluRay.HEVC-HQ.Opus.7.1.incl.Commentary-MrTentsaw",
+    "page": "https://nzbgeek.info/geekseek.php?guid=0719f4ed3ff0a5a4d750027787d2846f",
+    "date": "Sun, 17 Aug 2025 09:19:47 +0000",
+    "size": 8226306000,
+    "category": "Movies > BluRay"
+   },
+   {
+    "name": "Abigail.2024.3D.Half-SBS.AC3.5.1.x264-JFC",
+    "page": "https://nzbgeek.info/geekseek.php?guid=4b1ad44666668681daa0d822b48db379",
+    "date": "Tue, 12 Aug 2025 17:11:29 +0000",
+    "size": 10103512000,
+    "category": "Movies > 3D"
+   },
+   {
+    "name": "Abigail.2024.1080p.BluRay.DDP.5.1.10bit.H.265-iVy",
+    "page": "https://nzbgeek.info/geekseek.php?guid=ea8b07bb5cf8978dee771027729c6255",
+    "date": "Mon, 04 Aug 2025 06:20:18 +0000",
+    "size": 1777889000,
+    "category": "Movies > BluRay"
+   },
+   {
+    "name": "Abigail.2024.UHD.br.dv-hdr.hevc-d3g",
+    "page": "https://nzbgeek.info/geekseek.php?guid=fd631b4a4538085a7df32cf11cce6a6d",
+    "date": "Thu, 08 May 2025 18:42:24 +0000",
+    "size": 55389626000,
+    "category": "Movies > UHD"
+   },
+   {
+    "name": "Abigail.2024.UHD.br.dv-hdr.hevc-d3g",
+    "page": "https://nzbgeek.info/geekseek.php?guid=e38693348aa4b10f2781cf96490ba2a1",
+    "date": "Thu, 08 May 2025 18:07:18 +0000",
+    "size": 55391227000,
+    "category": "Movies > UHD"
+   },
+   {
+    "name": "Abigail.2023.1080p.WEBRip.x265-DH",
+    "page": "https://nzbgeek.info/geekseek.php?guid=7cf984ce438e4a00952d7430bc981622",
+    "date": "Fri, 21 Mar 2025 15:05:33 +0000",
+    "size": 2007945000,
+    "category": "Movies > HD"
+   },
+   {
+    "name": "Abigail.2023.1080p.WEBRip.x265-DH",
+    "page": "https://nzbgeek.info/geekseek.php?guid=b853e46985b3735b6c501ae9ae66a81f",
+    "date": "Fri, 21 Mar 2025 14:14:04 +0000",
+    "size": 2007963000,
+    "category": "Movies > HD"
+   },
+   {
+    "name": "Abigail.2023.720p.WEBRip-LAMA",
+    "page": "https://nzbgeek.info/geekseek.php?guid=90d6dba7d8e08258dbd9c0aeeda05cd1",
+    "date": "Thu, 20 Mar 2025 07:20:50 +0000",
+    "size": 899158000,
+    "category": "Movies > HD"
+   },
+   {
+    "name": "Abigail.2023.1080p.WEBRip-LAMA",
+    "page": "https://nzbgeek.info/geekseek.php?guid=cd8eb6124d30f8db24a6e49a3c3ae7ac",
+    "date": "Thu, 20 Mar 2025 07:20:24 +0000",
+    "size": 1666212000,
+    "category": "Movies > HD"
+   },
+   {
+    "name": "Abigail.2023.1080p.WEB-DL.H264-BobDobbs",
+    "page": "https://nzbgeek.info/geekseek.php?guid=a17a97a50abf2ca90cac03ef625a91a9",
+    "date": "Thu, 20 Mar 2025 03:06:19 +0000",
+    "size": 4264413000,
+    "category": "Movies > HD"
+   },
+   {
+    "name": "Abigail.2024.720p.h264.Ac3.5.1.Ita.Eng.Sub.Ita.Eng-MIRCrew",
+    "page": "https://nzbgeek.info/geekseek.php?guid=0bce6ec2717b1a1e2f47bb741217544e",
+    "date": "Mon, 23 Dec 2024 10:24:40 +0000",
+    "size": 2309396000,
+    "category": "Movies > Foreign"
+   },
+   {
+    "name": "Abigail.2024.1080p.WEB-DL.AC1.ACC.DD5.1-LUCY",
+    "page": "https://nzbgeek.info/geekseek.php?guid=8adfd7ac69af2761f3ac548fdf0fe723",
+    "date": "Sun, 15 Dec 2024 12:10:32 +0000",
+    "size": 839122000,
+    "category": "Movies > HD"
+   },
+   {
+    "name": "Abigail.2024.1080p.WEB-DL.AC1.ACC.DD5.1-LUCY",
+    "page": "https://nzbgeek.info/geekseek.php?guid=692c908182e6b142efb5bcb83fafb467",
+    "date": "Sat, 14 Dec 2024 21:55:33 +0000",
+    "size": 839102000,
+    "category": "Movies > HD"
+   },
+   {
+    "name": "Abigail.2024.1080p.WEB-DL.AV1.ACC.DD5.1-LUCY",
+    "page": "https://nzbgeek.info/geekseek.php?guid=226be018c0042653393427b450ec31e5",
+    "date": "Sat, 14 Dec 2024 13:43:02 +0000",
+    "size": 877629000,
+    "category": "Movies > HD"
+   },
+   {
+    "name": "Abigail.2024.1080p.WEB-DL.AV1.ACC.DD5.1-LUCY",
+    "page": "https://nzbgeek.info/geekseek.php?guid=36b208223ee67b5fa59f23a40d2d18e0",
+    "date": "Sat, 14 Dec 2024 13:43:02 +0000",
+    "size": 877629000,
+    "category": "Movies > HD"
+   },
+   {
+    "name": "Abigail.2024.1080p.WEB-DL.AC1.ACC.DD5.1-LUCY",
+    "page": "https://nzbgeek.info/geekseek.php?guid=384c68243619a049a17c5b61413f5d1a",
+    "date": "Sat, 14 Dec 2024 13:43:02 +0000",
+    "size": 877629000,
+    "category": "Movies > HD"
+   },
+   {
+    "name": "Abigail.2024.1080p.AMZN.WEB-DL.DDP5.1.H.264-TURG",
+    "page": "https://nzbgeek.info/geekseek.php?guid=6c46a0d7c7f14687f5428766f3dd26a9",
+    "date": "Mon, 18 Nov 2024 00:37:51 +0000",
+    "size": 6504812000,
+    "category": "Movies > HD"
+   },
+   {
+    "name": "Abigail.2019.1080p.PCOK.WEB-DL.DDP.5.1.H.264-PiRaTeS",
+    "page": "https://nzbgeek.info/geekseek.php?guid=cccfafc5c8420dc71d639a632fe57b59",
+    "date": "Thu, 07 Nov 2024 09:12:18 +0000",
+    "size": 6783672000,
+    "category": "Movies > HD"
+   },
+   {
+    "name": "Abigail.2024.1080p.PCOK.WEB-DL.DDP.5.1.H.264-PiRaTeS",
+    "page": "https://nzbgeek.info/geekseek.php?guid=764844ed2e192b4027c5331d964037d3",
+    "date": "Thu, 07 Nov 2024 08:13:47 +0000",
+    "size": 6884359000,
+    "category": "Movies > HD"
+   },
+   {
+    "name": "The.Abigail.Broukes.Mysteries.2023.[1080p].[WEBRip].[YTS.MX]",
+    "page": "https://nzbgeek.info/geekseek.php?guid=15b76dc073be631763b7444ee97a3da5",
+    "date": "Sun, 03 Nov 2024 11:32:22 +0000",
+    "size": 1591298000,
+    "category": "Movies > HD"
+   },
+   {
+    "name": "The.Abigail.Broukes.Mysteries.2023.1080p.WEBRip-LAMA",
+    "page": "https://nzbgeek.info/geekseek.php?guid=56532596ac769171ad1d2ddb87631849",
+    "date": "Sun, 03 Nov 2024 09:46:33 +0000",
+    "size": 1591298000,
+    "category": "Movies > HD"
+   },
+   {
+    "name": "The.Abigail.Broukes.Mysteries.2023.720p.WEBRip-LAMA",
+    "page": "https://nzbgeek.info/geekseek.php?guid=e7f96ab0ff5b600d48216bccff3e45b8",
+    "date": "Sun, 03 Nov 2024 09:11:20 +0000",
+    "size": 857647000,
+    "category": "Movies > HD"
+   },
+   {
+    "name": "The.Abigail.Mysteries.2023.1080p.AMZN.WEB-DL.DDP.2.0.H.264-PiRaTeS",
+    "page": "https://nzbgeek.info/geekseek.php?guid=2fd321dade23611d1da17a2e7745b6f1",
+    "date": "Sun, 03 Nov 2024 07:19:15 +0000",
+    "size": 5670610000,
+    "category": "Movies > HD"
+   }
+  ]
+ },
+ {
+  "id": 10037296,
+  "type": "film",
+  "titlePl": "Heretic",
+  "titleOrig": "Heretic",
+  "year": 2024,
+  "rating": 6.25421,
+  "ratingCount": 35314,
+  "query": "Heretic",
+  "error": "",
+  "results": [
+   {
+    "name": "Heretics.2024.FRENCH.VFi.1080p.WEBRip.AC3.2.0.H264-2B1C",
+    "page": "https://nzbgeek.info/geekseek.php?guid=a5637d33fdd2991b0f897bcaede8dfd5",
+    "date": "Fri, 11 Dec 2026 16:16:20 +0000",
+    "size": 2061934000,
+    "category": "Movies > Foreign"
+   },
+   {
+    "name": "the.heretic.2012.web.h264-rbb",
+    "page": "https://nzbgeek.info/geekseek.php?guid=68be07b27134bd099413efe14b298758",
+    "date": "Sun, 06 Dec 2026 21:38:41 +0000",
+    "size": 860409000,
+    "category": "Movies > SD"
+   },
+   {
+    "name": "the.heretic.2012.720p.web.h264-jff",
+    "page": "https://nzbgeek.info/geekseek.php?guid=7cdc24ef4fbc8124e861909b2fe225e6",
+    "date": "Sun, 06 Dec 2026 21:37:40 +0000",
+    "size": 1838979000,
+    "category": "Movies > SD"
+   },
+   {
+    "name": "the.heretic.2012.720p.amzn.web-dl.dd.2.0.h.264-playweb",
+    "page": "https://nzbgeek.info/geekseek.php?guid=28898292069f587c2c6ef9d4f62e76b0",
+    "date": "Sun, 06 Dec 2026 21:10:11 +0000",
+    "size": 1752694000,
+    "category": "Movies > SD"
+   },
+   {
+    "name": "the.heretic.2012.1080p.amzn.web-dl.dd.2.0.h.264-playweb",
+    "page": "https://nzbgeek.info/geekseek.php?guid=1dccecb00138fbfc780929ae63dcfb49",
+    "date": "Sun, 06 Dec 2026 21:08:45 +0000",
+    "size": 3579529000,
+    "category": "Movies > HD"
+   },
+   {
+    "name": "The.Heretic.2012.1080p.AMZN.WEB-DL.DD+2.0.H.264-playWEB",
+    "page": "https://nzbgeek.info/geekseek.php?guid=30ccd096c9c30a5aaf967940ddc3bdaa",
+    "date": "Sun, 06 Dec 2026 19:33:09 +0000",
+    "size": 4205167000,
+    "category": "Movies > HD"
+   },
+   {
+    "name": "The.Heretic.2012.720p.AMZN.WEB-DL.DD+2.0.H.264-playWEB",
+    "page": "https://nzbgeek.info/geekseek.php?guid=40e3a7bb9ca9612642f2d102956541be",
+    "date": "Sun, 06 Dec 2026 19:32:50 +0000",
+    "size": 2058143000,
+    "category": "Movies > HD"
+   },
+   {
+    "name": "Heretic.2024.UHD.BluRay.1080p.DD+Atmos.5.1.DoVi.HDR10.x265-SM737",
+    "page": "https://nzbgeek.info/geekseek.php?guid=fc5a2a66526abefc914fdf7a718097d1",
+    "date": "Sat, 17 Oct 2026 17:20:17 +0000",
+    "size": 10388378000,
+    "category": "Movies > HD"
+   },
+   {
+    "name": "Heretic.2024.1080p.BluRay.DD+7.1.x264-SPHD",
+    "page": "https://nzbgeek.info/geekseek.php?guid=120c23d1b105b863a82e027042f930fc",
+    "date": "Tue, 08 Sep 2026 14:21:53 +0000",
+    "size": 19909435000,
+    "category": "Movies > BluRay"
+   },
+   {
+    "name": "Heretic.2024.1080p.AV1.10bit-DKong",
+    "page": "https://nzbgeek.info/geekseek.php?guid=d199703a31d4ddba427f39a9a40134e3",
+    "date": "Sun, 19 Jul 2026 18:39:43 +0000",
+    "size": 618473000,
+    "category": "Movies > HD"
+   },
+   {
+    "name": "HERETIC.2024.1080p.AMZN.WEB-DL.DDP5.1.H.264.DUAL-100REAL",
+    "page": "https://nzbgeek.info/geekseek.php?guid=82fab1f3dca1118db2c86f0f183fee37",
+    "date": "Mon, 13 Jul 2026 11:02:29 +0000",
+    "size": 9971433000,
+    "category": "Movies > HD"
+   },
+   {
+    "name": "Exorcist.II.The.Heretic.1977.Extended.Cut.1080p.BluRay.DD2.0.x264-playHD",
+    "page": "https://nzbgeek.info/geekseek.php?guid=caf84b05f2e908638ae59b556eea0e64",
+    "date": "Mon, 22 Jun 2026 15:17:57 +0000",
+    "size": 17991256000,
+    "category": "Movies > BluRay"
+   },
+   {
+    "name": "Heretic.2024.720p.ITA-ENG.BluRay.x264.AAC-V3SP4EV3R",
+    "page": "https://nzbgeek.info/geekseek.php?guid=1f0abf43b605982013d84e962f9b063b",
+    "date": "Sat, 06 Jun 2026 09:19:39 +0000",
+    "size": 2184212000,
+    "category": "Movies > BluRay"
+   },
+   {
+    "name": "Heretic.2024.1080p.HamiVideo.WEB-DL.H.264.DD5.1-UBWEB",
+    "page": "https://nzbgeek.info/geekseek.php?guid=0f2c1d854d6911f0cfa101ec565e5333",
+    "date": "Sun, 31 May 2026 10:36:31 +0000",
+    "size": 8241126000,
+    "category": "Movies > HD"
+   },
+   {
+    "name": "Heretic.2024.2160p.HamiVideo.WEB-DL.H.264.DD5.1-UBWEB",
+    "page": "https://nzbgeek.info/geekseek.php?guid=e09b98a3e580c112b1849ab123166dab",
+    "date": "Sun, 31 May 2026 10:09:09 +0000",
+    "size": 19050854000,
+    "category": "Movies > UHD"
+   },
+   {
+    "name": "Heretic.2024.UHD.br.dv-hdr.atmos.hevc-d3g",
+    "page": "https://nzbgeek.info/geekseek.php?guid=4c277cc364cb3742de1dc74cd9350e18",
+    "date": "Fri, 22 May 2026 01:31:02 +0000",
+    "size": 59981624000,
+    "category": "Movies > UHD"
+   },
+   {
+    "name": "Heretic.2024.UHD.br.dv-hdr.atmos.hevc-d3g",
+    "page": "https://nzbgeek.info/geekseek.php?guid=0f7f8b9f998bb3d003cc123a10139831",
+    "date": "Thu, 21 May 2026 16:45:03 +0000",
+    "size": 59982410000,
+    "category": "Movies > UHD"
+   },
+   {
+    "name": "Heretic.2024.UHD.BluRay.DV-HDR10.10bit.2160p.AC-3.TrueHD7.1.Atmos.HEVC-d3g",
+    "page": "https://nzbgeek.info/geekseek.php?guid=f653ba8b0b133fa59e86e648baf30e1d",
+    "date": "Thu, 21 May 2026 15:58:04 +0000",
+    "size": 70570589000,
+    "category": "Movies > UHD"
+   },
+   {
+    "name": "Heretic.2024.UHD.br.dv-hdr.atmos.hevc-d3g",
+    "page": "https://nzbgeek.info/geekseek.php?guid=ac84305beaf6c09d22511d90fd0e4c9a",
+    "date": "Thu, 21 May 2026 15:15:18 +0000",
+    "size": 59982752000,
+    "category": "Movies > UHD"
+   },
+   {
+    "name": "Exorcist.II.The.Heretic.1977.BluRay.1080p.DTS-PRoDJi",
+    "page": "https://nzbgeek.info/geekseek.php?guid=388fe842b335aae1ca8667d0bb92af9b",
+    "date": "Wed, 13 May 2026 22:08:15 +0000",
+    "size": 11853314000,
+    "category": "Movies > BluRay"
+   },
+   {
+    "name": "Heretic.2024.1080p.DS4K.BluRay.x265.10bit.HDR.AAC.7.1.Kris",
+    "page": "https://nzbgeek.info/geekseek.php?guid=1e67d336ed2b988e9c06fba0099b22b5",
+    "date": "Tue, 05 May 2026 23:04:58 +0000",
+    "size": 5875729000,
+    "category": "Movies > BluRay"
+   },
+   {
+    "name": "Exorcist.II.The.Heretic.1977.BluRay.1080p.DTS-PRoDJi",
+    "page": "https://nzbgeek.info/geekseek.php?guid=f5d4741dccffdf54bf0ed3345cafdce7",
+    "date": "Mon, 04 May 2026 17:45:10 +0000",
+    "size": 11853315000,
+    "category": "Movies > BluRay"
+   },
+   {
+    "name": "Heretic.2024.1080p.H.265.10bit.iTA.EnG.AC3.Sub.iTA.EnG-MIRCrew",
+    "page": "https://nzbgeek.info/geekseek.php?guid=26b3283335767be13b0e48600f92b180",
+    "date": "Mon, 04 May 2026 01:14:18 +0000",
+    "size": 2656886000,
+    "category": "Movies > Foreign"
+   },
+   {
+    "name": "Heretic.2024.iTA-ENG.Bluray.2160p.HEVC.HDR.x265-CYBER",
+    "page": "https://nzbgeek.info/geekseek.php?guid=4c9664a5893d875cd73e9e6587af9528",
+    "date": "Wed, 29 Apr 2026 09:22:07 +0000",
+    "size": 23521160000,
+    "category": "Movies > UHD"
+   },
+   {
+    "name": "Heretic.2024.iTA-ENG.PROPER.Bluray.1080p.x264-CYBER",
+    "page": "https://nzbgeek.info/geekseek.php?guid=b2b7fefc29ffa65b1cfcd8edcb0a3033",
+    "date": "Wed, 29 Apr 2026 09:05:29 +0000",
+    "size": 12602526000,
+    "category": "Movies > BluRay"
+   },
+   {
+    "name": "Heretic.2024.iTA-ENG.Bluray.1080p.x264-CYBER",
+    "page": "https://nzbgeek.info/geekseek.php?guid=29f932da97cdfc646717d9ef0f6c9dc9",
+    "date": "Wed, 29 Apr 2026 00:14:38 +0000",
+    "size": 12873378000,
+    "category": "Movies > BluRay"
+   },
+   {
+    "name": "Heretic.2024.4K.HDR.DV.2160p.BDRemux.Ita.Eng.x265-NAHOM",
+    "page": "https://nzbgeek.info/geekseek.php?guid=09be7eceb45cdbb2e468318018f43662",
+    "date": "Sat, 25 Apr 2026 02:20:44 +0000",
+    "size": 71419940000,
+    "category": "Movies > UHD"
+   },
+   {
+    "name": "Heretic.2024.4K.HDR.DV.2160p.BDRip.Eng.Sub.Ita.x265-NAHOM",
+    "page": "https://nzbgeek.info/geekseek.php?guid=8978d1f52a80136aac5cbadca199a5c7",
+    "date": "Fri, 24 Apr 2026 19:52:55 +0000",
+    "size": 20431259000,
+    "category": "Movies > UHD"
+   },
+   {
+    "name": "Exorcist.II-The.Heretic.[1977].br.remux.avc-d3g",
+    "page": "https://nzbgeek.info/geekseek.php?guid=910dac6b2291bf507d57bfb8ddb0b91c",
+    "date": "Sun, 22 Feb 2026 20:04:33 +0000",
+    "size": 31100171000,
+    "category": "Movies > BluRay"
+   },
+   {
+    "name": "Exorcist.II-The.Heretic.1977.1080p.BluRay.REMUX.PCM2.AVC-d3g",
+    "page": "https://nzbgeek.info/geekseek.php?guid=382d897aec04db268d0c5cd990c1bb6e",
+    "date": "Sun, 22 Feb 2026 18:23:00 +0000",
+    "size": 36605132000,
+    "category": "Movies > BluRay"
+   },
+   {
+    "name": "Heretic.2024.2160p.UHD.BluRay.HDR10+.DoVi.TrueHD.7.1.Atmos.x265-SPHD",
+    "page": "https://nzbgeek.info/geekseek.php?guid=83b041181dfa4dad9a2b893670308442",
+    "date": "Wed, 04 Feb 2026 21:45:11 +0000",
+    "size": 46602994000,
+    "category": "Movies > UHD"
+   },
+   {
+    "name": "Heretic.2024.REPACK.UHD.BluRay.2160p.DDP.Atmos.5.1.DV.HDR10.x265-hallowed",
+    "page": "https://nzbgeek.info/geekseek.php?guid=254d64abb95f1a9ac00755c8a57f50ce",
+    "date": "Sun, 18 Jan 2026 21:18:56 +0000",
+    "size": 16780386000,
+    "category": "Movies > UHD"
+   },
+   {
+    "name": "Heretic.2024.REPACK.UHD.BluRay.2160p.DDP.Atmos.5.1.DV.HDR10+.x265-hallowed",
+    "page": "https://nzbgeek.info/geekseek.php?guid=c83924823e91df80cee895d416ac0d4e",
+    "date": "Sun, 18 Jan 2026 19:36:37 +0000",
+    "size": 19753395000,
+    "category": "Movies > UHD"
+   },
+   {
+    "name": "Exorcist.II.The.Heretic.1977.{edition-Extended}.1080p.BluRay.DDP.2.0.10bit.H.265-iVy",
+    "page": "https://nzbgeek.info/geekseek.php?guid=80753fa0f11dafecaec88e883c4ee022",
+    "date": "Tue, 02 Dec 2025 10:06:12 +0000",
+    "size": 2680805000,
+    "category": "Movies > BluRay"
+   },
+   {
+    "name": "American.Heretics.2019.1080p.WEBRip.x265",
+    "page": "https://nzbgeek.info/geekseek.php?guid=799297c26eb9423aee04edfea375700d",
+    "date": "Sat, 01 Nov 2025 04:29:29 +0000",
+    "size": 1597292000,
+    "category": "Movies > HD"
+   },
+   {
+    "name": "Heretics.2024.1080p.BluRay.x264-GUACAMOLE",
+    "page": "https://nzbgeek.info/geekseek.php?guid=4bc9af0d88fd36aeba3ba880b9db0a24",
+    "date": "Tue, 16 Sep 2025 04:35:28 +0000",
+    "size": 9554731000,
+    "category": "Movies > BluRay"
+   },
+   {
+    "name": "Heretics.2024.BDRiP.x264-GUACAMOLE",
+    "page": "https://nzbgeek.info/geekseek.php?guid=584993e09fec6efda05aed2c4d329055",
+    "date": "Tue, 16 Sep 2025 04:17:28 +0000",
+    "size": 664554000,
+    "category": "Movies > SD"
+   },
+   {
+    "name": "Heretics.2024.720p.BluRay.x264-GUACAMOLE",
+    "page": "https://nzbgeek.info/geekseek.php?guid=e4270277fcc20d8c8d49b9ae4e04c0e0",
+    "date": "Tue, 16 Sep 2025 04:17:05 +0000",
+    "size": 3462233000,
+    "category": "Movies > BluRay"
+   },
+   {
+    "name": "The.Heretics.2017.1080p.AMZN.WEB-DL.H264-GPRS",
+    "page": "https://nzbgeek.info/geekseek.php?guid=4712ae3ca94cc09a29ce59d556f5b76e",
+    "date": "Sat, 13 Sep 2025 03:57:13 +0000",
+    "size": 833678000,
+    "category": "Movies > SD"
+   },
+   {
+    "name": "Heretic.2024.2160p.BluRay.DoVi.x265.10bit.Atmos.TrueHD7.1-WiKi",
+    "page": "https://nzbgeek.info/geekseek.php?guid=3b088e6bf910713fcc21abf2f4ac77c4",
+    "date": "Fri, 05 Sep 2025 18:18:35 +0000",
+    "size": 32144948000,
+    "category": "Movies > UHD"
+   },
+   {
+    "name": "Heretic.2024.1080p.BluRay.x265.10bit.Atmos.TrueHD7.1-WiKi",
+    "page": "https://nzbgeek.info/geekseek.php?guid=5f04e88c9310c52e62604eb0e5883625",
+    "date": "Fri, 05 Sep 2025 17:42:20 +0000",
+    "size": 12608176000,
+    "category": "Movies > BluRay"
+   },
+   {
+    "name": "Heretic.2024.1080p.BluRay.x264.Atmos.TrueHD7.1-WiKi",
+    "page": "https://nzbgeek.info/geekseek.php?guid=73d699ed81c0d6a92cd1c1b0c3db7f71",
+    "date": "Fri, 05 Sep 2025 17:08:58 +0000",
+    "size": 18045050000,
+    "category": "Movies > BluRay"
+   },
+   {
+    "name": "Heretic.2024.2160p.BluRay.DoVi.x265.10bit.Atmos.TrueHD7.1-WiKi",
+    "page": "https://nzbgeek.info/geekseek.php?guid=34cd267f2ecbcc11c438e86978e32539",
+    "date": "Fri, 05 Sep 2025 15:59:53 +0000",
+    "size": 32145105000,
+    "category": "Movies > UHD"
+   },
+   {
+    "name": "Heretic.2024.1080p.BluRay.x265.10bit.Atmos.TrueHD7.1-WiKi",
+    "page": "https://nzbgeek.info/geekseek.php?guid=ae1e5097f681c0c27bbf8da9cffd210a",
+    "date": "Fri, 05 Sep 2025 15:10:51 +0000",
+    "size": 12608480000,
+    "category": "Movies > BluRay"
+   },
+   {
+    "name": "Heretic.2024.1080p.BluRay.x264.Atmos.TrueHD7.1-WiKi",
+    "page": "https://nzbgeek.info/geekseek.php?guid=53968143f3a56156612dac50259a36f4",
+    "date": "Fri, 05 Sep 2025 15:03:58 +0000",
+    "size": 18045528000,
+    "category": "Movies > BluRay"
+   },
+   {
+    "name": "Heretics.2024.BDRip.H264-RBB",
+    "page": "https://nzbgeek.info/geekseek.php?guid=74673068a615e31f678e5a941bcd18ce",
+    "date": "Sat, 30 Aug 2025 14:59:25 +0000",
+    "size": 703761000,
+    "category": "Movies > SD"
+   },
+   {
+    "name": "Exorcist.II.The.Heretic.1977.{edition-Extended}.1080p.BluRay.DDP.2.0.10bit.H.265-iVy",
+    "page": "https://nzbgeek.info/geekseek.php?guid=506a6823fe71b000bcd2158aed7cd7ef",
+    "date": "Tue, 19 Aug 2025 00:09:50 +0000",
+    "size": 2680720000,
+    "category": "Movies > BluRay"
+   },
+   {
+    "name": "30.Beats.2012.LIMITED.DVDRip.XviD-HERETICS",
+    "page": "https://nzbgeek.info/geekseek.php?guid=6d126e2de5e8eb3decb8698c6c9c2594",
+    "date": "Thu, 07 Aug 2025 04:55:45 +0000",
+    "size": 785910000,
+    "category": "Movies > SD"
+   },
+   {
+    "name": "30.Beats.2012.LIMITED.DVDRip.XviD-HERETICS",
+    "page": "https://nzbgeek.info/geekseek.php?guid=ba0141e6567a463a5392e6132638fa01",
+    "date": "Sat, 19 Jul 2025 06:10:04 +0000",
+    "size": 849493000,
+    "category": "Movies > SD"
+   },
+   {
+    "name": "cowgirls.n.angels.2012.dvdrip.xvid-heretics",
+    "page": "https://nzbgeek.info/geekseek.php?guid=0b3b33941b474a5322cbe584197a03dd",
+    "date": "Thu, 17 Jul 2025 08:19:26 +0000",
+    "size": 336970000,
+    "category": "Movies > SD"
+   }
+  ]
+ },
+ {
+  "id": 10067589,
+  "type": "film",
+  "titlePl": "Rytuał",
+  "titleOrig": "The Ritual",
+  "year": 2025,
+  "rating": 4.34558,
+  "ratingCount": 2885,
+  "query": "The Ritual",
+  "error": "",
+  "results": [
+   {
+    "name": "The.Ritual.2017.1080p.BluRay.HEVC.10bit.AAC5.1-LuCY",
+    "page": "https://nzbgeek.info/geekseek.php?guid=a2548c8fe03533f423de39fb2f589e1a",
+    "date": "Tue, 24 Nov 2026 04:39:19 +0000",
+    "size": 2438538000,
+    "category": "Movies > BluRay"
+   },
+   {
+    "name": "The Ritual [2025]",
+    "page": "https://nzbgeek.info/geekseek.php?guid=a3845d690122a502f24186b0604ba20e",
+    "date": "Thu, 29 Oct 2026 03:20:26 +0000",
+    "size": 1117030000,
+    "category": "Movies > HD"
+   },
+   {
+    "name": "The.Ritual.Room.[2025].720p.WEBRip-LAMA",
+    "page": "https://nzbgeek.info/geekseek.php?guid=6da5b61e9065762efad5de69c11abe5e",
+    "date": "Sun, 18 Oct 2026 23:50:34 +0000",
+    "size": 749079000,
+    "category": "Movies > SD"
+   },
+   {
+    "name": "The.Ritual.2025.1080p.AMZN.WEB-DL.MULTi.DDP.2.0.H.265-DUS",
+    "page": "https://nzbgeek.info/geekseek.php?guid=d20456aa59fcc9844b3c38e22c481cbf",
+    "date": "Sun, 18 Oct 2026 17:10:50 +0000",
+    "size": 1595559000,
+    "category": "Movies > HD"
+   },
+   {
+    "name": "The.Ritual.2025.1080p.BluRay.DD+5.1.x264-SPHD",
+    "page": "https://nzbgeek.info/geekseek.php?guid=fb5aa77b56b61e12e109ce68e81e9a68",
+    "date": "Wed, 23 Sep 2026 13:17:32 +0000",
+    "size": 14282577000,
+    "category": "Movies > BluRay"
+   },
+   {
+    "name": "The.Ritual.2025.2160p.AMZN.WEB-DL.DDP5.1.H.265-TBMovies",
+    "page": "https://nzbgeek.info/geekseek.php?guid=15a13ee8bce4f6c2b47a463412f2fbfc",
+    "date": "Tue, 01 Sep 2026 00:39:53 +0000",
+    "size": 13625232000,
+    "category": "Movies > UHD"
+   },
+   {
+    "name": "the.red.book.ritual.gates.of.hell.2025.1080p.webrip.x264.aac5.1-yts.gg-yts.bz",
+    "page": "https://nzbgeek.info/geekseek.php?guid=6b95e383531a1a06e60869568ab594c7",
+    "date": "Sun, 05 Jul 2026 19:41:01 +0000",
+    "size": 1670685000,
+    "category": "Movies > HD"
+   },
+   {
+    "name": "the.red.book.ritual.gates.of.hell.2025.web.h264-rbb",
+    "page": "https://nzbgeek.info/geekseek.php?guid=6f3364b2c4e5b3694c33f360319a5b94",
+    "date": "Sun, 05 Jul 2026 18:56:24 +0000",
+    "size": 754535000,
+    "category": "Movies > SD"
+   },
+   {
+    "name": "the.red.book.ritual.gates.of.hell.2025.720p.webrip.x264.aac-yts.gg-yts.bz",
+    "page": "https://nzbgeek.info/geekseek.php?guid=084600f9c2ce99ca4b84be2bd18b074b",
+    "date": "Sun, 05 Jul 2026 18:55:58 +0000",
+    "size": 814721000,
+    "category": "Movies > SD"
+   },
+   {
+    "name": "The.Ritual.2017.720p.BluRay.DD+5.1.x264-playHD",
+    "page": "https://nzbgeek.info/geekseek.php?guid=657a51bf4eee26395b408a94e81df5be",
+    "date": "Thu, 02 Jul 2026 15:30:11 +0000",
+    "size": 7267521000,
+    "category": "Movies > BluRay"
+   },
+   {
+    "name": "The.Ritual.2017.1080p.BluRay.DD+5.1.x264-playHD",
+    "page": "https://nzbgeek.info/geekseek.php?guid=330165de3a2fe161e54afe712ae1ca13",
+    "date": "Thu, 02 Jul 2026 15:22:50 +0000",
+    "size": 15211755000,
+    "category": "Movies > BluRay"
+   },
+   {
+    "name": "The.Ritual.2025.720p.ITA-ENG.BluRay.x264.AAC-V3SP4EV3R",
+    "page": "https://nzbgeek.info/geekseek.php?guid=7382e73972c4d6d8cf999f3671b22d7c",
+    "date": "Sat, 06 Jun 2026 09:24:20 +0000",
+    "size": 1790561000,
+    "category": "Movies > BluRay"
+   },
+   {
+    "name": "The.Ritual.2025.1080p.BluRay.REMUX.AVC.DTS-HD-MA.5.1-UnKn0wn",
+    "page": "https://nzbgeek.info/geekseek.php?guid=608dc7cba74bb42dc0f16c2989c5cf39",
+    "date": "Thu, 14 May 2026 21:01:59 +0000",
+    "size": 28981283000,
+    "category": "Movies > BluRay"
+   },
+   {
+    "name": "The.Ritual.2025.1080p.BluRay.REMUX.AVC.DTS-HD-MA.5.1-UnKn0wn",
+    "page": "https://nzbgeek.info/geekseek.php?guid=3fccbc70cb847ab345bea3c75e550f35",
+    "date": "Thu, 14 May 2026 19:55:41 +0000",
+    "size": 34089571000,
+    "category": "Movies > BluRay"
+   },
+   {
+    "name": "The.Ritual.2025.1080p.H.264.iTA.EnG.AC3.Sub.EnG-MIRCrew",
+    "page": "https://nzbgeek.info/geekseek.php?guid=036fae75f533a1df8ef83b6752796a3a",
+    "date": "Sat, 02 May 2026 18:32:20 +0000",
+    "size": 2764745000,
+    "category": "Movies > Foreign"
+   },
+   {
+    "name": "LEsorcismo.Di.Emma.Schmidt.The.Ritual.2025.iTA-ENG.PROPER.Bluray.1080p.x264-CYBER",
+    "page": "https://nzbgeek.info/geekseek.php?guid=fc1f59cbaf1d66728b7418c6ae2af23a",
+    "date": "Wed, 29 Apr 2026 21:01:24 +0000",
+    "size": 12649645000,
+    "category": "Movies > Foreign"
+   },
+   {
+    "name": "LEsorcismo.Di.Emma.Schmidt.The.Ritual.2025.iTA-ENG.Bluray.1080p.x264-CYBER",
+    "page": "https://nzbgeek.info/geekseek.php?guid=df03b4f8378478fe24095ab39a936809",
+    "date": "Wed, 29 Apr 2026 20:42:28 +0000",
+    "size": 13915528000,
+    "category": "Movies > Foreign"
+   },
+   {
+    "name": "Muti.The.Ritual.Killer.2023.iTA-ENG.Bluray.1080p.x264-CYBER",
+    "page": "https://nzbgeek.info/geekseek.php?guid=97f8125303b9a64c4332f35ac8dc185f",
+    "date": "Mon, 27 Apr 2026 21:51:08 +0000",
+    "size": 7764327000,
+    "category": "Movies > Foreign"
+   },
+   {
+    "name": "Antim.Sanskar.The.Last.Ritual.2023.1080p.CATCHPLAY.WEB-DL.AAC2.0.H.264-MWeb",
+    "page": "https://nzbgeek.info/geekseek.php?guid=35de58095d219221d5b4d974d42f8a43",
+    "date": "Mon, 27 Apr 2026 16:16:43 +0000",
+    "size": 4727426000,
+    "category": "Movies > Foreign"
+   },
+   {
+    "name": "The.Spiritual.Boxer.1975.Bluray.1080p.x264.DTS-HD.MA.2.0-BtsHD",
+    "page": "https://nzbgeek.info/geekseek.php?guid=27ba3ee8f028dcec0bea9a0360fa9948",
+    "date": "Thu, 12 Feb 2026 21:01:11 +0000",
+    "size": 10179184000,
+    "category": "Movies > BluRay"
+   },
+   {
+    "name": "The.Spiritual.Boxer.1975.Bluray.1080p.x264.DTS-HD.MA.2.0-BtsHD",
+    "page": "https://nzbgeek.info/geekseek.php?guid=aba6f303a502418852e3eebf8fa87949",
+    "date": "Tue, 03 Feb 2026 21:47:16 +0000",
+    "size": 10179184000,
+    "category": "Movies > BluRay"
+   },
+   {
+    "name": "The.Spiritual.Boxer.1975.Bluray.720p.x264.AC3-BtsHD",
+    "page": "https://nzbgeek.info/geekseek.php?guid=c58c4c80eebeed7ffa772c514f4a6bf2",
+    "date": "Tue, 03 Feb 2026 20:02:10 +0000",
+    "size": 4469748000,
+    "category": "Movies > BluRay"
+   },
+   {
+    "name": "The.Spiritual.Boxer.1975.Blu-ray.Remux.1080p.AVC.DTS-HD.MA.2.0-BTSCHOOL",
+    "page": "https://nzbgeek.info/geekseek.php?guid=2233df71f5d48a1f6af92a57e0efecfe",
+    "date": "Tue, 03 Feb 2026 01:26:22 +0000",
+    "size": 35239782000,
+    "category": "Movies > Foreign"
+   },
+   {
+    "name": "The.Spiritual.Boxer.1975.Blu-ray.Remux.1080p.AVC.DTS-HD.MA.2.0-BTSCHOOL",
+    "page": "https://nzbgeek.info/geekseek.php?guid=e4db5c2821b2f827ac520d4f9ff04513",
+    "date": "Fri, 30 Jan 2026 23:34:19 +0000",
+    "size": 35239782000,
+    "category": "Movies > Foreign"
+   },
+   {
+    "name": "The.Spiritual.Boxer.1975.Bluray.720p.x264.AC3-BtsHD",
+    "page": "https://nzbgeek.info/geekseek.php?guid=4b8349d648e197fb3579df931abd75b1",
+    "date": "Fri, 30 Jan 2026 22:03:50 +0000",
+    "size": 4469748000,
+    "category": "Movies > Foreign"
+   },
+   {
+    "name": "The.Ritual.2025.VFQ.720p.WEB-DL.H264-Slay3R",
+    "page": "https://nzbgeek.info/geekseek.php?guid=1865fe2de64941f71a022b2d75262366",
+    "date": "Thu, 29 Jan 2026 08:02:26 +0000",
+    "size": 2540230000,
+    "category": "Movies > Foreign"
+   },
+   {
+    "name": "The.Ritual.2025.VFQ.1080p.WEB-DL.H264-Slay3R",
+    "page": "https://nzbgeek.info/geekseek.php?guid=e9eb0cd97a91ceeab97afa63d8ccd4bb",
+    "date": "Thu, 29 Jan 2026 08:01:00 +0000",
+    "size": 5873485000,
+    "category": "Movies > Foreign"
+   },
+   {
+    "name": "The.Ritual.Black.Nun.2023.1080p.WEBRip.DDP.2.0.10bit.H.265-iVy",
+    "page": "https://nzbgeek.info/geekseek.php?guid=4d15022b2deea9af82a505e0e0f9889e",
+    "date": "Wed, 21 Jan 2026 05:32:45 +0000",
+    "size": 1929958000,
+    "category": "Movies > Foreign"
+   },
+   {
+    "name": "The.Ritual.Black.Nun.2023.1080p.WEBRip.DDP.2.0.10bit.H.265-iVy",
+    "page": "https://nzbgeek.info/geekseek.php?guid=02a0cadae6e68c7483886c58b51115c5",
+    "date": "Wed, 21 Jan 2026 01:57:49 +0000",
+    "size": 1929906000,
+    "category": "Movies > Foreign"
+   },
+   {
+    "name": "the.spiritual.warrior.2024.web.h264-rbb",
+    "page": "https://nzbgeek.info/geekseek.php?guid=968f164a594bbf5462198301a12464c2",
+    "date": "Mon, 15 Dec 2025 17:04:58 +0000",
+    "size": 675186000,
+    "category": "Movies > Foreign"
+   },
+   {
+    "name": "the.spiritual.warrior.2024.720p.web.h264-jff",
+    "page": "https://nzbgeek.info/geekseek.php?guid=eb4be3f50ecfc2d88d84120523387465",
+    "date": "Mon, 15 Dec 2025 17:04:03 +0000",
+    "size": 2405051000,
+    "category": "Movies > Foreign"
+   },
+   {
+    "name": "Iii.The.Ritual.2015.1080p.BluRay.AAC.x264-HANDJOB",
+    "page": "https://nzbgeek.info/geekseek.php?guid=53c574d2ce7dc9b1c1e9a60995b9bda4",
+    "date": "Sat, 15 Nov 2025 23:59:41 +0000",
+    "size": 7410891000,
+    "category": "Movies > BluRay"
+   },
+   {
+    "name": "The.Ritual.2025.1080p.BluRay.DD5.1.x264-playHD",
+    "page": "https://nzbgeek.info/geekseek.php?guid=ce6ad82d2275be6cc964ecea4b89cdee",
+    "date": "Sat, 01 Nov 2025 01:29:51 +0000",
+    "size": 12915123000,
+    "category": "Movies > BluRay"
+   },
+   {
+    "name": "The.Ritual.2025.720p.BluRay.DD5.1.x264-playHD",
+    "page": "https://nzbgeek.info/geekseek.php?guid=1d219ba8945485abf2e147c7c3f2c506",
+    "date": "Sat, 01 Nov 2025 00:28:56 +0000",
+    "size": 7172515000,
+    "category": "Movies > BluRay"
+   },
+   {
+    "name": "The.Ritual.2017.1080p.AMZN.WEB-DL.H264-GPRS",
+    "page": "https://nzbgeek.info/geekseek.php?guid=f98074a6ddf10da978f1e0cc668368d9",
+    "date": "Fri, 31 Oct 2025 15:39:54 +0000",
+    "size": 6140065000,
+    "category": "Movies > HD"
+   },
+   {
+    "name": "The.Ritual.Black.Nun.2023.1080p.WEBRip.DDP.2.0.10bit.H.265-iVy",
+    "page": "https://nzbgeek.info/geekseek.php?guid=cf9b32a60a1f7f051ca8e42bcea387a3",
+    "date": "Wed, 15 Oct 2025 08:21:32 +0000",
+    "size": 2083628000,
+    "category": "Movies > Foreign"
+   },
+   {
+    "name": "The.Ritual.2024.1080p.WEBRip.DDP.5.1.10bit.H.265-iVy",
+    "page": "https://nzbgeek.info/geekseek.php?guid=8bd312a067aec366338176ca595b1a56",
+    "date": "Wed, 15 Oct 2025 08:19:53 +0000",
+    "size": 1187867000,
+    "category": "Movies > HD"
+   },
+   {
+    "name": "The.Ritual.2025.1080p.BluRay.5.1-LAMA",
+    "page": "https://nzbgeek.info/geekseek.php?guid=bb9dec3dee714d5970a01689cd865395",
+    "date": "Fri, 04 Jul 2025 10:35:10 +0000",
+    "size": 2053158000,
+    "category": "Movies > BluRay"
+   },
+   {
+    "name": "The.Ritual.2025.720P.BLURAY.X264-WATCHABLE",
+    "page": "https://nzbgeek.info/geekseek.php?guid=e6c4801b25a71d89d2ac55496e32a0a9",
+    "date": "Fri, 04 Jul 2025 02:22:45 +0000",
+    "size": 7217656000,
+    "category": "Movies > BluRay"
+   },
+   {
+    "name": "The.Ritual.2025.BDRIP.X264-WATCHABLE",
+    "page": "https://nzbgeek.info/geekseek.php?guid=7c282f00fe435ab58405f5d00de3467a",
+    "date": "Fri, 04 Jul 2025 02:11:29 +0000",
+    "size": 416815000,
+    "category": "Movies > SD"
+   },
+   {
+    "name": "The.Ritual.2025.1080p.WEBRip.x265-DH",
+    "page": "https://nzbgeek.info/geekseek.php?guid=3e579311f99c036fea11807c4f1b1a74",
+    "date": "Tue, 01 Jul 2025 23:33:47 +0000",
+    "size": 1295955000,
+    "category": "Movies > HD"
+   },
+   {
+    "name": "The.Ritual.2025.1080p.WEBRip.x265-DH",
+    "page": "https://nzbgeek.info/geekseek.php?guid=0d572ab0364208c017e233bc185b2b1f",
+    "date": "Tue, 01 Jul 2025 22:26:25 +0000",
+    "size": 1295967000,
+    "category": "Movies > HD"
+   },
+   {
+    "name": "The.Ritual.2025.2160p.4K.WEB.5.1-LAMA",
+    "page": "https://nzbgeek.info/geekseek.php?guid=a2ab563ce9ba8d85857d4158e88e1de7",
+    "date": "Sun, 29 Jun 2025 17:37:21 +0000",
+    "size": 4937884000,
+    "category": "Movies > UHD"
+   },
+   {
+    "name": "The.Ritual.Killer.2023.BluRay.1080p.DTS-HD.MA.5.1.AVC.REMUX-FraMeSToR",
+    "page": "https://nzbgeek.info/geekseek.php?guid=142cd8fa6aca46c74238c2f90e4f0363",
+    "date": "Sat, 28 Jun 2025 23:42:22 +0000",
+    "size": 21656092000,
+    "category": "Movies > BluRay"
+   },
+   {
+    "name": "The.Ritual.2025.1080p.10bit.WEBRip.6CH.x265.HEVC-PSA",
+    "page": "https://nzbgeek.info/geekseek.php?guid=b75e0704b51c97cd92b29acf09304896",
+    "date": "Sat, 28 Jun 2025 18:36:07 +0000",
+    "size": 1087943000,
+    "category": "Movies > HD"
+   },
+   {
+    "name": "The.Ritual.2025.720p.WEBRip-LAMA",
+    "page": "https://nzbgeek.info/geekseek.php?guid=c2b2a80572f57d401679e33a1a0dc35e",
+    "date": "Sat, 28 Jun 2025 00:08:16 +0000",
+    "size": 994537000,
+    "category": "Movies > HD"
+   },
+   {
+    "name": "The.Ritual.2025.1080p.WEB-DL.DDP5.1.x265-NeoNoir",
+    "page": "https://nzbgeek.info/geekseek.php?guid=ef80fd2d5d8f2d2c47cb7629264ca47b",
+    "date": "Fri, 27 Jun 2025 18:40:52 +0000",
+    "size": 1717955000,
+    "category": "Movies > HD"
+   },
+   {
+    "name": "The.Ritual.2025.1080p.WEB-DL.DDP5.1.x265-NeoNoir",
+    "page": "https://nzbgeek.info/geekseek.php?guid=1d193a2740e4ff430de48578b8e46447",
+    "date": "Fri, 27 Jun 2025 16:49:45 +0000",
+    "size": 1717934000,
+    "category": "Movies > HD"
+   },
+   {
+    "name": "The.Ritual.2025.1080p.WEBRip.x265.10bit.5.1-LAMA",
+    "page": "https://nzbgeek.info/geekseek.php?guid=2800703d22b43185f6c0c247dcae5d42",
+    "date": "Fri, 27 Jun 2025 16:34:49 +0000",
+    "size": 1849103000,
+    "category": "Movies > HD"
+   },
+   {
+    "name": "The.Ritual.2025.1080p.WEBRip.5.1-LAMA",
+    "page": "https://nzbgeek.info/geekseek.php?guid=f4ee0f4bd396b6450b2b5da483f65a86",
+    "date": "Fri, 27 Jun 2025 11:05:12 +0000",
+    "size": 2042592000,
+    "category": "Movies > HD"
+   }
+  ]
+ }
+]

@@ -31,6 +31,24 @@ maksymalna jakość. Nie ma tu testów, pakietu ani CI.
   na podstawie transkrypcji; źródło do implementacji algorytmów.
 - `tools/pdf2md/` — konwerter PDF → Markdown (Python: PyMuPDF + wordfreq).
   Użyty do `docs/trading/_books/*.md`; szczegóły w `tools/pdf2md/README.md`.
+- `filmweb/scrape.js` — skrypt Node.js zbierający zestawienie polskich filmów i
+  seriali z Filmweb (publiczne API `filmweb.pl/api/v1`, bez logowania): tytuł
+  polski i oryginalny, rok (dla seriali per sezon), ocena, gatunek, typ.
+  Wynik: `filmweb/filmy-seriale.csv` + `filmweb/filmy-seriale.json`
+  (sortowanie: rok rosnąco, w roku ocena malejąco). Skrypt jest wznawialny —
+  po przerwaniu wystarczy ponownie uruchomić `node filmweb/scrape.js`.
+- `filmweb/nzbgeek-szukaj.js` — wyszukiwa 78 tytułów z `filtr-78.json` przez
+  API NZBGeek (`api.nzbgeek.info`, klucz w zmiennej User `NZBGEEK_API_KEY`);
+  wynik: `nzbgeek-kandydaci.json` (812 wydań z guidami stron wydań).
+- `filmweb/nzbgeek-serwer.js` + strona HTML nzbgeek.info — wykrywanie polskiej
+  ścieżki audio: serwer (port 8765) udostępnia kandydatów przeglądarce
+  (`GET /kandydaci.json`) i przyjmuje wyniki (`POST /wyniki`); przeglądarka
+  (zalogowana sesja) filtruje `browsereleaselang=Polish` i wyciąga flagi języków
+  z wierszy wyników. Wynik: `nzbgeek-jezyki.json`.
+- `filmweb/nzbgeek-raport.js` — łączy oba pliki i generuje raport do ręcznego
+  wyboru: `nzbgeek-raport.csv` + `nzbgeek-raport.md`. Uwaga: wyszukiwarka
+  site'u dopasowuje substringem ("SOR" → "Scissors"), więc raport wymaga, by
+  wszystkie wyrazy tytułu były caimi wyrazami nazwy wydania.
 - `docs/trading/_books/` — dwie książki Schwagera w PDF oraz ich wersje
   Markdown (`Stock Market Wizards.md`, `The New Market Wizards.md`).
 - `yt-list*.txt`, `transkrypcje-list*.txt`, `TODO*.txt`, `downloads/`,

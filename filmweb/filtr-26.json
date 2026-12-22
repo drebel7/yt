@@ -1,0 +1,262 @@
+[
+ {
+  "id": 10105568,
+  "type": "film",
+  "titlePl": "Wyspa Madagaskar",
+  "titleOrig": "Wyspa Madagaskar",
+  "year": 2025,
+  "rating": 9.84223,
+  "ratingCount": 30367,
+  "genres": "Komedia"
+ },
+ {
+  "id": 10057628,
+  "type": "film",
+  "titlePl": "Lalka",
+  "titleOrig": "Lalka",
+  "year": 2026,
+  "rating": 7.66422,
+  "ratingCount": 45259,
+  "genres": "Dramat obyczajowy, Kostiumowy"
+ },
+ {
+  "id": 10025744,
+  "type": "film",
+  "titlePl": "Pianoforte",
+  "titleOrig": "Pianoforte",
+  "year": 2023,
+  "rating": 7.57337,
+  "ratingCount": 5077,
+  "genres": "Dokumentalny"
+ },
+ {
+  "id": 10051627,
+  "type": "film",
+  "titlePl": "Dziewczyna z igłą",
+  "titleOrig": "Pigen med nålen",
+  "year": 2024,
+  "rating": 7.56393,
+  "ratingCount": 19786,
+  "genres": "Dramat"
+ },
+ {
+  "id": 10064809,
+  "type": "film",
+  "titlePl": "Dobry chłopiec",
+  "titleOrig": "The Good Boy",
+  "year": 2025,
+  "rating": 7.20346,
+  "ratingCount": 16878,
+  "genres": "Thriller"
+ },
+ {
+  "id": 10041483,
+  "type": "film",
+  "titlePl": "Kuba",
+  "titleOrig": "Kuba",
+  "year": 2024,
+  "rating": 7.13642,
+  "ratingCount": 7807,
+  "genres": "Dokumentalny, Sportowy"
+ },
+ {
+  "id": 870175,
+  "type": "film",
+  "titlePl": "Kos",
+  "titleOrig": "Kos",
+  "year": 2023,
+  "rating": 7.09363,
+  "ratingCount": 33847,
+  "genres": "Akcja, Dramat historyczny"
+ },
+ {
+  "id": 10014103,
+  "type": "film",
+  "titlePl": "Strefa interesów",
+  "titleOrig": "The Zone of Interest",
+  "year": 2023,
+  "rating": 7.07854,
+  "ratingCount": 70266,
+  "genres": "Dramat, Wojenny"
+ },
+ {
+  "id": 10021613,
+  "type": "film",
+  "titlePl": "Dom dobry",
+  "titleOrig": "Dom dobry",
+  "year": 2025,
+  "rating": 7.05835,
+  "ratingCount": 80715,
+  "genres": "Dramat"
+ },
+ {
+  "id": 10065579,
+  "type": "film",
+  "titlePl": "Dawid Podsiadło - Dokumentalny",
+  "titleOrig": "Dawid Podsiadło - Dokumentalny",
+  "year": 2024,
+  "rating": 6.98995,
+  "ratingCount": 8362,
+  "genres": "Dokumentalny, Muzyczny"
+ },
+ {
+  "id": 10058715,
+  "type": "film",
+  "titlePl": "Teściowie 3",
+  "titleOrig": "Teściowie 3",
+  "year": 2025,
+  "rating": 6.93558,
+  "ratingCount": 52015,
+  "genres": "Komedia"
+ },
+ {
+  "id": 10076365,
+  "type": "film",
+  "titlePl": "Bałtyk",
+  "titleOrig": "Bałtyk",
+  "year": 2025,
+  "rating": 6.91428,
+  "ratingCount": 5938,
+  "genres": "Dokumentalny"
+ },
+ {
+  "id": 10063927,
+  "type": "film",
+  "titlePl": "Ministranci",
+  "titleOrig": "Ministranci",
+  "year": 2025,
+  "rating": 6.90324,
+  "ratingCount": 48811,
+  "genres": "Dramat, Komedia"
+ },
+ {
+  "id": 10039004,
+  "type": "film",
+  "titlePl": "Tyle co nic",
+  "titleOrig": "Tyle co nic",
+  "year": 2023,
+  "rating": 6.89308,
+  "ratingCount": 4237,
+  "genres": "Dramat, Kryminał"
+ },
+ {
+  "id": 10074985,
+  "type": "film",
+  "titlePl": "Ojczyzna",
+  "titleOrig": "Ojczyzna",
+  "year": 2026,
+  "rating": 6.83316,
+  "ratingCount": 9806,
+  "genres": "Dramat"
+ },
+ {
+  "id": 10050010,
+  "type": "film",
+  "titlePl": "Wanda Rutkiewicz. Ostatnia wyprawa",
+  "titleOrig": "Wanda Rutkiewicz. Ostatnia wyprawa",
+  "year": 2024,
+  "rating": 6.78635,
+  "ratingCount": 4470,
+  "genres": "Biograficzny, Dokumentalny"
+ },
+ {
+  "id": 10068153,
+  "type": "film",
+  "titlePl": "Brzydka siostra",
+  "titleOrig": "Den stygge stesøsteren",
+  "year": 2025,
+  "rating": 6.75318,
+  "ratingCount": 14918,
+  "genres": "Czarna komedia, Horror"
+ },
+ {
+  "id": 10014814,
+  "type": "film",
+  "titlePl": "Doppelgänger. Sobowtór",
+  "titleOrig": "Doppelgänger. Sobowtór",
+  "year": 2023,
+  "rating": 6.73776,
+  "ratingCount": 25500,
+  "genres": "Polityczny, Psychologiczny, Thriller"
+ },
+ {
+  "id": 10043963,
+  "type": "film",
+  "titlePl": "Kulej. Dwie strony medalu",
+  "titleOrig": "Kulej. Dwie strony medalu",
+  "year": 2024,
+  "rating": 6.72161,
+  "ratingCount": 12170,
+  "genres": "Biograficzny"
+ },
+ {
+  "id": 10022197,
+  "type": "film",
+  "titlePl": "Święto ognia",
+  "titleOrig": "Święto ognia",
+  "year": 2023,
+  "rating": 6.66076,
+  "ratingCount": 5309,
+  "genres": "Komedia obycz."
+ },
+ {
+  "id": 10049380,
+  "type": "film",
+  "titlePl": "To nie mój film",
+  "titleOrig": "To nie mój film",
+  "year": 2024,
+  "rating": 6.65022,
+  "ratingCount": 4014,
+  "genres": "Dramat, Komedia"
+ },
+ {
+  "id": 10055814,
+  "type": "film",
+  "titlePl": "Utrata równowagi",
+  "titleOrig": "Utrata równowagi",
+  "year": 2024,
+  "rating": 6.63903,
+  "ratingCount": 4981,
+  "genres": "Dramat, Psychologiczny"
+ },
+ {
+  "id": 10055097,
+  "type": "film",
+  "titlePl": "Szczęsny",
+  "titleOrig": "Szczęsny",
+  "year": 2025,
+  "rating": 6.63135,
+  "ratingCount": 6711,
+  "genres": "Dokumentalny, Sportowy"
+ },
+ {
+  "id": 10073587,
+  "type": "film",
+  "titlePl": "Nie ma duchów w mieszkaniu na Dobrej",
+  "titleOrig": "Nie ma duchów w mieszkaniu na Dobrej",
+  "year": 2025,
+  "rating": 6.58333,
+  "ratingCount": 9180,
+  "genres": "Dramat"
+ },
+ {
+  "id": 10038736,
+  "type": "film",
+  "titlePl": "Innego końca nie będzie",
+  "titleOrig": "Innego końca nie będzie",
+  "year": 2024,
+  "rating": 6.54566,
+  "ratingCount": 3088,
+  "genres": "Dramat"
+ },
+ {
+  "id": 10055711,
+  "type": "film",
+  "titlePl": "Pojedynek",
+  "titleOrig": "Pojedynek",
+  "year": 2026,
+  "rating": 6.51315,
+  "ratingCount": 6464,
+  "genres": "Thriller, Wojenny"
+ }
+]

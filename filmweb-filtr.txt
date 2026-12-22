@@ -1,0 +1,78 @@
+﻿2025 | 9,84223 | 30367 ocen | Wyspa Madagaskar | film
+2026 | 8,55191 | 8313 ocen | Wśród nocnej ciszy | serial
+2018 | 8,26994 | 7498 ocen | Niepodległość | film
+2019 | 8,11353 | 8905 ocen | Stulecie Winnych | serial
+2020 | 8,08166 | 11964 ocen | Bogdan Boner: Egzorcysta | serial
+2025 | 8,03129 | 85751 ocen | Heweliusz | serial
+2022 | 8,02049 | 29178 ocen | Cyberpunk: Edgerunners | serial
+2018 | 8,01877 | 44105 ocen | Kruk | serial
+2020 | 7,96567 | 22225 ocen | Aida | film
+2018 | 7,93254 | 12111 ocen | Walka: Życie i zaginiona twórczość Stanisława Szukalskiego | film
+2023 | 7,93245 | 143055 ocen | 1670 | serial
+2019 | 7,92272 | 85323 ocen | Tylko nie mów nikomu | film
+2021 | 7,89857 | 8301 ocen | 25 lat niewinności. Sprawa Tomka Komendy | serial
+2023 | 7,77409 | 119752 ocen | Chłopi | film
+2018 | 7,77368 | 148859 ocen | Ślepnąc od świateł | serial
+2022 | 7,71206 | 22227 ocen | Minuta ciszy | serial
+2021 | 7,67758 | 32777 ocen | Klangor | serial
+2026 | 7,66422 | 45259 ocen | Lalka | film
+2019 | 7,64946 | 241764 ocen | Boże Ciało | film
+2018 | 7,60471 | 142747 ocen | Zimna wojna | film
+2020 | 7,60093 | 48603 ocen | 25 lat niewinności. Sprawa Tomka Komendy | film
+2020 | 7,57699 | 3364 ocen | Królestwo kobiet | serial
+2023 | 7,57337 | 5077 ocen | Pianoforte | film
+2021 | 7,57314 | 22471 ocen | Film balkonowy | film
+2026 | 7,56972 | 5350 ocen | Bunt | serial
+2024 | 7,56393 | 19786 ocen | Dziewczyna z igłą | film
+2022 | 7,55945 | 89004 ocen | Johnny | film
+2022 | 7,55317 | 117508 ocen | Wielka woda | serial
+2024 | 7,54392 | 24952 ocen | Matki pingwinów | serial
+2018 | 7,53588 | 4710 ocen | Kontrola | serial
+2021 | 7,5129 | 47904 ocen | Skazana | serial
+2021 | 7,5015 | 11651 ocen | Sonata | film
+2026 | 7,49396 | 49747 ocen | Ołowiane dzieci | serial
+2023 | 7,46822 | 43409 ocen | Informacja zwrotna | serial
+2023 | 7,46135 | 16133 ocen | Infamia | serial
+2026 | 7,45958 | 27018 ocen | Znieczulenie | serial
+2023 | 7,44039 | 105628 ocen | Znachor | film
+2024 | 7,40683 | 12160 ocen | Łowcy skór | serial
+2024 | 7,37713 | 15167 ocen | Prosta sprawa | serial
+2023 | 7,30798 | 11663 ocen | Pati | serial
+2023 | 7,29284 | 13188 ocen | Absolutni debiutanci | serial
+2023 | 7,22608 | 3574 ocen | Zatoka szpiegów | serial
+2025 | 7,20346 | 16878 ocen | Dobry chłopiec | film
+2024 | 7,18664 | 41417 ocen | Idź przodem, bracie | serial
+2024 | 7,13642 | 7807 ocen | Kuba | film
+2023 | 7,11513 | 29948 ocen | Edukacja XD | serial
+2023 | 7,09363 | 33847 ocen | Kos | film
+2023 | 7,07854 | 70266 ocen | Strefa interesów | film
+2025 | 7,05835 | 80715 ocen | Dom dobry | film
+2024 | 6,98995 | 8362 ocen | Dawid Podsiadło - Dokumentalny | film
+2024 | 6,96329 | 17544 ocen | Światłoczuła | film
+2024 | 6,93968 | 8703 ocen | Klara | serial
+2025 | 6,93558 | 52015 ocen | Teściowie 3 | film
+2025 | 6,91428 | 5938 ocen | Bałtyk | film
+2025 | 6,90324 | 48811 ocen | Ministranci | film
+2023 | 6,89308 | 4237 ocen | Tyle co nic | film
+2024 | 6,83346 | 5296 ocen | Kiedy ślub? | serial
+2026 | 6,83316 | 9806 ocen | Ojczyzna | film
+2025 | 6,7983 | 15682 ocen | Porządny człowiek | serial
+2024 | 6,78635 | 4470 ocen | Wanda Rutkiewicz. Ostatnia wyprawa | film
+2024 | 6,78316 | 3468 ocen | Profilerka | serial
+2026 | 6,76143 | 38044 ocen | Lalka | serial
+2025 | 6,75318 | 14918 ocen | Brzydka siostra | film
+2023 | 6,73776 | 25500 ocen | Doppelgänger. Sobowtór | film
+2024 | 6,72161 | 12170 ocen | Kulej. Dwie strony medalu | film
+2023 | 6,71763 | 16496 ocen | Morderczynie | serial
+2026 | 6,6731 | 4867 ocen | SOR | serial
+2023 | 6,66076 | 5309 ocen | Święto ognia | film
+2024 | 6,65022 | 4014 ocen | To nie mój film | film
+2025 | 6,6401 | 12234 ocen | Breslau | serial
+2024 | 6,63903 | 4981 ocen | Utrata równowagi | film
+2026 | 6,63612 | 4103 ocen | Morderca szyty na miarę | serial
+2025 | 6,63135 | 6711 ocen | Szczęsny | film
+2025 | 6,58333 | 9180 ocen | Nie ma duchów w mieszkaniu na Dobrej | film
+2025 | 6,55052 | 16123 ocen | Przesmyk | serial
+2024 | 6,54566 | 3088 ocen | Innego końca nie będzie | film
+2024 | 6,53426 | 4728 ocen | Król Zanzibaru | serial
+2026 | 6,51315 | 6464 ocen | Pojedynek | film
