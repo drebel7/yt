@@ -128,6 +128,24 @@ szerokość proporcjonalna). Nazwa wyniku zawiera sufiks ustawień
 pomijane przy kolejnych skanach folderu. `-LogPath` zapisuje CSV z kolumnami
 `OldHeight`/`NewHeight`.
 
+### Weryfikacja zgodności (profil starego telewizora)
+
+Funkcja `Test-OldTvProfile` sprawdza pojedynczy plik albo cały katalog
+z podkatalogami (pomija `*.orig.*`, `.archives`, `.staging`). Zwraca obiekty
+z polami `Compatible`, `Issues`/`Reason` oraz szczegółami strumieni:
+
+```powershell
+. .\kodeki.ps1
+Test-OldTvProfile -Path 'film.mp4' | Format-List
+Test-OldTvProfile -Path 'downloads' | Format-Table Name,Compatible,Issues
+Test-OldTvProfile -Path 'downloads' -MaxHeight 1080   # inny limit wysokości
+```
+
+Profil „starego telewizora”: kontener MP4; jeden strumień wideo H.264
+profil Main, poziom ≤ 4.0, `yuv420p` (lub `yuvj420p`), wysokość ≤ 720 px;
+jedna ścieżka audio AAC (mono/stereo); maksymalnie jedna tekstowa ścieżka
+napisów (`mov_text`). Brak audio jest zgłaszany jako niezgodność.
+
 ## Struktura projektu
 
 ```

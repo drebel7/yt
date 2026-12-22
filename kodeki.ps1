@@ -15,6 +15,7 @@
     Funkcje:
       Get-MediaInfo            - odczyt kodekow/rozdzielczosci/czasu (ffprobe).
       Test-MediaCompatible     - czy plik jest zgodny (H.264, yuv420p, AAC, MP4).
+      Test-OldTvProfile        - raport zgodnosci z profilem starego TV (plik/katalog).
       ConvertTo-CompatibleMedia - transkoduje jeden plik, weryfikuje wynik;
                                  domyslnie ogranicza wysokosc do 720p
                                  (-MaxHeight 0 wylacza limit).
@@ -56,7 +57,7 @@ function Get-MediaInfo {
 
     if (-not (Test-Path -LiteralPath $Path)) { return $null }
 
-    $raw = & ffprobe -v error -show_entries 'stream=index,codec_type,codec_name,profile,pix_fmt,width,height,channels,sample_rate' -show_entries 'stream_tags=language,title' -show_entries 'format=duration,format_name' -of json -- $Path 2>$null
+    $raw = & ffprobe -v error -show_entries 'stream=index,codec_type,codec_name,profile,level,pix_fmt,width,height,channels,sample_rate' -show_entries 'stream_tags=language,title' -show_entries 'format=duration,format_name' -of json -- $Path 2>$null
     if ($LASTEXITCODE -ne 0 -or -not $raw) { return $null }
 
     try { $data = ($raw -join "`n") | ConvertFrom-Json }
@@ -87,7 +88,9 @@ function Get-MediaInfo {
     })
 
     $videoCodec = if ($video.Count -gt 0) { [string]$video[0].codec_name } else { '' }
+    $videoLevel = if ($video.Count -gt 0 -and $video[0].level) { [int]$video[0].level } else { 0 }
     $audioCodec = if ($audio.Count -gt 0) { [string]$audio[0].codec_name } else { '' }
+    $audioLang  = if ($audioStreams.Count -gt 0) { $audioStreams[0].Language } else { '' }
     $pixFmt     = if ($video.Count -gt 0) { [string]$video[0].pix_fmt } else { '' }
     $container  = [string]$data.format.format_name
 
@@ -105,11 +108,13 @@ function Get-MediaInfo {
         DurationSec  = [double]$data.format.duration
         VideoCodec   = $videoCodec
         VideoProfile = if ($video.Count -gt 0) { [string]$video[0].profile } else { '' }
+        VideoLevel   = $videoLevel
         PixFmt       = $pixFmt
         Width        = if ($video.Count -gt 0) { [int]$video[0].width } else { 0 }
         Height       = if ($video.Count -gt 0) { [int]$video[0].height } else { 0 }
         AudioCodec   = $audioCodec
         AudioChannels = if ($audio.Count -gt 0) { [int]$audio[0].channels } else { 0 }
+        AudioLanguage = $audioLang
         VideoStreamCount = $videoAll.Count
         AudioStreamCount = $audioAll.Count
         SubtitleStreamCount = $subAll.Count
@@ -117,6 +122,102 @@ function Get-MediaInfo {
         SubtitleStreams = $subtitleStreams
         Compatible   = ($reasons.Count -eq 0)
         Reason       = ($reasons -join ', ')
+    }
+}
+
+function Test-OldTvProfile {
+    <#
+    .SYNOPSIS
+        Sprawdza plik lub katalog z podkatalogami pod profil starego telewizora.
+    .DESCRIPTION
+        Profil: kontener MP4, H.264 Main, poziom <= 4.0, yuv420p, wysokosc
+        <= MaxHeight (domyslnie 720), AAC (mono/stereo), jedna sciezka audio,
+        maksymalnie jedna tekstowa sciezka napisow (mov_text).
+        Zwraca obiekty z polami Compatible i Issues/Reason.
+    #>
+    [CmdletBinding()]
+    param(
+        [Parameter(Mandatory = $true, Position = 0)]
+        [string]$Path,
+
+        [int]$MaxHeight = 720
+    )
+
+    if (-not (Test-Path -LiteralPath $Path)) { throw "Nie znaleziono: $Path" }
+
+    $item = Get-Item -LiteralPath $Path
+    if ($item.PSIsContainer) {
+        $files = @(Get-ChildItem -LiteralPath $item.FullName -File -Recurse -Force -ErrorAction SilentlyContinue |
+            Where-Object {
+                $script:MediaExtensions -contains $_.Extension.ToLowerInvariant() -and
+                $_.Name -notmatch '\.orig\.[^.]+$' -and
+                $_.DirectoryName -notmatch '[\\/]\.(archives|staging)([\\/]|$)'
+            } | Sort-Object FullName)
+    }
+    else {
+        $files = @($item)
+    }
+
+    foreach ($file in $files) {
+        $info = Get-MediaInfo -Path $file.FullName
+        if (-not $info) {
+            $err = 'nie mozna odczytac pliku'
+            [pscustomobject]@{
+                Name = $file.Name; Path = $file.FullName; Compatible = $false
+                Issues = $err; Reason = $err
+                SizeMB = [math]::Round($file.Length / 1MB, 1)
+                Container = ''; Width = 0; Height = 0
+                VideoCodec = ''; VideoProfile = ''; VideoLevel = ''; PixFmt = ''
+                AudioCodec = ''; AudioChannels = 0; AudioLanguage = ''
+                AudioStreams = 0; SubtitleStreams = 0
+            }
+            continue
+        }
+
+        $issues = New-Object System.Collections.Generic.List[string]
+        if ($info.Container -notmatch 'mp4') { $issues.Add("kontener=$($info.Container)") }
+        if ($info.VideoStreamCount -ne 1) { $issues.Add("wideo=$($info.VideoStreamCount) sciezek") }
+        if ($info.VideoCodec -ne 'h264') { $issues.Add("obraz=$($info.VideoCodec)") }
+        if (-not $info.VideoProfile) { $issues.Add('profil=brak') }
+        elseif ($info.VideoProfile -ne 'Main') { $issues.Add("profil=$($info.VideoProfile)") }
+        $lvlText = if ($info.VideoLevel -gt 0) { '{0}.{1}' -f [int][math]::Floor($info.VideoLevel / 10), ($info.VideoLevel % 10) } else { 'brak' }
+        if ($info.VideoLevel -le 0) { $issues.Add('poziom=brak') }
+        elseif ($info.VideoLevel -gt 40) { $issues.Add("poziom=$lvlText") }
+        if ($info.PixFmt -and $info.PixFmt -ne 'yuv420p' -and $info.PixFmt -ne 'yuvj420p') { $issues.Add("pix_fmt=$($info.PixFmt)") }
+        if ($MaxHeight -gt 0 -and $info.Height -gt $MaxHeight) { $issues.Add("wysokosc=$($info.Height)>$MaxHeight") }
+        if ($info.AudioStreamCount -eq 0) { $issues.Add('brak audio') }
+        if ($info.AudioStreamCount -gt 1) { $issues.Add("audio=$($info.AudioStreamCount) sciezek") }
+        foreach ($a in @($info.AudioStreams)) {
+            if ($a.Codec -ne 'aac') { $issues.Add("dzwiek=$($a.Codec)") }
+            if ($a.Channels -gt 2) { $issues.Add("kanaly=$($a.Channels)") }
+        }
+        if ($info.SubtitleStreamCount -gt 1) { $issues.Add("napisy=$($info.SubtitleStreamCount)") }
+        foreach ($s in @($info.SubtitleStreams)) {
+            if ($s.Codec -ne 'mov_text') { $issues.Add("napisy=$($s.Codec)") }
+        }
+        $issueList = @($issues | Select-Object -Unique)
+        $reason = ($issueList -join ', ')
+
+        [pscustomobject]@{
+            Name = $file.Name
+            Path = $file.FullName
+            Compatible = ($issueList.Count -eq 0)
+            Issues = $reason
+            Reason = $reason
+            SizeMB = [math]::Round($file.Length / 1MB, 1)
+            Container = $info.Container
+            Width = $info.Width
+            Height = $info.Height
+            VideoCodec = $info.VideoCodec
+            VideoProfile = $info.VideoProfile
+            VideoLevel = $lvlText
+            PixFmt = $info.PixFmt
+            AudioCodec = $info.AudioCodec
+            AudioChannels = $info.AudioChannels
+            AudioLanguage = $info.AudioLanguage
+            AudioStreams = $info.AudioStreamCount
+            SubtitleStreams = $info.SubtitleStreamCount
+        }
     }
 }
 
