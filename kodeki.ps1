@@ -20,9 +20,10 @@
         Repair-MediaCodecs -Path 'downloads' -Recurse              # podglad
         Repair-MediaCodecs -Path 'downloads' -Recurse -Apply       # naprawa
 
-    Uwaga: transkodowanie jest kosztowne (czas CPU), ale bezstratne dla nazw
-    plikow. Oryginal jest domyslnie zachowywany jako .orig (-KeepOriginal);
-    usuniecie oryginalu po sukcesie: -KeepOriginal:$false.
+    Uwaga: transkodowanie jest kosztowne (czas CPU), a nazwa wyniku dostaje
+    sufiks ustawien, np. _h264-crf20-medium-720p-aac.mp4. Oryginal jest
+    domyslnie zachowywany jako .orig (-KeepOriginal); usuniecie oryginalu
+    po sukcesie: -KeepOriginal:$false.
 #>
 
 $script:MediaExtensions = @('.mp4', '.m4v', '.mkv', '.webm', '.mov', '.avi')
@@ -142,8 +143,13 @@ function ConvertTo-CompatibleMedia {
 
     $dir  = Split-Path -Parent $Path
     $base = [System.IO.Path]::GetFileNameWithoutExtension($Path)
+    $safePreset = ($Preset -replace '[^A-Za-z0-9._-]', '')
+    $tagParts = @('h264', "crf$Crf", $safePreset)
+    if ($MaxHeight -gt 0) { $tagParts += ("{0}p" -f ($MaxHeight - ($MaxHeight % 2))) }
+    if ($info.AudioCodec) { $tagParts += 'aac' } else { $tagParts += 'noaudio' }
+    $tag = ($tagParts -join '-')
     $tmp  = Join-Path $dir ($base + '.compat.mp4')
-    $target = Join-Path $dir ($base + '.mp4')
+    $target = Join-Path $dir ($base + '_' + $tag + '.mp4')
 
     if (Test-Path -LiteralPath $tmp) { Remove-Item -LiteralPath $tmp -Force }
 
@@ -305,6 +311,7 @@ function Repair-MediaCodecs {
         $files = @(Get-ChildItem -LiteralPath $item.FullName -File -Recurse:$Recurse -Force -ErrorAction SilentlyContinue |
             Where-Object {
                 $script:MediaExtensions -contains $_.Extension.ToLowerInvariant() -and
+                $_.Name -notmatch '\.orig\.[^.]+$' -and
                 $_.DirectoryName -notmatch '[\\/]\.(archives|staging)([\\/]|$)'
             })
     }

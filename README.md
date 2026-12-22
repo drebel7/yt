@@ -92,9 +92,11 @@ Repair-MediaCodecs -Path downloads -Recurse -Apply          # transkoduje, orygi
 Repair-MediaCodecs -Path downloads -Recurse -Apply -KeepOriginal:$false  # usuwa oryginał po sukcesie
 ```
 
-Transkodowanie dotyczy wyłącznie plików, które nie są H.264/AAC (np. VP9/AV1).
-Nazwy plików się nie zmieniają, a oryginał jest usuwany dopiero po pomyślnej
-weryfikacji wyniku.
+Transkodowanie dotyczy plików, które nie są H.264/AAC/MP4 (np. VP9/AV1) albo
+przekraczają limit wysokości. Wynik dostaje w nazwie skrót ustawień, np.
+`film_h264-crf20-medium-720p-aac.mp4` (kodek, CRF, preset, limit wysokości
+i audio; przy `-MaxHeight 0` człon wysokości jest pomijany). Oryginał jest
+usuwany dopiero po pomyślnej weryfikacji wyniku.
 
 ### Redukcja rozdzielczości do 720p
 
@@ -114,9 +116,11 @@ Pliki zgodne kodekowo i o wysokości ≤ 720 px są pomijane. Bez `-Apply` skryp
 tylko raportuje. Dźwięk jest zawsze AAC (kopiowany, gdy już jest AAC; inaczej
 AAC 192 kbps stereo). Skalowanie działa tylko w dół (materiałów niższych niż
 limit nie powiększa) i obejmuje również filmy pionowe (wysokość ≤ 720 px,
-szerokość proporcjonalna). Oryginał jest domyślnie zostawiany jako `.orig`
-(`-KeepOriginal:$false` usuwa go po sukcesie), a `-LogPath` zapisuje CSV
-z kolumnami `OldHeight`/`NewHeight`.
+szerokość proporcjonalna). Nazwa wyniku zawiera sufiks ustawień
+(np. `_h264-crf20-medium-720p-aac`). Oryginał jest domyślnie zostawiany jako
+`.orig` (`-KeepOriginal:$false` usuwa go po sukcesie); pliki `.orig.*` są
+pomijane przy kolejnych skanach folderu. `-LogPath` zapisuje CSV z kolumnami
+`OldHeight`/`NewHeight`.
 
 ## Struktura projektu
 
