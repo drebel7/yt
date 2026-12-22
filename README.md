@@ -88,8 +88,8 @@ pliku `*-DONE.txt`, a oryginalna lista jest usuwana (żeby nie pobierać jej pon
 ```powershell
 . .\kodeki.ps1
 Repair-MediaCodecs -Path downloads -Recurse                 # tylko raport
-Repair-MediaCodecs -Path downloads -Recurse -Apply          # transkoduje
-Repair-MediaCodecs -Path downloads -Recurse -Apply -KeepOriginal  # zostawia .orig
+Repair-MediaCodecs -Path downloads -Recurse -Apply          # transkoduje, oryginał zostaje jako .orig
+Repair-MediaCodecs -Path downloads -Recurse -Apply -KeepOriginal:$false  # usuwa oryginał po sukcesie
 ```
 
 Transkodowanie dotyczy wyłącznie plików, które nie są H.264/AAC (np. VP9/AV1).
@@ -114,8 +114,9 @@ Pliki zgodne kodekowo i o wysokości ≤ 720 px są pomijane. Bez `-Apply` skryp
 tylko raportuje. Dźwięk jest zawsze AAC (kopiowany, gdy już jest AAC; inaczej
 AAC 192 kbps stereo). Skalowanie działa tylko w dół (materiałów niższych niż
 limit nie powiększa) i obejmuje również filmy pionowe (wysokość ≤ 720 px,
-szerokość proporcjonalna). `-KeepOriginal` zostawia oryginał jako `.orig`,
-a `-LogPath` zapisuje CSV z kolumnami `OldHeight`/`NewHeight`.
+szerokość proporcjonalna). Oryginał jest domyślnie zostawiany jako `.orig`
+(`-KeepOriginal:$false` usuwa go po sukcesie), a `-LogPath` zapisuje CSV
+z kolumnami `OldHeight`/`NewHeight`.
 
 ## Struktura projektu
 

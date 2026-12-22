@@ -21,7 +21,8 @@
         Repair-MediaCodecs -Path 'downloads' -Recurse -Apply       # naprawa
 
     Uwaga: transkodowanie jest kosztowne (czas CPU), ale bezstratne dla nazw
-    plikow. Oryginal mozna zachowac przelacznikiem -KeepOriginal.
+    plikow. Oryginal jest domyslnie zachowywany jako .orig (-KeepOriginal);
+    usuniecie oryginalu po sukcesie: -KeepOriginal:$false.
 #>
 
 $script:MediaExtensions = @('.mp4', '.m4v', '.mkv', '.webm', '.mov', '.avi')
@@ -115,8 +116,8 @@ function ConvertTo-CompatibleMedia {
         [string]$Path,
 
         [int]$Crf = 20,
-        [string]$Preset = 'fast',
-        [switch]$KeepOriginal,
+        [string]$Preset = 'medium',
+        [switch]$KeepOriginal = $true,
         [int]$TimeoutMinutes = 60,
         [int]$MaxHeight = 720
     )
@@ -289,8 +290,8 @@ function Repair-MediaCodecs {
 
         [datetime]$Since,
         [int]$Crf = 20,
-        [string]$Preset = 'fast',
-        [switch]$KeepOriginal,
+        [string]$Preset = 'medium',
+        [switch]$KeepOriginal = $true,
         [int]$TimeoutMinutes = 60,
         [string]$LogPath,
         [int]$MaxHeight = 720
