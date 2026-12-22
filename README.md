@@ -73,6 +73,9 @@ pliku `*-DONE.txt`, a oryginalna lista jest usuwana (żeby nie pobierać jej pon
 
   Przykład: `164 - Tiësto - Una Velita ｜ Extended Remix.mp4`
   → `164 - Tiesto - Una Velita - Extended Remix.mp4`.
+- **Konwersja na mini2:** `konwertuj-mini2.ps1` + `worker-mini2.ps1` zlecają
+  konwersję plików przez kolejkę na udziale `V:\_konwersja` (wynik wraca obok
+  oryginału, oryginał zostaje). Szczegóły: [`docs/mini2-konwersja.md`](docs/mini2-konwersja.md).
 - **Kontrola kodeków:** po pobraniu każdy nowy plik jest sprawdzany `ffprobe`.
   Jeśli obraz nie jest H.264 (`yuv420p`) albo dźwięk nie jest AAC, plik jest
   transkodowany `ffmpeg`-em do zgodnego MP4 (H.264 Main, CRF 20). Wynik jest

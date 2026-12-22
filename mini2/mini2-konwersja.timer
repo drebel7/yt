@@ -1,0 +1,12 @@
+[Unit]
+Description=Uruchamia worker konwersji co 30 s
+
+[Timer]
+OnBootSec=1min
+OnUnitActiveSec=30s
+AccuracySec=1s
+Persistent=true
+Unit=mini2-konwersja.service
+
+[Install]
+WantedBy=timers.target

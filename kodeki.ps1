@@ -96,11 +96,23 @@ function Get-MediaInfo {
 
     $reasons = @()
     if ($videoCodec -ne 'h264') { $reasons += "obraz=$videoCodec" }
+    if ($videoAll.Count -gt 1) { $reasons += "wideo=$($videoAll.Count) sciezek" }
+    if ($videoCodec -eq 'h264' -and ($videoLevel -le 0 -or $videoLevel -gt 40)) {
+        $lvlText = if ($videoLevel -gt 0) { '{0}.{1}' -f [int][math]::Floor($videoLevel / 10), ($videoLevel % 10) } else { 'brak' }
+        $reasons += "poziom=$lvlText"
+    }
     if ($pixFmt -and $pixFmt -ne 'yuv420p' -and $pixFmt -ne 'yuvj420p') { $reasons += "pix_fmt=$pixFmt" }
     if ($audioCodec -and $audioCodec -ne 'aac') { $reasons += "dzwiek=$audioCodec" }
     if ($audioAll.Count -gt 1) { $reasons += "audio=$($audioAll.Count) sciezki" }
+    foreach ($a in $audioStreams) {
+        if ($a.Channels -gt 2) { $reasons += "kanaly=$($a.Channels)" }
+    }
     if ($subAll.Count -gt 1) { $reasons += "napisy=$($subAll.Count)" }
+    foreach ($s in $subtitleStreams) {
+        if ($s.Codec -ne 'mov_text') { $reasons += "napisy=$($s.Codec)" }
+    }
     if ($container -notmatch 'mp4') { $reasons += "kontener=$container" }
+    $reasons = @($reasons | Select-Object -Unique)
 
     [pscustomobject]@{
         Path         = $Path
@@ -343,7 +355,7 @@ function ConvertTo-CompatibleMedia {
         '-map_metadata', '0'
     )
 
-    if ($selectedAudio -and $selectedAudio.Codec -eq 'aac') {
+    if ($selectedAudio -and $selectedAudio.Codec -eq 'aac' -and $selectedAudio.Channels -le 2) {
         $ffArgs += @('-c:a', 'copy')
     }
     elseif ($selectedAudio) {

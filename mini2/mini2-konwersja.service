@@ -1,0 +1,10 @@
+[Unit]
+Description=Worker konwersji wideo (kolejka na V:)
+After=local-fs.target network-online.target
+Wants=network-online.target
+
+[Service]
+Type=oneshot
+# Sciezke do repozytorium na mini2 dostosuj, jesli jest inna niz /home/daniel/yt
+ExecStart=/usr/bin/pwsh -NoProfile -File /home/daniel/yt/worker-mini2.ps1 -QueueRoot /home/daniel/Videos/_konwersja -Once
+TimeoutStartSec=0
