@@ -94,10 +94,11 @@ Repair-MediaCodecs -Path downloads -Recurse -Apply -KeepOriginal:$false  # usuwa
 
 Transkodowanie dotyczy plików, które nie są H.264/AAC/MP4 (np. VP9/AV1),
 mają kilka ścieżek audio/napisów albo przekraczają limit wysokości. Jeśli
-w pliku jest kilka ścieżek dźwiękowych i tylko jedna jest polska,
-do wyniku trafia właśnie ona; w przeciwnym razie pierwsza ścieżka audio. Wynik
-zawsze ma jedną ścieżkę wideo, jedną audio i co najwyżej jedną tekstową ścieżkę
-napisów (najpierw polska, inaczej pierwsza; napisy bitmapowe są pomijane).
+w pliku jest kilka ścieżek dźwiękowych, do wyniku trafia pierwsza polska
+ścieżka audio (gdy jest ich więcej, też pierwsza polska); gdy nie ma żadnej
+polskiej — pierwsza ścieżka audio. Wynik zawsze ma jedną ścieżkę wideo, jedną
+audio i co najwyżej jedną tekstową ścieżkę napisów (pierwsza polska, inaczej
+pierwsza; napisy bitmapowe są pomijane).
 Wynik dostaje w nazwie skrót ustawień, np.
 `film_h264-l4.0-crf21-slow-720p-aac.mp4` (kodek, poziom H.264, CRF, preset,
 limit wysokości i audio; przy `-MaxHeight 0` człon wysokości jest pomijany).

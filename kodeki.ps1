@@ -8,9 +8,9 @@
     do H.264 + AAC w MP4 (ffmpeg). Dziala na Windows (PowerShell 5.1/7)
     i Linux/macOS (pwsh 7).
 
-    Audio: jesli jest kilka sciezek i dokladnie jedna jest polska, wybierana
-    jest wlasnie ona; inaczej pierwsza sciezka. Do wyniku trafia tez co
-    najwyzej jedna tekstowa sciezka napisow (najpierw polska, inaczej pierwsza).
+    Audio: wybierana jest pierwsza polska sciezka (gdy istnieje); jesli nie ma
+    zadnej polskiej - pierwsza sciezka audio. Do wyniku trafia tez co najwyzej
+    jedna tekstowa sciezka napisow (pierwsza polska, inaczej pierwsza).
 
     Funkcje:
       Get-MediaInfo            - odczyt kodekow/rozdzielczosci/czasu (ffprobe).
@@ -133,7 +133,7 @@ function Select-AudioStream {
     $list = @($AudioStreams)
     if ($list.Count -eq 0) { return $null }
     $polish = @($list | Where-Object { Test-PolishTag -Language $_.Language -Title $_.Title })
-    if ($polish.Count -eq 1) { return $polish[0] }
+    if ($polish.Count -ge 1) { return $polish[0] }
     return $list[0]
 }
 
@@ -143,7 +143,7 @@ function Select-SubtitleStream {
     $text = @($SubtitleStreams | Where-Object { $textCodecs -contains ([string]$_.Codec).ToLowerInvariant() })
     if ($text.Count -eq 0) { return $null }
     $polish = @($text | Where-Object { Test-PolishTag -Language $_.Language -Title $_.Title })
-    if ($polish.Count -gt 0) { return $polish[0] }
+    if ($polish.Count -ge 1) { return $polish[0] }
     return $text[0]
 }
 
