@@ -165,7 +165,7 @@ if ($toProcess.Count -eq 0) {
 }
 
 if ($DryRun) {
-    $totalMb = ($toProcess | Measure-Object { $_.Length / 1MB } -Sum).Sum
+    $totalMb = ($toProcess | ForEach-Object { $_.Length / 1MB } | Measure-Object -Sum).Sum
     $est = [math]::Round($totalMb / 20 / 60, 1)
     Write-Host ""
     Write-Host ("DRY-RUN: do przeslania {0} plikow, {1} MB (~{2} min uploadu przy 20 MB/s)." -f $toProcess.Count, [math]::Round($totalMb, 1), $est) -ForegroundColor Cyan

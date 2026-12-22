@@ -191,8 +191,10 @@ function Test-OldTvProfile {
         if ($info.VideoStreamCount -ne 1) { $issues.Add("wideo=$($info.VideoStreamCount) sciezek") }
         if ($info.VideoCodec -ne 'h264') { $issues.Add("obraz=$($info.VideoCodec)") }
         $lvlText = if ($info.VideoLevel -gt 0) { '{0}.{1}' -f [int][math]::Floor($info.VideoLevel / 10), ($info.VideoLevel % 10) } else { 'brak' }
-        if ($info.VideoLevel -le 0) { $issues.Add('poziom=brak') }
-        elseif ($info.VideoLevel -gt 40) { $issues.Add("poziom=$lvlText") }
+        if ($info.VideoCodec -eq 'h264') {
+            if ($info.VideoLevel -le 0) { $issues.Add('poziom=brak') }
+            elseif ($info.VideoLevel -gt 40) { $issues.Add("poziom=$lvlText") }
+        }
         if ($info.PixFmt -and $info.PixFmt -ne 'yuv420p' -and $info.PixFmt -ne 'yuvj420p') { $issues.Add("pix_fmt=$($info.PixFmt)") }
         if ($MaxHeight -gt 0 -and $info.Height -gt $MaxHeight) { $issues.Add("wysokosc=$($info.Height)>$MaxHeight") }
         if ($info.AudioStreamCount -eq 0) { $issues.Add('brak audio') }
