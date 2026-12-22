@@ -96,6 +96,25 @@ Transkodowanie dotyczy wyłącznie plików, które nie są H.264/AAC (np. VP9/AV
 Nazwy plików się nie zmieniają, a oryginał jest usuwany dopiero po pomyślnej
 weryfikacji wyniku.
 
+### Redukcja rozdzielczości do 720p
+
+Parametr `-MaxHeight` redukuje materiały 2160p/1080p do wysokości
+≤ 720 px z zachowaniem proporcji — razem z wymogiem H.264/AAC/MP4. Przydaje się,
+gdy biblioteka zawiera pliki zgodne kodekowo, ale zbyt wysokie dla starszego
+telewizora.
+
+```powershell
+. .\kodeki.ps1
+Repair-MediaCodecs -Path downloads -Recurse -MaxHeight 720          # podgląd
+Repair-MediaCodecs -Path downloads -Recurse -MaxHeight 720 -Apply   # konwersja
+```
+
+Pliki zgodne kodekowo i o wysokości ≤ 720 px są pomijane. Skalowanie działa
+tylko w dół (materiałów niższych niż limit nie powiększa) i obejmuje również
+filmy pionowe (wysokość ≤ 720 px, szerokość proporcjonalna). `-KeepOriginal`
+zostawia oryginał jako `.orig`, a `-LogPath` zapisuje CSV z kolumnami
+`OldHeight`/`NewHeight`.
+
 ## Struktura projektu
 
 ```
