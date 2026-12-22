@@ -142,9 +142,11 @@ Test-OldTvProfile -Path 'downloads' -MaxHeight 1080   # inny limit wysokości
 ```
 
 Profil „starego telewizora”: kontener MP4; jeden strumień wideo H.264
-profil Main, poziom ≤ 4.0, `yuv420p` (lub `yuvj420p`), wysokość ≤ 720 px;
+(dowolny profil), poziom ≤ 4.0, `yuv420p` (lub `yuvj420p`), wysokość ≤ 720 px;
 jedna ścieżka audio AAC (mono/stereo); maksymalnie jedna tekstowa ścieżka
-napisów (`mov_text`). Brak audio jest zgłaszany jako niezgodność.
+napisów (`mov_text`). Brak audio jest zgłaszany jako niezgodność. Profil
+kodowania (Main/High) nie jest wymagany — wpływa na rozmiar i jakość, nie na
+kompatybilność; konwersja nadal tworzy H.264 Main.
 
 ## Struktura projektu
 

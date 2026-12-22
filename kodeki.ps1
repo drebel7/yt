@@ -130,9 +130,9 @@ function Test-OldTvProfile {
     .SYNOPSIS
         Sprawdza plik lub katalog z podkatalogami pod profil starego telewizora.
     .DESCRIPTION
-        Profil: kontener MP4, H.264 Main, poziom <= 4.0, yuv420p, wysokosc
-        <= MaxHeight (domyslnie 720), AAC (mono/stereo), jedna sciezka audio,
-        maksymalnie jedna tekstowa sciezka napisow (mov_text).
+        Profil: kontener MP4, H.264 (dowolny profil), poziom <= 4.0, yuv420p,
+        wysokosc <= MaxHeight (domyslnie 720), AAC (mono/stereo), jedna sciezka
+        audio, maksymalnie jedna tekstowa sciezka napisow (mov_text).
         Zwraca obiekty z polami Compatible i Issues/Reason.
     #>
     [CmdletBinding()]
@@ -178,8 +178,6 @@ function Test-OldTvProfile {
         if ($info.Container -notmatch 'mp4') { $issues.Add("kontener=$($info.Container)") }
         if ($info.VideoStreamCount -ne 1) { $issues.Add("wideo=$($info.VideoStreamCount) sciezek") }
         if ($info.VideoCodec -ne 'h264') { $issues.Add("obraz=$($info.VideoCodec)") }
-        if (-not $info.VideoProfile) { $issues.Add('profil=brak') }
-        elseif ($info.VideoProfile -ne 'Main') { $issues.Add("profil=$($info.VideoProfile)") }
         $lvlText = if ($info.VideoLevel -gt 0) { '{0}.{1}' -f [int][math]::Floor($info.VideoLevel / 10), ($info.VideoLevel % 10) } else { 'brak' }
         if ($info.VideoLevel -le 0) { $issues.Add('poziom=brak') }
         elseif ($info.VideoLevel -gt 40) { $issues.Add("poziom=$lvlText") }
