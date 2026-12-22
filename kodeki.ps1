@@ -11,7 +11,8 @@
       Get-MediaInfo            - odczyt kodekow/rozdzielczosci/czasu (ffprobe).
       Test-MediaCompatible     - czy plik jest zgodny (H.264, yuv420p, AAC, MP4).
       ConvertTo-CompatibleMedia - transkoduje jeden plik, weryfikuje wynik;
-                                 opcjonalnie ogranicza wysokosc (-MaxHeight).
+                                 domyslnie ogranicza wysokosc do 720p
+                                 (-MaxHeight 0 wylacza limit).
       Repair-MediaCodecs       - przechodzi katalog; domyslnie dry-run.
 
     Uzycie reczne:
@@ -117,7 +118,7 @@ function ConvertTo-CompatibleMedia {
         [string]$Preset = 'fast',
         [switch]$KeepOriginal,
         [int]$TimeoutMinutes = 60,
-        [int]$MaxHeight = 0
+        [int]$MaxHeight = 720
     )
 
     Test-FfmpegAvailable
@@ -275,7 +276,8 @@ function Repair-MediaCodecs {
     .DESCRIPTION
         Domyslnie tylko raportuje (dry-run). -Since ogranicza sie do plikow
         zmodyfikowanych po danej dacie (przydatne po pobraniu). -WhatIf nie jest
-        potrzebne: bez -Apply nic nie jest zmieniane.
+        potrzebne: bez -Apply nic nie jest zmieniane. -MaxHeight (domyslnie
+        720) ogranicza wysokosc obrazu; 0 wylacza limit.
     #>
     [CmdletBinding()]
     param(
@@ -291,7 +293,7 @@ function Repair-MediaCodecs {
         [switch]$KeepOriginal,
         [int]$TimeoutMinutes = 60,
         [string]$LogPath,
-        [int]$MaxHeight = 0
+        [int]$MaxHeight = 720
     )
 
     if (-not (Test-Path -LiteralPath $Path)) { throw "Nie znaleziono: $Path" }

@@ -98,22 +98,24 @@ weryfikacji wyniku.
 
 ### Redukcja rozdzielczości do 720p
 
-Parametr `-MaxHeight` redukuje materiały 2160p/1080p do wysokości
+Domyślny limit `-MaxHeight 720` redukuje materiały 2160p/1080p do wysokości
 ≤ 720 px z zachowaniem proporcji — razem z wymogiem H.264/AAC/MP4. Przydaje się,
 gdy biblioteka zawiera pliki zgodne kodekowo, ale zbyt wysokie dla starszego
 telewizora.
 
 ```powershell
 . .\kodeki.ps1
-Repair-MediaCodecs -Path downloads -Recurse -MaxHeight 720          # podgląd
-Repair-MediaCodecs -Path downloads -Recurse -MaxHeight 720 -Apply   # konwersja
+Repair-MediaCodecs -Path downloads -Recurse                 # podgląd (limit 720)
+Repair-MediaCodecs -Path downloads -Recurse -Apply          # konwersja (limit 720)
+Repair-MediaCodecs -Path downloads -Recurse -MaxHeight 0    # bez limitu wysokości
 ```
 
-Pliki zgodne kodekowo i o wysokości ≤ 720 px są pomijane. Skalowanie działa
-tylko w dół (materiałów niższych niż limit nie powiększa) i obejmuje również
-filmy pionowe (wysokość ≤ 720 px, szerokość proporcjonalna). `-KeepOriginal`
-zostawia oryginał jako `.orig`, a `-LogPath` zapisuje CSV z kolumnami
-`OldHeight`/`NewHeight`.
+Pliki zgodne kodekowo i o wysokości ≤ 720 px są pomijane. Bez `-Apply` skrypt
+tylko raportuje. Dźwięk jest zawsze AAC (kopiowany, gdy już jest AAC; inaczej
+AAC 192 kbps stereo). Skalowanie działa tylko w dół (materiałów niższych niż
+limit nie powiększa) i obejmuje również filmy pionowe (wysokość ≤ 720 px,
+szerokość proporcjonalna). `-KeepOriginal` zostawia oryginał jako `.orig`,
+a `-LogPath` zapisuje CSV z kolumnami `OldHeight`/`NewHeight`.
 
 ## Struktura projektu
 
