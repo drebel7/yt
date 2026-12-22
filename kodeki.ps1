@@ -116,8 +116,8 @@ function ConvertTo-CompatibleMedia {
         [Parameter(Mandatory = $true, Position = 0)]
         [string]$Path,
 
-        [int]$Crf = 20,
-        [string]$Preset = 'medium',
+        [int]$Crf = 21,
+        [string]$Preset = 'slow',
         [switch]$KeepOriginal = $true,
         [int]$TimeoutMinutes = 60,
         [int]$MaxHeight = 720
@@ -295,8 +295,8 @@ function Repair-MediaCodecs {
         [switch]$Apply,
 
         [datetime]$Since,
-        [int]$Crf = 20,
-        [string]$Preset = 'medium',
+        [int]$Crf = 21,
+        [string]$Preset = 'slow',
         [switch]$KeepOriginal = $true,
         [int]$TimeoutMinutes = 60,
         [string]$LogPath,
