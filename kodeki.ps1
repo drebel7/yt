@@ -10,7 +10,8 @@
     Funkcje:
       Get-MediaInfo            - odczyt kodekow/rozdzielczosci/czasu (ffprobe).
       Test-MediaCompatible     - czy plik jest zgodny (H.264, yuv420p, AAC, MP4).
-      ConvertTo-CompatibleMedia - transkoduje jeden plik, weryfikuje wynik.
+      ConvertTo-CompatibleMedia - transkoduje jeden plik, weryfikuje wynik;
+                                 opcjonalnie ogranicza wysokosc (-MaxHeight).
       Repair-MediaCodecs       - przechodzi katalog; domyslnie dry-run.
 
     Uzycie reczne:
@@ -115,17 +116,26 @@ function ConvertTo-CompatibleMedia {
         [int]$Crf = 20,
         [string]$Preset = 'fast',
         [switch]$KeepOriginal,
-        [int]$TimeoutMinutes = 60
+        [int]$TimeoutMinutes = 60,
+        [int]$MaxHeight = 0
     )
 
     Test-FfmpegAvailable
 
     $info = Get-MediaInfo -Path $Path
     if (-not $info) {
-        return [pscustomobject]@{ Name = (Split-Path -Leaf $Path); Status = 'ERROR'; Reason = 'nie mozna odczytac pliku'; OldVideo = ''; OldAudio = ''; NewVideo = ''; NewAudio = ''; SizeMB = 0 }
+        return [pscustomobject]@{ Name = (Split-Path -Leaf $Path); Status = 'ERROR'; Reason = 'nie mozna odczytac pliku'; OldVideo = ''; OldAudio = ''; NewVideo = ''; NewAudio = ''; SizeMB = 0; OldHeight = 0; NewHeight = 0 }
     }
-    if ($info.Compatible) {
-        return [pscustomobject]@{ Name = (Split-Path -Leaf $Path); Status = 'SKIP'; Reason = ''; OldVideo = $info.VideoCodec; OldAudio = $info.AudioCodec; NewVideo = $info.VideoCodec; NewAudio = $info.AudioCodec; SizeMB = [math]::Round((Get-Item -LiteralPath $Path).Length / 1MB, 1) }
+
+    $needsScale = ($MaxHeight -gt 0 -and $info.Height -gt $MaxHeight)
+    $reason = $info.Reason
+    if ($needsScale) {
+        $scaleReason = "wysokosc=$($info.Height)>$MaxHeight"
+        if ($reason) { $reason = "$reason, $scaleReason" } else { $reason = $scaleReason }
+    }
+
+    if ($info.Compatible -and -not $needsScale) {
+        return [pscustomobject]@{ Name = (Split-Path -Leaf $Path); Status = 'SKIP'; Reason = $reason; OldVideo = $info.VideoCodec; OldAudio = $info.AudioCodec; NewVideo = $info.VideoCodec; NewAudio = $info.AudioCodec; SizeMB = [math]::Round((Get-Item -LiteralPath $Path).Length / 1MB, 1); OldHeight = $info.Height; NewHeight = $info.Height }
     }
 
     $dir  = Split-Path -Parent $Path
@@ -142,13 +152,19 @@ function ConvertTo-CompatibleMedia {
     )
     if ($info.AudioCodec) { $ffArgs += @('-map', '0:a:0?') }
 
+    $vf = 'scale=trunc(iw/2)*2:trunc(ih/2)*2'
+    if ($needsScale) {
+        $targetH = $MaxHeight - ($MaxHeight % 2)
+        $vf = "scale=-2:$targetH"
+    }
+
     $ffArgs += @(
         '-c:v', 'libx264'
         '-preset', $Preset
         '-crf', [string]$Crf
         '-profile:v', 'main'
         '-pix_fmt', 'yuv420p'
-        '-vf', 'scale=trunc(iw/2)*2:trunc(ih/2)*2'
+        '-vf', $vf
         '-movflags', '+faststart'
         '-map_metadata', '0'
     )
@@ -216,13 +232,13 @@ function ConvertTo-CompatibleMedia {
     if ($code -ne 0 -or -not (Test-Path -LiteralPath $tmp)) {
         if (Test-Path -LiteralPath $tmp) { Remove-Item -LiteralPath $tmp -Force -ErrorAction SilentlyContinue }
         $reason = if ($timedOut) { "przekroczono limit $TimeoutMinutes min" } elseif ($ffmpegMessage) { $ffmpegMessage } else { "ffmpeg kod $code" }
-        return [pscustomobject]@{ Name = (Split-Path -Leaf $Path); Status = 'ERROR'; Reason = $reason; OldVideo = $info.VideoCodec; OldAudio = $info.AudioCodec; NewVideo = ''; NewAudio = ''; SizeMB = 0 }
+        return [pscustomobject]@{ Name = (Split-Path -Leaf $Path); Status = 'ERROR'; Reason = $reason; OldVideo = $info.VideoCodec; OldAudio = $info.AudioCodec; NewVideo = ''; NewAudio = ''; SizeMB = 0; OldHeight = $info.Height; NewHeight = 0 }
     }
 
     $check = Get-MediaInfo -Path $tmp
-    if (-not $check -or -not $check.Compatible) {
+    if (-not $check -or -not $check.Compatible -or ($MaxHeight -gt 0 -and $check.Height -gt $MaxHeight)) {
         Remove-Item -LiteralPath $tmp -Force -ErrorAction SilentlyContinue
-        return [pscustomobject]@{ Name = (Split-Path -Leaf $Path); Status = 'ERROR'; Reason = 'weryfikacja wyniku nieudana'; OldVideo = $info.VideoCodec; OldAudio = $info.AudioCodec; NewVideo = ''; NewAudio = ''; SizeMB = 0 }
+        return [pscustomobject]@{ Name = (Split-Path -Leaf $Path); Status = 'ERROR'; Reason = 'weryfikacja wyniku nieudana'; OldVideo = $info.VideoCodec; OldAudio = $info.AudioCodec; NewVideo = ''; NewAudio = ''; SizeMB = 0; OldHeight = $info.Height; NewHeight = 0 }
     }
 
     if ($KeepOriginal) {
@@ -238,15 +254,17 @@ function ConvertTo-CompatibleMedia {
     Move-Item -LiteralPath $tmp -Destination $target
 
     return [pscustomobject]@{
-        Name     = (Split-Path -Leaf $target)
-        Status   = 'CONVERTED'
-        Reason   = $info.Reason
-        OldVideo = $info.VideoCodec
-        OldAudio = $info.AudioCodec
-        NewVideo = $check.VideoCodec
-        NewAudio = $check.AudioCodec
-        SizeMB   = [math]::Round((Get-Item -LiteralPath $target).Length / 1MB, 1)
-        Seconds  = [math]::Round($elapsed.TotalSeconds, 1)
+        Name      = (Split-Path -Leaf $target)
+        Status    = 'CONVERTED'
+        Reason    = $reason
+        OldVideo  = $info.VideoCodec
+        OldAudio  = $info.AudioCodec
+        NewVideo  = $check.VideoCodec
+        NewAudio  = $check.AudioCodec
+        SizeMB    = [math]::Round((Get-Item -LiteralPath $target).Length / 1MB, 1)
+        Seconds   = [math]::Round($elapsed.TotalSeconds, 1)
+        OldHeight = $info.Height
+        NewHeight = $check.Height
     }
 }
 
